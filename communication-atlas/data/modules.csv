@@ -1,0 +1,105 @@
+module_id,level,sequence,title,domain_id,outcome,prerequisites,performance_check,planned_lessons
+MOD001,1,1,What a message has to survive,D01,"Explain a recent misunderstanding by naming the step at which it broke, without blaming either person",,"Written diagnosis of one real misunderstanding, scored for a named step and evidence",5
+MOD002,1,2,Attention: the skill under the others,D04,Hold attention on a speaker for five minutes and report back content and concern,,Partner confirms or corrects a two-sentence summary,6
+MOD003,1,3,Showing you understood,D04,"Paraphrase and check so that the other person says yes, or corrects you",MOD002,Three checked paraphrases in one recorded practice talk,6
+MOD004,1,4,Openings that are easy to accept or decline,D05,"Open a conversation using the setting, and leave the other person free to pass",,"Five openings written for five places, each with a visible way out",6
+MOD005,1,5,Introductions and names,D11,"Introduce yourself in one line that gives the listener somewhere to go, and recover a forgotten name",MOD004,Three introductions for three audiences; name recall after ten minutes,5
+MOD006,1,6,The first follow-up,D06,Ask a question that could only follow from what was just said,MOD002,Eight of ten follow-ups in a transcript pass the only-from-this-answer test,6
+MOD007,1,7,"Your turn, my turn",D05,"Offer something of your own after every few questions, without taking the subject over",MOD003 | MOD006,"Talk-time and question count from a recorded practice talk, read against the learner's aim",5
+MOD008,1,8,Repairing small trouble,D02,"Say you did not hear, did not follow, or were misunderstood, quickly and without apology spirals",MOD003,Four repairs made in a deliberately noisy role-play,5
+MOD009,1,9,Leaving well,D05,End a conversation warmly and on time,MOD004,"Three closings, one of them with a talker who does not take hints",4
+MOD010,1,10,A clear small no,D25,Decline a request or a question in one or two sentences,MOD009,"Five refusals to escalating requests, with no invented excuses",5
+MOD011,1,11,A usable voice,D13,"Be heard without strain, and slow down at the point that matters",,Before and after recordings judged for intelligibility by a listener,5
+MOD012,1,12,Nerves are not a verdict,D28,Name your own signs of anxiety and use a graded plan in place of avoidance,,A ladder of eight steps with the first two done,6
+MOD013,1,13,"What bodies tell you, and what they do not",D12,Describe behaviour separately from interpretation,,Twenty observations sorted into seen and inferred,5
+MOD014,2,1,Threads: hearing the next five subjects,D05,Find at least three directions in any ordinary answer,MOD006,Three to five branches marked in each of ten answers,6
+MOD015,2,2,Bridges between topics,D07,Change subject so that the link is audible,MOD014,A five-step topic chain with a spoken bridge at each step,6
+MOD016,2,3,Small talk that does its job,D07,"Use small talk to find a subject, and move on when one appears",MOD004,A practice talk that reaches a specific subject inside four minutes,5
+MOD017,2,4,"Reading interest, holding the guess lightly",D07,"State a guess about interest, name the evidence, and test it with one move",MOD013 | MOD014,"Six clips: guess, evidence, confidence, test",6
+MOD018,2,5,Question ladders,D06,"Move from fact to meaning in three or four steps, and stop when the person stops",MOD006,"Two ladders in a role-play, one of which must be abandoned politely",6
+MOD019,2,6,Offering yourself,D08,Share something true at a depth near the other person's,MOD007,"Depth match rated by the partner, who also says what was too much",6
+MOD020,2,7,Silence,D05,"Leave a pause of several seconds without rescuing it, and tell a thinking pause from a finished subject",MOD007,Recorded talk with three intentional pauses,4
+MOD021,2,8,Noticing,D07,Collect usable observations from an ordinary day,,Seven-day log with one item told aloud each day,5
+MOD022,2,9,The one-minute story,D14,"Tell an ordinary event with a moment of change, in about a minute",MOD021,Listener retells it and names the change,7
+MOD023,2,10,"Reviving, or letting it end",D05,"Decide whether a slow conversation needs a new subject, a rest or an ending",MOD015 | MOD009,Three slow role-plays with different right moves,5
+MOD024,2,11,Play,D15,Accept an offer and add to it,MOD007,Two-minute improvised exchange with no blocked offers,6
+MOD025,2,12,Opinions without closing the subject,D07,"Give a view with its reason and its limits, then make room for another",MOD018,Three opinions; the partner reports whether disagreement felt possible,5
+MOD026,2,13,Remembering people,D04,"Keep and use what people tell you, within what they would expect",MOD005,Follow up on two details after a week,4
+MOD027,3,1,Two minutes of looking first,D10,"Describe roles, mood and norms of a room before acting",MOD013,"Written read of a clip, then a check against context supplied afterwards",5
+MOD028,3,2,Joining and leaving groups,D10,"Approach an open group, contribute on topic, and leave without fuss",MOD004 | MOD027,Group role-play with one open and one closed group,6
+MOD029,3,3,Including people,D10,Bring a quiet or new person in without putting them on the spot,MOD015,"Observers count invitations, credits and returns of the floor",5
+MOD030,3,4,Conversations of three or more,D05,Share the floor in a group and return an interrupted turn,MOD028,Turn map of a group recording,5
+MOD031,3,5,"Ask, do not guess",D03,Replace assumed perspectives with asked ones,MOD017,"Predict a partner's five answers, ask, compare",5
+MOD032,3,6,How others really saw you,D03,Use evidence about the liking gap and the spotlight effect to correct harsh self-judgement,MOD012,Prediction and partner rating compared after two talks,4
+MOD033,3,7,Feelings in the room,D09,"Name a feeling tentatively, and accept correction",MOD003,"Six tentative labels in role-play, at least one corrected and accepted",6
+MOD034,3,8,"Solutions, understanding, company or distraction",D09,Find out what kind of support is wanted before giving any,MOD033,Four role-plays in which the hidden need differs,6
+MOD035,3,9,Staying steady,D09,"Notice rising emotion early and choose a pause, a slower pace or an exit",MOD012,Provocation role-play with a self-reported peak and recovery time,6
+MOD036,3,10,Social mistakes,D10,Recover from an awkward remark in one or two sentences,MOD008,"Five recoveries, none longer than twenty seconds",4
+MOD037,3,11,Adapting without disappearing,D11,Change style for a setting while keeping your values and limits,MOD027,"One message in three registers, with a note of what never changed",5
+MOD038,3,12,Across cultures: first questions,D27,Ask about local practice instead of applying a national stereotype,MOD031,Preparation sheet for one real cross-cultural contact,6
+MOD039,3,13,"Different minds, different manners",D28,"Adjust a conversation with someone whose style of communicating differs, and state your own needs",MOD031,Plan agreed between two partners with different needs,6
+MOD040,4,1,"Time, and the first invitation",D18,Turn a pleasant acquaintance into a planned second meeting,MOD019,"One real invitation, specific and easy to refuse",5
+MOD041,4,2,Keeping friends,D18,"Maintain ties through small, regular contact",MOD026,Four-week contact plan reviewed for what was kept,5
+MOD042,4,3,Reaching out after silence,D18,Reconnect with someone without a long apology,MOD041,"One message sent, or drafted and discussed",4
+MOD043,4,4,"Good news, and how you receive it",D08,Respond to another person's success in a way that lets them enjoy it,MOD033,Three responses rated by the teller,4
+MOD044,4,5,Gatherings,D18,Host something small with a purpose and a clear end,MOD029,"Plan and debrief of one gathering, any size",6
+MOD045,4,6,Showing interest,D19,"Make romantic interest clear, and make refusal easy",MOD024 | MOD031,Spoken and written invitations judged for clarity and freedom to refuse,6
+MOD046,4,7,Reading a no,D19,"Recognise reluctance, stop, and stay courteous",MOD017,Ten clips or messages; every reluctant one leads to stopping,5
+MOD047,4,8,First dates as mutual discovery,D19,"Hold a balanced, curious conversation without performing",MOD018 | MOD045,Role-play with talk balance and two partner-reported discoveries,6
+MOD048,4,9,"Talking about closeness, wants and limits",D19,"Say what you want and do not want, and ask the same",MOD033 | MOD010,"Role-play on a limit, with content chosen by the learner",6
+MOD049,4,10,Couples: arguments and repair,D19,"Start softly, take a break before flooding, and make a repair attempt",MOD035,"Two versions of the same complaint, and one repair",7
+MOD050,4,11,"Parents, children and teenagers",D20,"Listen before advising, and set a limit without contempt",MOD034,"Two role-plays, one from each side",7
+MOD051,4,12,"Ageing, memory and care",D20,"Talk about care early, and adjust when memory changes",MOD034,Planned first conversation about wishes,6
+MOD052,4,13,Friendship trouble and endings,D18,"Raise a hurt, renegotiate, or let a friendship become smaller",MOD041 | MOD035,"One letter, sent or not, using description before judgement",5
+MOD053,5,1,Finding your stories,D14,Build a personal bank of twenty tellable moments,MOD022,Story bank with a change noted for each,5
+MOD054,5,2,"Scene, stakes and the turn",D14,"Tell a story in scenes, with a reason to keep listening",MOD053,Three-minute story to a small group; listeners mark where attention dipped,8
+MOD055,5,3,"One story, five lengths",D14,Compress and expand a story to fit the occasion,MOD054,"Same story at 15 s, 30 s, 1 min, 3 min and 5 min",5
+MOD056,5,4,Whose story is it?,D14,"Decide what may be told, and change identifying detail",MOD053,Three stories reviewed for consent,3
+MOD057,5,5,How jokes work,D15,"Use surprise, exaggeration, understatement and callback",MOD024,"Ten attempts, with the two that worked explained",7
+MOD058,5,6,"Teasing, and where it stops",D15,"Tease in a way the other person enjoys, and stop at once when they do not",MOD057 | MOD046,Role-play in which the partner withdraws permission without warning,5
+MOD059,5,7,When the joke fails,D15,Own a failed joke without explaining it to death,MOD058 | MOD036,"Three recoveries, one across a power difference",3
+MOD060,5,8,Voice with colour,D13,"Vary pitch, pace and stress to serve meaning",MOD011,"The same paragraph read with three intentions, identified by listeners",7
+MOD061,5,9,"Hands, posture and space",D12,"Move in ways that support meaning, and respect distance and touch",MOD013,Video reviewed for gestures that match content,5
+MOD062,5,10,Warmth and competence together,D11,Be clear about your ability while showing interest in the other person,MOD037,"Two introductions, one leading with each, compared by listeners",5
+MOD063,5,11,"Charisma, taken apart",D11,Use the verbal and nonverbal tactics tested in charisma training,MOD054 | MOD062,"Short talk before and after, rated blind",7
+MOD064,5,12,Compliments and thanks,D11,Give specific praise or thanks and receive it without deflecting,MOD033,Three delivered and one received,4
+MOD065,5,13,Being good company,D07,Bring energy and curiosity without performing for approval,MOD025 | MOD053,Reflection plus partner report after a long unstructured talk,5
+MOD066,6,1,"Ties, not contacts",D21,Build professional relationships that give before they ask,MOD040,Map of ten ties with one useful act each,5
+MOD067,6,2,Writing so people act,D21,"Put request, reason and deadline where a busy reader finds them",MOD008,Three rewritten messages; readers state the request in ten seconds,6
+MOD068,6,3,Meetings that decide,D21,"Open, steer and close a meeting with an owner for each action",MOD030,Run one meeting and publish the decisions,6
+MOD069,6,4,Giving feedback,D21,"Describe behaviour, effect and next step, and check it was understood",MOD033,"Two role-plays, one with a defensive receiver",7
+MOD070,6,5,Taking feedback,D21,Find the usable part of badly delivered criticism,MOD035,"Three harsh comments sorted into use, ask, discard",5
+MOD071,6,6,Interviews from both chairs,D21,"Answer with evidence, and ask questions that predict performance",MOD022,Mock structured interview scored against anchors,7
+MOD072,6,7,Disagreeing upwards,D21,Raise a concern with someone who holds power over you,MOD069,Role-play in which the manager resists twice,5
+MOD073,6,8,Remote and hybrid work,D26,"Make expectations, availability and tone explicit",MOD067,Team agreement drafted with at least one other person,5
+MOD074,6,9,Direction people can use,D22,"State an aim, its reason and what would count as done",MOD067,Listeners independently write down the same goal,5
+MOD075,6,10,Coaching questions,D22,Help someone think without hinting at your answer,MOD018 | MOD069,Ten-minute coaching talk in which the coachee sets the next step,6
+MOD076,6,11,Safe enough to say it,D22,Invite bad news and respond to it productively,MOD068,Three responses to unwelcome news,6
+MOD077,6,12,Finding the need,D23,"Diagnose before proposing, and say so when you are not the right answer",MOD018,Discovery role-play with one buyer who should be turned away,6
+MOD078,6,13,Explaining to outsiders,D16,Explain specialist work at three levels,MOD001,Listener teaches it back,6
+MOD079,7,1,Before a hard conversation,D25,"Decide purpose, facts, unknowns and the least you will accept",MOD035 | MOD031,One-page preparation for a real conversation,5
+MOD080,7,2,Opening and holding it,D25,"Start with the subject, not a softening detour, and stay on it",MOD079 | MOD069,Role-play with two attempted diversions,6
+MOD081,7,3,Boundaries,D25,"State what you will do, not what others must feel",MOD010,"Three limits, each with an action in your own control",6
+MOD082,7,4,Negotiation: preparation,D24,"Know interests, alternatives, limits and first offer before meeting",MOD079,Completed preparation sheet for a hidden-information case,6
+MOD083,7,5,Negotiation: at the table,D24,"Trade across issues, and use anchors and questions on purpose",MOD082,Two simulations scored for joint value and honesty,8
+MOD084,7,6,Asking for pay,D24,Ask with evidence and plan for backlash,MOD083,Mock negotiation with an unfair manager,5
+MOD085,7,7,De-escalation,D24,"Slow a heated exchange, and leave when it is unsafe",MOD035 | MOD033,Role-play with a clear exit decision,6
+MOD086,7,8,Persuasion without pressure,D23,Offer reasons and stories and leave the choice where it belongs,MOD031 | MOD077,Persuasive talk after which the listener can state the case against,7
+MOD087,7,9,Recognising and answering manipulation,D23,Name a pressure tactic and respond to it,MOD081,Eight tactics identified and answered,5
+MOD088,7,10,Apology and repair,D25,"Apologise with responsibility and repair, and without demanding forgiveness",MOD036,"Apology written, spoken and judged by a stand-in for the hurt person",5
+MOD089,7,11,Bad news,D25,"Tell someone something painful clearly, then stay",MOD080 | MOD034,Role-play using a clinical protocol adapted for ordinary life,6
+MOD090,7,12,"Grief, illness and crisis",D09,"Be useful to someone in serious trouble, and know when to bring in help",MOD034,"Role-play, plus a completed list of local crisis contacts",6
+MOD091,7,13,Ending it,D25,"End a relationship, a job or a conversation clearly and decently",MOD080 | MOD081,"Three endings, one of which must not be negotiated",5
+MOD092,8,1,Designing a talk,D17,Build a talk around one change in the audience,MOD054 | MOD078,Outline that a stranger can deliver the point of,6
+MOD093,8,2,Delivery and nerves,D17,"Speak from a plan, not a script, and use nerves",MOD060 | MOD012,Ten-minute talk with audience questions,7
+MOD094,8,3,Without warning,D16,Structure an answer while speaking,MOD022,Six one-minute answers to unseen questions,6
+MOD095,8,4,"Questions, hostility and not knowing",D17,"Answer, defer or decline in front of an audience",MOD093 | MOD035,Five-minute hostile question session,5
+MOD096,8,5,"Hosting, moderating and panels",D17,Serve the audience and the guests in that order,MOD029 | MOD094,Moderate a fifteen-minute panel,6
+MOD097,8,6,Classical and world rhetoric,D16,Use and recognise patterns from several rhetorical traditions,MOD086,"Analysis of one speech, and an original passage",8
+MOD098,8,7,"Argument, doubt and debate",D16,State an opponent's case to their satisfaction before answering,MOD025,Structured debate on both sides of a motion,7
+MOD099,8,8,Interviewing people,D06,Draw out someone's story with care for what they may regret saying,MOD018 | MOD020,"Edited twenty-minute interview, with consent, reviewed by its subject",7
+MOD100,8,9,Speaking through distance: camera and voice notes,D26,Hold attention through a lens,MOD093,"Three-minute video, two takes compared",5
+MOD101,8,10,Working across languages and through interpreters,D27,Adjust speech and structure for shared understanding,MOD038,Interpreted role-play reviewed by the interpreter,6
+MOD102,8,11,Mediation for ordinary people,D24,Help two others talk without becoming the judge,MOD083 | MOD085,Mediated role-play in which the parties write their own agreement,7
+MOD103,8,12,Deep disagreement,D25,"Stay in contact with someone whose beliefs you reject, or decide not to",MOD086 | MOD098,"Conversation with a real opposite, by mutual agreement",6
+MOD104,8,13,Teaching it forward,D28,Coach another learner through a skill,MOD075,Coached learner improves on an agreed measure,5

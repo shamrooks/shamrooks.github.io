@@ -1,0 +1,45 @@
+edge_id,from_id,to_id,relation,why
+DE001,D01,D02,grounds,Meaning in use depends on shared ground and purpose
+DE002,D01,D03,grounds,Messages succeed or fail inside another person's model of you
+DE003,D02,D05,supplies the mechanics for,"Turns, repair and closings are pragmatic actions"
+DE004,D03,D04,limits,Confidence in reading others is the main obstacle to listening
+DE005,D03,D11,explains,"Impressions are inferences, made quickly and revised slowly"
+DE006,D04,D06,feeds,A good follow-up is built from something just heard
+DE007,D04,D09,is a condition for,Support fails when the need was misheard
+DE008,D04,D24,lowers defensiveness in,People consider more when they feel heard
+DE009,D05,D14,gives openings to,Stories must be launched and received inside turns
+DE010,D05,D19,is a prerequisite of,Flirting is ordinary conversation with an added question
+DE011,D06,D07,generates,Answers contain the next subjects
+DE012,D06,D24,uncovers interests in,"Positions are stated, interests must be asked for"
+DE013,D07,D05,gives material to,Threads need content
+DE014,D08,D18,builds,Friendship grows through time and matched disclosure
+DE015,D08,D19,builds,Intimacy depends on perceived responsiveness
+DE016,D09,D25,stabilises,Regulation comes before any difficult talk
+DE017,D09,D22,shapes,Teams take emotional cues from those with power
+DE018,D10,D18,sustains,Groups last through inclusion and ritual
+DE019,D10,D21,applies to,Meetings are groups with stakes
+DE020,D11,D17,shares skills with,Charisma training was tested largely on speeches
+DE021,D12,D11,contributes cues to,"Warmth is judged from face and posture, with error"
+DE022,D12,D13,is coordinated with,Voice and gesture carry emphasis together
+DE023,D13,D17,supports,Unamplified and amplified speech both rest on breath and pacing
+DE024,D14,D17,supports,Talks are remembered by their stories
+DE025,D14,D23,is a tool of,"Absorption lowers counter-arguing, which is an ethical matter"
+DE026,D15,D08,speeds,Shared laughter signals shared outlook
+DE027,D15,D27,is risky in,Humour travels poorly between cultures
+DE028,D16,D17,structures,Arrangement precedes delivery
+DE029,D16,D23,supplies arguments to,Persuasion without reasons becomes pressure
+DE030,D18,D28,gives practice to,Friends are the safest place to practise
+DE031,D20,D25,is a common setting for,Family talks carry the longest histories
+DE032,D21,D22,leads to,Leading magnifies peer-level habits
+DE033,D22,D25,requires,Accountability and bad news come with the role
+DE034,D23,D24,overlaps with,"One seeks assent, the other an exchange"
+DE035,D24,D25,shares methods with,Both separate people from problems
+DE036,D26,D19,is now the usual start of,Many couples first talk through a screen
+DE037,D26,D21,reshapes,Remote work makes the implicit explicit
+DE038,D27,D02,varies,Indirectness and face are set by community
+DE039,D27,D24,varies,"Who may refuse, and how, differs"
+DE040,D27,D12,varies,"Gaze, distance and touch are not universal"
+DE041,D28,D05,is the route to,"Skill comes from practice, not from content"
+DE042,D28,D10,questions the norms of,Misunderstanding runs both ways between neurotypes
+DE043,D28,D13,includes voices in,Stuttering and accent are differences to accommodate
+DE044,D09,D28,supports,"Anxiety is managed, not argued away"

@@ -1,0 +1,269 @@
+edge_id,from_id,to_id,bridge
+TE001,TOP001,TOP052,"Funny how it's always a smell that takes you back there, never a photo."
+TE002,TOP001,TOP071,What did you all play once the grown-ups stopped watching?
+TE003,TOP001,TOP064,It sounds like the place mattered as much as the people. What was it like?
+TE004,TOP001,TOP053,Is there anything from back then you were certain of and now can't believe you thought?
+TE005,TOP002,TOP047,"Does everyone in your family go by their real name, or has it all gone wrong somewhere?"
+TE006,TOP002,TOP039,"So with that many opinions in one room, who decides what happens at the big gatherings?"
+TE007,TOP002,TOP005,"Who's in charge of the kitchen when you're all together, and is that by agreement?"
+TE008,TOP002,TOP051,"Did you end up with anything of theirs, even something daft?"
+TE009,TOP003,TOP040,You two obviously laugh at the same things. What sort of things?
+TE010,TOP003,TOP072,"That's the test for me, whether you can sit in a car with someone and say nothing."
+TE011,TOP003,TOP062,Imagine if you'd sat at the other table that day.
+TE012,TOP003,TOP069,"Is a friend like that easy to buy for, or impossible?"
+TE013,TOP004,TOP005,Forget the sights for a second. What did you eat?
+TE014,TOP004,TOP070,"And did you find it straight away, or was there a long argument on a corner first?"
+TE015,TOP004,TOP056,How did you get by when nobody spoke the same language?
+TE016,TOP004,TOP054,What did you do in the first few days that you later found out was rude?
+TE017,TOP005,TOP002,Someone must have made that for you first. Who was it?
+TE018,TOP005,TOP066,That's the respectable answer. What do you eat standing up at the fridge?
+TE019,TOP005,TOP006,"Is that what everyone eats there, or just what visitors get given?"
+TE020,TOP005,TOP052,I can almost smell that from here. Onions first?
+TE021,TOP006,TOP054,"How would a newcomer ever find that out, if nobody says it?"
+TE022,TOP006,TOP056,Is there a word for that where you grew up? It sounds like there should be.
+TE023,TOP006,TOP040,"Do jokes travel, or do they die at the airport?"
+TE024,TOP006,TOP039,"Which of those do you still keep, now that nobody's making you?"
+TE025,TOP007,TOP038,You went somewhere else for a second when you said that song. Where?
+TE026,TOP007,TOP017,Did you ever secretly want to be the one on the stage?
+TE027,TOP007,TOP067,"Hang on, do you play something? You've kept that very quiet."
+TE028,TOP007,TOP066,That's what you tell people you listen to. What's really on there?
+TE029,TOP008,TOP029,"Had you read it first, or did the film get there before the book?"
+TE030,TOP008,TOP046,What would you have done in that last scene?
+TE031,TOP008,TOP043,It's odd which bits of old science fiction came true and which are still miles off.
+TE032,TOP008,TOP031,Half the reason I'd watch that again is the coats.
+TE033,TOP009,TOP030,"Do you make things yourself, or are you a very good looker?"
+TE034,TOP009,TOP032,Sometimes the building's better than anything hanging in it.
+TE035,TOP009,TOP069,Would you ever dare buy a picture for someone else's wall?
+TE036,TOP010,TOP011,"So has the clever stuff made that better, or just noisier?"
+TE037,TOP010,TOP072,When did you last leave your phone at home on purpose?
+TE038,TOP010,TOP055,"Do you try to mend these things, or is it straight in the bin?"
+TE039,TOP010,TOP057,You can learn a lot about people from what's on their screens on a train.
+TE040,TOP011,TOP030,"If it can knock out a poem in four seconds, what's left that's ours?"
+TE041,TOP011,TOP022,"Has it changed what your days look like, or only what people talk about in meetings?"
+TE042,TOP011,TOP015,We've got from spreadsheets to what a mind is in about two minutes.
+TE043,TOP011,TOP023,"If you were fifteen now, would you still bother learning to write an essay?"
+TE044,TOP012,TOP033,Do you look at a hedge differently once you know that?
+TE045,TOP012,TOP065,And yet I bet you still don't open an umbrella indoors.
+TE046,TOP012,TOP042,Suppose you could have one unanswered question settled by breakfast.
+TE047,TOP012,TOP053,What I like is that they're allowed to say they were wrong. When did you last do that?
+TE048,TOP013,TOP032,You can still see it in the buildings if you look above the shopfronts.
+TE049,TOP013,TOP002,"Were your people here for any of that, or somewhere else entirely?"
+TE050,TOP013,TOP051,Do you own anything that was around back then?
+TE051,TOP013,TOP043,I wonder what they'll find ridiculous about us.
+TE052,TOP014,TOP041,Now I'm going to watch everyone in here doing exactly that.
+TE053,TOP014,TOP037,"Is that just you, or is it something you share with the whole family?"
+TE054,TOP014,TOP058,"That's the sort of thing that turns up at three in the morning, isn't it?"
+TE055,TOP014,TOP038,The worrying part is how sure we all are about things we've got wrong.
+TE056,TOP015,TOP046,That's fine in theory. What about when it's your friend asking?
+TE057,TOP015,TOP072,"Where do you do your best thinking? Somewhere quiet, or on a bus?"
+TE058,TOP015,TOP035,"Did you come to that on your own, or were you brought up near it?"
+TE059,TOP015,TOP034,Cats seem to have worked all this out without any reading.
+TE060,TOP016,TOP054,Every couple has rules that neither of them remembers agreeing to.
+TE061,TOP016,TOP063,"It's usually the small daily things, isn't it? Who makes the first coffee."
+TE062,TOP016,TOP044,"What did that one teach you, once the dust settled?"
+TE063,TOP016,TOP004,Three days away together tells you more than six months of dinners.
+TE064,TOP017,TOP058,Do you sleep well with all that going on in there?
+TE065,TOP017,TOP018,"And the daytime version, is that one still on the list?"
+TE066,TOP017,TOP045,Has anything in real life ever felt as strange as that?
+TE067,TOP017,TOP001,Old schools do turn up in dreams a lot. What was yours like?
+TE068,TOP018,TOP048,That's a long way from the first thing anyone paid you to do.
+TE069,TOP018,TOP061,"Did somebody put that idea in your head, or was it always there?"
+TE070,TOP018,TOP049,"And when you've done it, how will you celebrate? Properly, or with a biscuit?"
+TE071,TOP018,TOP017,"Is that a plan, or the thing you think about when the meeting drags?"
+TE072,TOP019,TOP053,What did you have to stop believing before that could happen?
+TE073,TOP019,TOP063,So what does that look like at seven in the morning?
+TE074,TOP019,TOP061,"Was there someone cheering you on, or someone you were proving wrong?"
+TE075,TOP019,TOP044,"What would you tell someone at the start of that, if they asked?"
+TE076,TOP020,TOP049,So what's the one thing you never go cheap on?
+TE077,TOP020,TOP048,Do you remember your first pay packet and how long it lasted?
+TE078,TOP020,TOP036,You can learn a lot about what someone cares about from what they refuse to pay for.
+TE079,TOP020,TOP042,Say you never had to think about it again. What would you do on Monday?
+TE080,TOP021,TOP050,Which shop on your street would leave a hole if it went?
+TE081,TOP021,TOP062,How close did it come to not happening at all?
+TE082,TOP021,TOP030,"Where were you when the idea turned up? Somewhere glamorous, I hope."
+TE083,TOP021,TOP068,Nobody mentions how much of it is waiting for someone to ring back.
+TE084,TOP022,TOP023,Did anything you studied turn out to be any use for it?
+TE085,TOP022,TOP057,And how do you get there every day? That's half the job.
+TE086,TOP022,TOP067,What are you good at there that isn't in any job description?
+TE087,TOP022,TOP061,"Who showed you the ropes, or did you have to guess?"
+TE088,TOP023,TOP056,"Did any of the languages stick, or just how to order a sandwich?"
+TE089,TOP023,TOP067,What did you pick up in the corridor that was never on a timetable?
+TE090,TOP023,TOP001,What were you like at that age? I've got a picture in my head already.
+TE091,TOP023,TOP029,"Did school put you off reading, or start you off?"
+TE092,TOP024,TOP062,You're telling that very calmly. How close was it?
+TE093,TOP024,TOP033,What was it like when you stopped and it all went quiet?
+TE094,TOP024,TOP003,"Whoever came with you on that must be a friend for life, or never spoke to you again."
+TE095,TOP024,TOP059,It's always the weather that turns a nice walk into a story.
+TE096,TOP025,TOP028,"Would you ever do it with a score attached, or does that ruin it?"
+TE097,TOP025,TOP007,What do you have in your ears while you're doing that?
+TE098,TOP025,TOP033,"Indoors with a mirror, or outside with the mud?"
+TE099,TOP025,TOP040,"There's no dignified version of that, is there?"
+TE100,TOP026,TOP058,"How are you sleeping with all this, or is that a silly question?"
+TE101,TOP026,TOP065,Somebody's aunt always says to put an onion in your sock. Did you get any of that?
+TE102,TOP026,TOP049,What made the long afternoons bearable?
+TE103,TOP026,TOP068,"It's the waiting rooms that get people, more than the rest of it."
+TE104,TOP027,TOP060,And how many of those do you own now? Be honest.
+TE105,TOP027,TOP003,Have you ended up friends with the other people who do it?
+TE106,TOP027,TOP055,"Do you make the bits yourself, or buy them?"
+TE107,TOP027,TOP020,"I won't ask what it's cost you. Well, I might."
+TE108,TOP028,TOP065,Tell me you've got a lucky shirt that hasn't been washed.
+TE109,TOP028,TOP064,"Did you choose the team, or did your postcode choose it for you?"
+TE110,TOP028,TOP041,I go to watch the crowd as much as the match.
+TE111,TOP028,TOP038,You remember the score. I bet you remember who was next to you too.
+TE112,TOP029,TOP069,"Have you ever given it to someone and waited, in agony, for them to say something?"
+TE113,TOP029,TOP072,"Do you need silence for that, or can you read through a riot?"
+TE114,TOP029,TOP008,"Would you let them film it, or would you rather keep your own version?"
+TE115,TOP029,TOP013,One good novel can teach you more about a century than years of lessons. Has that happened to you?
+TE116,TOP030,TOP055,"Is it ideas you like, or getting glue on your hands?"
+TE117,TOP030,TOP068,They say good ideas come when you're bored. When were you last bored?
+TE118,TOP030,TOP005,I think cooking without a recipe counts. Do you?
+TE119,TOP031,TOP037,"Does what you wear match what you're like, or is it a disguise?"
+TE120,TOP031,TOP038,Is there a photo of you in something you'd pay to have destroyed?
+TE121,TOP031,TOP055,That's been mended beautifully. Did you do it?
+TE122,TOP031,TOP049,A decent pair of socks can carry a whole day.
+TE123,TOP032,TOP050,Who actually lives round there now?
+TE124,TOP032,TOP013,Somebody must know what was here before this. It has that look.
+TE125,TOP032,TOP064,Did the place you grew up in have one building everybody was proud of?
+TE126,TOP032,TOP052,"Old libraries have their own smell, don't they? And a very particular echo."
+TE127,TOP033,TOP034,"Did you see anything alive, or just evidence of it?"
+TE128,TOP033,TOP059,What's it like up there when the rain comes in sideways?
+TE129,TOP033,TOP072,"Do you talk when you walk, or do you go there so nobody will?"
+TE130,TOP033,TOP035,Some people get from a hillside what others get from a church. Are you one of them?
+TE131,TOP034,TOP047,And who came up with that name?
+TE132,TOP034,TOP041,Owners do start to look like their dogs. Tell me I'm wrong.
+TE133,TOP034,TOP001,"Did you grow up with animals, or spend years campaigning for one?"
+TE134,TOP034,TOP014,Do you think it knows what mood you're in before you do?
+TE135,TOP035,TOP007,"Do you sing at these things, or mouth the words at the back?"
+TE136,TOP035,TOP063,Is there a small version of that you do on ordinary days?
+TE137,TOP035,TOP036,"Did that shape how you treat people, or was it the other way round?"
+TE138,TOP036,TOP046,Have you ever had two of those pulling against each other?
+TE139,TOP036,TOP016,Could you be close to someone who didn't care about that at all?
+TE140,TOP036,TOP020,"Does that change where you shop, or is that asking too much?"
+TE141,TOP037,TOP071,I could test that theory with one round of cards.
+TE142,TOP037,TOP047,Did anyone ever give you a nickname that got you exactly right?
+TE143,TOP037,TOP025,"So are you a turn-up-every-day person, or do you do nothing for a month and then too much?"
+TE144,TOP038,TOP051,Have you still got anything from that day?
+TE145,TOP038,TOP052,What did it sound like in there? I never remember to ask that.
+TE146,TOP038,TOP061,You've mentioned the same person twice now. Who were they?
+TE147,TOP039,TOP063,That's once a year. What do you do every single day without fail?
+TE148,TOP039,TOP069,"Do you all do presents, or has everyone agreed to stop?"
+TE149,TOP039,TOP002,Who'd be most upset if it didn't happen?
+TE150,TOP039,TOP065,Does anyone think something bad will happen if you skip it?
+TE151,TOP040,TOP054,"Funny how everyone knows what you can't joke about, and nobody says it."
+TE152,TOP040,TOP045,You can't tell that one and stop. What else has happened to you?
+TE153,TOP040,TOP002,"Is your whole family like this, or did you have to be funny to get heard?"
+TE154,TOP041,TOP057,You could write a whole book on how people behave in the quiet carriage.
+TE155,TOP041,TOP014,"Why do we all do that, do you think? I'm sure I'm no better."
+TE156,TOP041,TOP068,Nothing brings it out like a queue.
+TE157,TOP042,TOP046,"All right, a harder one. Same question, but somebody loses out."
+TE158,TOP042,TOP020,Interesting that you spent it on that. Is that what you'd really do?
+TE159,TOP042,TOP043,Do you think we'll have to answer that one for real one day?
+TE160,TOP042,TOP004,You'd go there first? Have you ever been?
+TE161,TOP043,TOP010,What gadget do you think we'll be embarrassed about in ten years?
+TE162,TOP043,TOP018,And where are you in all that? What would you like to be doing?
+TE163,TOP043,TOP033,"Will there still be snow, do you think, or will we be telling people about it?"
+TE164,TOP044,TOP061,"Who told you that, or did you have to find it out the hard way?"
+TE165,TOP044,TOP022,Was that at work? It sounds like a work sort of lesson.
+TE166,TOP044,TOP003,Did your friends see it coming before you did?
+TE167,TOP044,TOP015,"Do you think that's true for everyone, or just true for you?"
+TE168,TOP045,TOP035,"Did it change what you believe at all, or did you file it under odd?"
+TE169,TOP045,TOP004,Things like that only seem to happen away from home. Where were you?
+TE170,TOP045,TOP012,There's probably a perfectly good explanation. Do you want one?
+TE171,TOP046,TOP015,You changed your answer when it was a stranger. That's the interesting part.
+TE172,TOP046,TOP016,"Would you tell the person closest to you, or keep it to yourself?"
+TE173,TOP046,TOP022,"Have you ever had to do that at work, with everyone watching?"
+TE174,TOP047,TOP002,"Were you named after somebody, or did they just like the sound of it?"
+TE175,TOP047,TOP056,"Does it mean something, or does it change when people from elsewhere say it?"
+TE176,TOP047,TOP006,How does naming work where you grew up? Is there a system?
+TE177,TOP048,TOP020,"What did you do with your first pay? Something sensible, I'm sure."
+TE178,TOP048,TOP041,You see people at their very worst from behind a till.
+TE179,TOP048,TOP044,Is there anything from those shifts you still use?
+TE180,TOP049,TOP058,For me it's a cold pillow and nowhere to be. What's yours?
+TE181,TOP049,TOP063,"Is that a now-and-then thing, or has it become part of the day?"
+TE182,TOP049,TOP069,"Would you ever buy that for somebody else, or is it too good to share?"
+TE183,TOP050,TOP054,What are the rules about parking? There are always rules about parking.
+TE184,TOP050,TOP034,Every street has one cat that lives with four families.
+TE185,TOP050,TOP003,"Do you actually know them, or is it just years of nodding?"
+TE186,TOP050,TOP032,What would you do with that empty building if they gave you the keys?
+TE187,TOP051,TOP060,One of those is sentimental. How many have you got?
+TE188,TOP051,TOP002,That didn't come from a shop. Is there a person behind it?
+TE189,TOP051,TOP055,"Has it ever broken? You'd have to mend it, wouldn't you?"
+TE190,TOP052,TOP038,Who does that remind you of?
+TE191,TOP052,TOP007,Is there a tune that does the same thing to you?
+TE192,TOP052,TOP050,"What can you hear from your window at night, these days?"
+TE193,TOP053,TOP005,Start small. What did you refuse to eat for years?
+TE194,TOP053,TOP036,Has anything stayed fixed through all that?
+TE195,TOP053,TOP003,"Did it cost you any friends, coming round to that?"
+TE196,TOP053,TOP009,Have you ever come round to a painting you thought was a con?
+TE197,TOP054,TOP006,"Is that a local thing, or would it be the same back where you grew up?"
+TE198,TOP054,TOP057,There's a whole law of escalators that nobody ever voted for.
+TE199,TOP054,TOP040,The best part is how nobody can explain it with a straight face.
+TE200,TOP054,TOP048,"Your first week in any job is just that, isn't it? Finding out whose chair it is."
+TE201,TOP055,TOP067,You did that yourself? What else can you do that you're not telling us?
+TE202,TOP055,TOP051,"Why that one, though? You could've replaced it three times over."
+TE203,TOP055,TOP061,You hold that like somebody taught you properly.
+TE204,TOP056,TOP040,Are you funnier in one language than the other?
+TE205,TOP056,TOP064,"Would people twenty miles away understand that, or is it just your town?"
+TE206,TOP056,TOP037,Do you feel like a slightly different person when you switch?
+TE207,TOP057,TOP058,Have you ever nodded off and woken up at the end of the line?
+TE208,TOP057,TOP029,"Is that your reading time, or do you just carry the book about?"
+TE209,TOP057,TOP070,"Ever tried a different way home, just to see?"
+TE210,TOP058,TOP017,"And when you do drop off, is it peaceful in there or a circus?"
+TE211,TOP058,TOP010,"Is the phone in the room with you, or banished to the kitchen?"
+TE212,TOP058,TOP026,You've mentioned being tired a few times. Are you all right?
+TE213,TOP058,TOP052,"Do you need it silent, or is there a noise that sends you off?"
+TE214,TOP059,TOP038,Does a day like this take you back to anywhere in particular?
+TE215,TOP059,TOP033,"Do you go out in it, or watch it from indoors with a hot drink?"
+TE216,TOP059,TOP064,"Would people laugh at this where you grew up, or shut the schools?"
+TE217,TOP059,TOP031,I never know what to wear when it's three seasons before lunch.
+TE218,TOP060,TOP027,At what point did it stop being a few things on a shelf?
+TE219,TOP060,TOP013,That one looks old. Do you know what it was for?
+TE220,TOP060,TOP004,Do you go looking for them when you're away?
+TE221,TOP061,TOP023,"Was that at school, or did it take leaving to find someone like that?"
+TE222,TOP061,TOP028,It's surprising how often it turns out to be a coach.
+TE223,TOP061,TOP019,What did they see that you couldn't at the time?
+TE224,TOP061,TOP048,So how much did you know when you walked in on day one?
+TE225,TOP062,TOP065,"Do you do anything now, just to stay on the right side of luck?"
+TE226,TOP062,TOP042,So picture it. You catch that train. What's different today?
+TE227,TOP062,TOP044,"Did it change how you do things, or did you forget by Thursday?"
+TE228,TOP062,TOP016,"Is that how you two met, by accident like that?"
+TE229,TOP063,TOP005,"What's for breakfast in all this, or does that not happen?"
+TE230,TOP063,TOP065,"Do you just like it, or do you feel something might go wrong if you don't?"
+TE231,TOP063,TOP057,"And once you're out of the door, is there a system for that too?"
+TE232,TOP064,TOP050,How does where you live now compare?
+TE233,TOP064,TOP001,What were you all up to there in the summer?
+TE234,TOP064,TOP047,"In a place that size, did everybody have a nickname?"
+TE235,TOP064,TOP024,"Did you know straight away that you'd leave, or stay?"
+TE236,TOP065,TOP006,We say it's a black cat. What was it where you grew up?
+TE237,TOP065,TOP012,"You don't believe a word of it, though. Do you?"
+TE238,TOP065,TOP071,Some people can't roll dice without blowing on them first. Are you one?
+TE239,TOP066,TOP007,"Go on, what would you sing if there was no risk of being filmed?"
+TE240,TOP066,TOP008,And which film have you seen nine times that you'd never bring up on a date?
+TE241,TOP066,TOP003,Which of your friends knows about this?
+TE242,TOP066,TOP053,Were you a snob about it first? Most converts were.
+TE243,TOP067,TOP027,"Do you still do it, or does it only come out at weddings?"
+TE244,TOP067,TOP002,"Does it run in the family, or are you the odd one out?"
+TE245,TOP067,TOP021,People would pay for that. Has anyone ever offered?
+TE246,TOP068,TOP071,We've got at least twenty minutes. Do you know any games that need nothing?
+TE247,TOP068,TOP045,Queues do seem to attract strange people. Who's the oddest you've stood next to?
+TE248,TOP068,TOP026,Long morning for you too? Tell me if you'd rather just sit.
+TE249,TOP068,TOP004,At least if we were at an airport there'd be somewhere to go after this.
+TE250,TOP069,TOP016,That was a very good listener who gave you that.
+TE251,TOP069,TOP039,Is that something you all do every year?
+TE252,TOP069,TOP051,Have you still got it?
+TE253,TOP070,TOP004,Where was this? It sounds like somewhere I'd like to be lost.
+TE254,TOP070,TOP016,A wrong turn with someone in the passenger seat is a proper test.
+TE255,TOP070,TOP024,When did it stop being a mistake and start being fun?
+TE256,TOP070,TOP064,Could you still walk your old route home with your eyes shut?
+TE257,TOP071,TOP001,Who taught you that? It has the look of a long wet holiday.
+TE258,TOP071,TOP003,You learn who your friends are when there's property to buy.
+TE259,TOP071,TOP010,"Is that round a table, or shouting into a headset at midnight?"
+TE260,TOP071,TOP025,Would running round a park count if somebody kept score?
+TE261,TOP072,TOP029,"What do you do with an evening like that? Read, or stare at the wall?"
+TE262,TOP072,TOP033,Do you have to go outdoors for that sort of quiet?
+TE263,TOP072,TOP004,Have you ever been away on your own?
+TE264,TOP072,TOP030,"Is that when you make things, when nobody's about?"
+TE265,TOP030,TOP009,"Do you go and look at other people's work, or does that put you off?"
+TE266,TOP043,TOP011,"Which bits would you hand over to a machine, and which would you fight for?"
+TE267,TOP063,TOP019,"Did that habit just take, or did you have to fight yourself for it?"
+TE268,TOP048,TOP021,"Did it make you want to run your own place, or swear you never would?"

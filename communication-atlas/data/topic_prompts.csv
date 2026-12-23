@@ -1,0 +1,1009 @@
+prompt_id,topic_id,kind,text
+TP0001,TOP001,starter,What did the kitchen smell like where you grew up?
+TP0002,TOP001,starter,Which house did all the kids end up at?
+TP0003,TOP001,starter,I'm guessing you were the kid who read the rules out loud.
+TP0004,TOP001,follow_up,How far were you allowed to go on your own back then?
+TP0005,TOP001,follow_up,Is that place still standing?
+TP0006,TOP001,follow_up,Did the grown-ups know about any of this?
+TP0007,TOP001,light,"What did you spend pocket money on, or trade for when there wasn't any?"
+TP0008,TOP001,light,What snack would you have fought a classmate for?
+TP0009,TOP001,deep,What did you only understand about the adults much later?
+TP0010,TOP001,deep,What did you have to grow up quickly about?
+TP0011,TOP001,playful,"At seven, what would you have banned if they'd let you run the town?"
+TP0012,TOP001,philosophical,"Do you think you're the same person as that child, or just the one who ended up with their memories?"
+TP0013,TOP001,story,Tell me about a time you got into trouble and still think you were right.
+TP0014,TOP001,share,"I believed [wrong belief] for years, and nobody corrected me."
+TP0015,TOP002,starter,"Who in your family tells the stories, and who corrects them?"
+TP0016,TOP002,starter,Every household has one odd rule. What was yours?
+TP0017,TOP002,starter,"You strike me as a middle child, or at least someone who had to negotiate a lot."
+TP0018,TOP002,follow_up,What does the rest of the family say happened?
+TP0019,TOP002,follow_up,Are you more like them than you'd admit?
+TP0020,TOP002,follow_up,Who would have taken your side on that one?
+TP0021,TOP002,light,What phrase do your relatives use that nobody else understands?
+TP0022,TOP002,light,Who in your family takes longest to say goodbye at the door?
+TP0023,TOP002,deep,What did you have to work out for yourself because nobody at home talked about it?
+TP0024,TOP002,deep,Who became family without being related to you?
+TP0025,TOP002,playful,"If your family ran a hotel, what would the reviews complain about?"
+TP0026,TOP002,philosophical,"Do we owe relatives more than we owe friends, or just something different?"
+TP0027,TOP002,story,Is there a family story that gets bigger every time it's told?
+TP0028,TOP002,share,"My [relative] could never leave a room without [habit], and now I do it too."
+TP0029,TOP003,starter,How did you meet the person you've known longest?
+TP0030,TOP003,starter,Who do you get on with that you have almost nothing in common with?
+TP0031,TOP003,starter,My theory is that most adult friendships start by sitting next to someone twice.
+TP0032,TOP003,follow_up,What did you make of them at first?
+TP0033,TOP003,follow_up,When did you realise they'd stick around?
+TP0034,TOP003,follow_up,Do the two of you still talk the way you did then?
+TP0035,TOP003,light,Which friend would you trust with a secret but not with a houseplant?
+TP0036,TOP003,light,What pointless thing did a friend last send you?
+TP0037,TOP003,deep,Have you ever lost a friend without either of you deciding it?
+TP0038,TOP003,deep,What did a friend do for you that they've probably forgotten?
+TP0039,TOP003,playful,"Your friends are planning a heist. What job do they give you, and why isn't it an important one?"
+TP0040,TOP003,philosophical,Can you be good friends with someone you don't entirely respect?
+TP0041,TOP003,story,Has a friendship of yours ever got off to a terrible start?
+TP0042,TOP003,share,I still owe a friend called [name] an apology over [small thing].
+TP0043,TOP004,starter,Where did you go with low hopes and end up loving?
+TP0044,TOP004,starter,What do you always pack and never use?
+TP0045,TOP004,starter,You look like someone who gets to the airport three hours early.
+TP0046,TOP004,follow_up,What did the first hour there feel like?
+TP0047,TOP004,follow_up,Who did you end up talking to?
+TP0048,TOP004,follow_up,"Would it be the same if you went back, do you think?"
+TP0049,TOP004,light,"Window, aisle, or please don't put me on a plane?"
+TP0050,TOP004,light,Ever had a really good meal in a station or a car park?
+TP0051,TOP004,deep,Has a place ever made you feel more like yourself than home does?
+TP0052,TOP004,deep,"Which trip changed something after you got back, not while you were there?"
+TP0053,TOP004,playful,You have to be a tourist in your own town this weekend. What overpriced thing are you buying?
+TP0054,TOP004,philosophical,Can you really see a place if nobody there needs anything from you?
+TP0055,TOP004,story,Did anything good ever come out of a missed connection?
+TP0056,TOP004,share,"I got stranded in [place] once, and the person who sorted it out was [who]."
+TP0057,TOP005,starter,What do you cook when you can't be bothered to cook?
+TP0058,TOP005,starter,What dish have you never got quite as good as the person who used to make it?
+TP0059,TOP005,starter,I suspect you have strong views about how eggs should be done.
+TP0060,TOP005,follow_up,What's the step everyone gets wrong?
+TP0061,TOP005,follow_up,Who taught you to do it that way?
+TP0062,TOP005,follow_up,"Did anyone ever write that recipe down, or is it all by eye?"
+TP0063,TOP005,light,What do you put on toast that other people find upsetting?
+TP0064,TOP005,light,"Is soup a proper meal, or a hot drink with ideas?"
+TP0065,TOP005,deep,Is there a dish you can't eat now because of who it reminds you of?
+TP0066,TOP005,deep,What food tells you that somebody is looking after you?
+TP0067,TOP005,playful,Which vegetable has the worst public image and needs a better agent?
+TP0068,TOP005,philosophical,"If a recipe changes a little every time it's handed down, when does it stop being the same dish?"
+TP0069,TOP005,story,Tell me about a meal you served that went properly wrong.
+TP0070,TOP005,share,The only thing I make that people ask for twice is [dish].
+TP0071,TOP006,starter,What did you think was normal until you stayed at someone else's house?
+TP0072,TOP006,starter,"When a guest turns up at your door, what has to happen in the first five minutes?"
+TP0073,TOP006,starter,"Some places treat being on time as a virtue, and others treat it as a mild insult."
+TP0074,TOP006,follow_up,"Is that a whole-country thing, or more your corner of it?"
+TP0075,TOP006,follow_up,What would happen if a guest got it wrong?
+TP0076,TOP006,follow_up,Do younger people still bother with it?
+TP0077,TOP006,light,Which sweet or snack from where you grew up do visitors refuse to finish?
+TP0078,TOP006,light,Which part of a wedding goes on far too long where you grew up?
+TP0079,TOP006,deep,Which part of how you were raised have you kept on purpose?
+TP0080,TOP006,deep,Have you ever felt foreign somewhere you were supposed to belong?
+TP0081,TOP006,playful,You're writing an honest tourist leaflet for the place you know best. What's the first warning?
+TP0082,TOP006,philosophical,"Can you ever really join a culture, or only be a very good guest?"
+TP0083,TOP006,story,When did you get a custom wrong in front of everyone?
+TP0084,TOP006,share,"It took me years to notice that where I'm from, we never [habit] out loud."
+TP0085,TOP007,starter,What was playing in the house or the car when you were too young to choose?
+TP0086,TOP007,starter,What song do you turn up even when the windows are open?
+TP0087,TOP007,starter,I'd bet there's one album you know every breath of.
+TP0088,TOP007,follow_up,Do you remember where you were when you first heard it?
+TP0089,TOP007,follow_up,"Is it the words that get you, or something in the sound?"
+TP0090,TOP007,follow_up,"Have you ever seen them live, or would that spoil it?"
+TP0091,TOP007,light,"Which song clears a dance floor, but you'd request it anyway?"
+TP0092,TOP007,light,What lyric did you get wrong for years?
+TP0093,TOP007,deep,Is there a song you have to skip because it's too much?
+TP0094,TOP007,deep,"Whose taste in music shaped yours, and do they know?"
+TP0095,TOP007,playful,"You have to apologise to someone, but only by picking a song. What do you play?"
+TP0096,TOP007,philosophical,"Why do sad songs cheer people up, do you think?"
+TP0097,TOP007,story,Ever been at a gig and wondered how on earth you'd got there?
+TP0098,TOP007,share,I can't hear [song] without being back in [place] with [person].
+TP0099,TOP008,starter,What film did you see far too young?
+TP0100,TOP008,starter,"What could you start watching from any point, even with ten minutes left?"
+TP0101,TOP008,starter,I have you down as someone who talks during films and denies it.
+TP0102,TOP008,follow_up,Which scene do you actually replay in your head?
+TP0103,TOP008,follow_up,Did you like it more or less the second time?
+TP0104,TOP008,follow_up,Who were you watching it with?
+TP0105,TOP008,light,What terrible film would you defend in court?
+TP0106,TOP008,light,"Subtitles on for everything, or does that drive you mad?"
+TP0107,TOP008,deep,Has a film ever said something you hadn't managed to say yourself?
+TP0108,TOP008,deep,Which character did you misjudge when you were younger?
+TP0109,TOP008,playful,"This week of your life is now a film. What genre is it, and who's been miscast?"
+TP0110,TOP008,philosophical,Does knowing how a film was made add to it or break the spell?
+TP0111,TOP008,story,"What made you walk out of a cinema, if you ever have?"
+TP0112,TOP008,share,"The film that got me was [unlikely film], and I was on a [form of transport] at the time."
+TP0113,TOP009,starter,"What's on your walls at the moment, and how did it get there?"
+TP0114,TOP009,starter,What have you stood in front of and not wanted to leave?
+TP0115,TOP009,starter,I reckon most people spend longer reading the label than looking at the picture.
+TP0116,TOP009,follow_up,"What did you see first, the whole thing or one bit of it?"
+TP0117,TOP009,follow_up,Would you want to live with it every day?
+TP0118,TOP009,follow_up,Did you find out anything about who made it?
+TP0119,TOP009,light,Which famous picture leaves you completely cold?
+TP0120,TOP009,light,What did you use to draw in the margins at school?
+TP0121,TOP009,deep,"When did you stop drawing, and was there a reason?"
+TP0122,TOP009,deep,What have you made that you never showed anyone?
+TP0123,TOP009,playful,You can put one thing in the middle of the nearest roundabout. What goes up?
+TP0124,TOP009,philosophical,"If a painting moves you and then turns out to be a fake, was the feeling fake too?"
+TP0125,TOP009,story,Do you own any art that has a better story than it has technique?
+TP0126,TOP009,share,"There's a picture of [subject] I keep going back to, and I still can't say why."
+TP0127,TOP010,starter,What's the oldest gadget you still use every day?
+TP0128,TOP010,starter,What did your first phone do that you miss?
+TP0129,TOP010,starter,You look like a person with forty tabs open.
+TP0130,TOP010,follow_up,What would have to happen before you replaced it?
+TP0131,TOP010,follow_up,How did you manage before you had that?
+TP0132,TOP010,follow_up,Who do you ring when it stops working?
+TP0133,TOP010,light,What do you still insist on doing on paper?
+TP0134,TOP010,light,Which notification would you happily never hear again?
+TP0135,TOP010,deep,What did screens take from you that you'd like back?
+TP0136,TOP010,deep,Do you have a voicemail or a message you can't bring yourself to delete?
+TP0137,TOP010,playful,One household appliance gets to speak honestly about you. Which are you most worried about?
+TP0138,TOP010,philosophical,Is a tool still a choice once everyone has to have one?
+TP0139,TOP010,story,When did a device pick the worst possible moment to let you down?
+TP0140,TOP010,share,I still have a [old device] in a drawer because [reason].
+TP0141,TOP011,starter,Is there anything you've started using AI for that surprised you?
+TP0142,TOP011,starter,"Do people around you talk about AI constantly, or is that just the people I know?"
+TP0143,TOP011,starter,"I go back and forth between impressed and slightly uneasy, sometimes in the same minute."
+TP0144,TOP011,follow_up,"Did you check it, or just go with it?"
+TP0145,TOP011,follow_up,What would you never hand over to it?
+TP0146,TOP011,follow_up,Did you tell anyone you'd used it?
+TP0147,TOP011,light,Do you say please and thank you to it?
+TP0148,TOP011,light,What dull chore would you give a robot tomorrow?
+TP0149,TOP011,deep,What would you be sad to see people stop doing for themselves?
+TP0150,TOP011,deep,"If a machine could make the thing you love making, would you still bother to learn it?"
+TP0151,TOP011,playful,An AI writes your out-of-office reply with no supervision. What does it give away?
+TP0152,TOP011,philosophical,"If a machine comforts you and it works, does it matter that nobody was there?"
+TP0153,TOP011,story,When was it completely sure of itself and completely wrong?
+TP0154,TOP011,share,"I asked a chatbot for help with [task], and it got [detail] right and [detail] badly wrong."
+TP0155,TOP012,starter,What fact did you learn once and never get over?
+TP0156,TOP012,starter,Did you ever do an experiment at school that went wrong?
+TP0157,TOP012,starter,I've had aeroplanes explained to me three times and I still think it's nerve that keeps them up.
+TP0158,TOP012,follow_up,Where did you pick that up?
+TP0159,TOP012,follow_up,Does knowing that change how you look at it?
+TP0160,TOP012,follow_up,Which part still doesn't make sense to you?
+TP0161,TOP012,light,"Do you read the whole article, or read the headline and then tell everyone?"
+TP0162,TOP012,light,Space or the deep sea: which would you rather have explained to you?
+TP0163,TOP012,deep,Is there a question you'd want answered even if you didn't like the answer?
+TP0164,TOP012,deep,"What did you stop being curious about, and when?"
+TP0165,TOP012,playful,You've won a research grant to study something completely petty. What is it?
+TP0166,TOP012,philosophical,Does explaining a rainbow take anything away from it?
+TP0167,TOP012,story,"What have you tried to test at home, and what did it do to the kitchen?"
+TP0168,TOP012,share,"I found out recently that [surprising fact], and I've been boring people with it ever since."
+TP0169,TOP013,starter,What was your street or building before it was what it is now?
+TP0170,TOP013,starter,What's the oldest thing you've ever held?
+TP0171,TOP013,starter,I always want to know what people in old photographs were doing a minute before.
+TP0172,TOP013,follow_up,How did you find that out?
+TP0173,TOP013,follow_up,Is anyone still around who remembers it?
+TP0174,TOP013,follow_up,What do people round there say about it now?
+TP0175,TOP013,light,"Do you stop and read the plaques, or walk straight past them?"
+TP0176,TOP013,light,What did school make boring that turned out to be brilliant?
+TP0177,TOP013,deep,Which bit of history did you live through without noticing it was history?
+TP0178,TOP013,deep,Is there something from back then that your family or community doesn't talk about?
+TP0179,TOP013,playful,You're sent back two hundred years with only what's in your head. How do you fail to impress anyone?
+TP0180,TOP013,philosophical,Can we judge people in the past by rules they'd never heard of?
+TP0181,TOP013,story,What's a story about your town that isn't in any book?
+TP0182,TOP013,share,"Someone in my family once [event], and I only heard about it when [occasion]."
+TP0183,TOP014,starter,What do you do when you're nervous that you hope nobody notices?
+TP0184,TOP014,starter,"Do you remember names, faces, or neither?"
+TP0185,TOP014,starter,My brain saves every embarrassing thing I've said for about three in the morning.
+TP0186,TOP014,follow_up,When did you first notice you do that?
+TP0187,TOP014,follow_up,"Does it happen with everybody, or only certain people?"
+TP0188,TOP014,follow_up,What usually snaps you out of it?
+TP0189,TOP014,light,What tiny decision takes you far too long?
+TP0190,TOP014,light,"Do you talk to yourself, and are you polite about it?"
+TP0191,TOP014,deep,What reaction of yours do you understand perfectly and still can't stop?
+TP0192,TOP014,deep,When did you last catch your own memory lying to you?
+TP0193,TOP014,playful,Your inner voice has gone on strike. What are its demands?
+TP0194,TOP014,philosophical,"If you could see every reason behind a choice you made, would it still feel like yours?"
+TP0195,TOP014,story,"Who have you badly misread, and how did you find out?"
+TP0196,TOP014,share,"I've realised I always [habit] when I'm [feeling], and I thought I was hiding it."
+TP0197,TOP015,starter,What question have you been carrying around lately without an answer?
+TP0198,TOP015,starter,"Is there something that feels obviously wrong to you, and you can't explain why?"
+TP0199,TOP015,starter,"Children ask better questions than philosophers, mostly because they don't stop at the second one."
+TP0200,TOP015,follow_up,What would change your answer?
+TP0201,TOP015,follow_up,Would you say the same about a stranger?
+TP0202,TOP015,follow_up,Where does that stop being true for you?
+TP0203,TOP015,light,At what point is a cup of tea officially cold?
+TP0204,TOP015,light,"If you've borrowed a book for ten years, whose is it?"
+TP0205,TOP015,deep,What would you still do if nobody ever found out you'd done it?
+TP0206,TOP015,deep,Which belief of yours would be the hardest to give up?
+TP0207,TOP015,playful,"You may ask the universe one question, but it's in a bad mood. How do you word it?"
+TP0208,TOP015,philosophical,"Is a good life one that feels good, or one that looks good when you add it up?"
+TP0209,TOP015,story,What's the smallest thing that ever sent you off into big thoughts?
+TP0210,TOP015,share,"I keep changing my mind about whether [question], usually depending on [circumstance]."
+TP0211,TOP016,starter,What's a small thing people do that tells you they're paying attention?
+TP0212,TOP016,starter,Who do you know that's really good at being in a couple? What do they do?
+TP0213,TOP016,starter,You learn more about a person putting up a tent with them than over ten dinners.
+TP0214,TOP016,follow_up,"Did you notice that at the time, or only looking back?"
+TP0215,TOP016,follow_up,Is that something you do for other people too?
+TP0216,TOP016,follow_up,"How did you patch it up, if you did?"
+TP0217,TOP016,light,"Separate duvets: the end of romance, or the secret to it?"
+TP0218,TOP016,light,What deal-breaker of yours sounds ridiculous out loud?
+TP0219,TOP016,deep,What did you pick up about love from watching the people around you?
+TP0220,TOP016,deep,What do you find hard to ask for?
+TP0221,TOP016,playful,Everyone gets an annual review from the people they live near or love. What's flagged on yours?
+TP0222,TOP016,philosophical,"Does loving someone mean knowing them completely, or leaving them some mystery?"
+TP0223,TOP016,story,"What tiny thing turned into a huge row, and what was it really about?"
+TP0224,TOP016,share,The kindest thing anyone's done for me without being asked was [act].
+TP0225,TOP017,starter,"Do you have a dream that keeps coming back, or are yours all one-offs?"
+TP0226,TOP017,starter,What did you daydream about when you should have been listening?
+TP0227,TOP017,starter,Everyone's dreams seem to include a building that's nearly their old school.
+TP0228,TOP017,follow_up,Who turned up in it?
+TP0229,TOP017,follow_up,What mood were you in when you woke up?
+TP0230,TOP017,follow_up,Did you ever tell the person who was in it?
+TP0231,TOP017,light,Have you ever been cross with someone all day for something they did in your dream?
+TP0232,TOP017,light,"Do you dream in colour, or have you never checked?"
+TP0233,TOP017,deep,Is there a dream you let go of without telling anybody?
+TP0234,TOP017,deep,What did you once want badly that you're glad you never got?
+TP0235,TOP017,playful,Last night's dream is getting a sequel. What does the studio insist on changing?
+TP0236,TOP017,philosophical,"If a dream makes you properly happy for ten minutes, does it count?"
+TP0237,TOP017,story,"Go on, what ridiculous plot did your brain come up with last?"
+TP0238,TOP017,share,I have this dream where I'm in [place] and I've forgotten [thing].
+TP0239,TOP018,starter,What are you quietly trying to get better at this year?
+TP0240,TOP018,starter,What have you been about to start for ages?
+TP0241,TOP018,starter,You've got the look of somebody with a secret project.
+TP0242,TOP018,follow_up,What's the first dull step?
+TP0243,TOP018,follow_up,Who knows about this so far?
+TP0244,TOP018,follow_up,What would count as enough?
+TP0245,TOP018,light,What completely pointless record would you like to hold?
+TP0246,TOP018,light,"Who's the most driven person you know, and are they any fun on holiday?"
+TP0247,TOP018,deep,Have you ever chased an ambition that turned out to belong to somebody else?
+TP0248,TOP018,deep,"When you picture things having gone well, what does an ordinary Tuesday look like?"
+TP0249,TOP018,playful,The local paper runs a story about you in ten years. What's the slightly disappointing headline?
+TP0250,TOP018,philosophical,"Is it better to aim high and miss, or aim at something you'd actually enjoy?"
+TP0251,TOP018,story,What did you work towards for ages that felt odd once you got there?
+TP0252,TOP018,share,"I've told almost nobody this, but I'd like to [ambition] before [time]."
+TP0253,TOP019,starter,What can you do now that would have terrified you five years ago?
+TP0254,TOP019,starter,"What habit finally stuck, and what was the silly reason it did?"
+TP0255,TOP019,starter,Half of growing up is leaving the party when you actually want to.
+TP0256,TOP019,follow_up,What did the bad days look like?
+TP0257,TOP019,follow_up,Did anyone notice before you did?
+TP0258,TOP019,follow_up,What did you have to drop to make room for it?
+TP0259,TOP019,light,Which self-improvement fad did you last exactly four days on?
+TP0260,TOP019,light,What are you stubbornly never going to improve?
+TP0261,TOP019,deep,What do you forgive in other people and not in yourself?
+TP0262,TOP019,deep,Which part of your younger self do you miss?
+TP0263,TOP019,playful,Your worst habit is having a farewell party. Who turns up?
+TP0264,TOP019,philosophical,"Do people change, or do they just get better at being themselves?"
+TP0265,TOP019,story,Tell me about a time you behaved better than you expected to.
+TP0266,TOP019,share,"I used to be awful at [thing], and what helped was embarrassingly simple: [what helped]."
+TP0267,TOP020,starter,"What did you first save up for, all on your own?"
+TP0268,TOP020,starter,"What do you happily pay extra for, and what do you flatly refuse to?"
+TP0269,TOP020,starter,Everyone's stingy about one thing. It's usually parking or batteries.
+TP0270,TOP020,follow_up,Do you still have it?
+TP0271,TOP020,follow_up,Was it worth it in the end?
+TP0272,TOP020,follow_up,Where do you think you got that from?
+TP0273,TOP020,light,Ever found something brilliant that somebody else was throwing out?
+TP0274,TOP020,light,Which subscription are you pretending you'll cancel?
+TP0275,TOP020,deep,"How was money talked about where you grew up, if it was?"
+TP0276,TOP020,deep,Have you ever made a choice that cost you but let you sleep?
+TP0277,TOP020,playful,You find a twenty in an old coat. How is it gone by tonight?
+TP0278,TOP020,philosophical,"Is there an amount where money stops making things easier, or does the finish line just move?"
+TP0279,TOP020,story,What's the worst thing you've ever bought with complete confidence?
+TP0280,TOP020,share,"I once spent far too much on [thing], and I'd do it again."
+TP0281,TOP021,starter,Did you ever sell anything as a kid?
+TP0282,TOP021,starter,Which business near you do you really want to survive?
+TP0283,TOP021,starter,"There's always one shop unit where everything fails, and I want to know why."
+TP0284,TOP021,follow_up,Who was the first person to pay for it?
+TP0285,TOP021,follow_up,What did nobody warn you you'd have to deal with?
+TP0286,TOP021,follow_up,"When did you know it was working, or that it wasn't?"
+TP0287,TOP021,light,What business idea do you have every time you're stuck in a queue?
+TP0288,TOP021,light,Shop names can be gloriously bad. Got one for me?
+TP0289,TOP021,deep,What would you keep doing even if it never made a profit?
+TP0290,TOP021,deep,Did you ever have to close something you'd built?
+TP0291,TOP021,playful,"You have to open a shop that sells only one thing. What is it, and how long before you close?"
+TP0292,TOP021,philosophical,Is taking a risk brave if somebody else is paying for it?
+TP0293,TOP021,story,Tell me about an idea of yours that nearly worked.
+TP0294,TOP021,share,"I once tried to make money from [scheme], and my only customer was [who]."
+TP0295,TOP022,starter,"What keeps you busy these days, paid or otherwise?"
+TP0296,TOP022,starter,What did you think you'd end up doing?
+TP0297,TOP022,starter,Nobody's job is ever quite what it sounds like on paper.
+TP0298,TOP022,follow_up,What part of that would surprise people?
+TP0299,TOP022,follow_up,How did you fall into it?
+TP0300,TOP022,follow_up,What happens on a bad day?
+TP0301,TOP022,light,Which office phrase would you make illegal?
+TP0302,TOP022,light,Ever had a job title that meant nothing at all?
+TP0303,TOP022,deep,What have you been good at that you didn't actually like?
+TP0304,TOP022,deep,What would you want people to say you were like to work with?
+TP0305,TOP022,playful,You're swapping lives with the next person who walks in. Who are you hoping for?
+TP0306,TOP022,philosophical,"Should work mean something, or is it fine if it just pays for the things that do?"
+TP0307,TOP022,story,"Did you ever sit through an interview and think, this can't be real?"
+TP0308,TOP022,share,"I ended up doing [work] because of [accident], not because of any plan."
+TP0309,TOP023,starter,Which teacher can you still hear in your head?
+TP0310,TOP023,starter,What did you learn outside school that's been more use than anything in it?
+TP0311,TOP023,starter,You were either a front-row person or a sit-by-the-radiator person.
+TP0312,TOP023,follow_up,What did they do that the others didn't?
+TP0313,TOP023,follow_up,Did you ever go back and tell them?
+TP0314,TOP023,follow_up,Has it come in handy since?
+TP0315,TOP023,light,What did you learn by heart that you can still recite?
+TP0316,TOP023,light,What item in a pencil case gave you status at your school?
+TP0317,TOP023,deep,"What were you told you were bad at, and did you believe it?"
+TP0318,TOP023,deep,What do you wish someone had had the patience to explain to you?
+TP0319,TOP023,playful,You can add one compulsory lesson to every school. What's it called?
+TP0320,TOP023,philosophical,Is a school's job to make people useful or to make them curious?
+TP0321,TOP023,story,"Which lesson went completely off the rails, and whose fault was it?"
+TP0322,TOP023,share,"The only thing I remember from [subject] is [odd fact], and I've used it [number] times."
+TP0323,TOP024,starter,What counts as an adventure within an hour of your front door?
+TP0324,TOP024,starter,When were you last properly out of your depth?
+TP0325,TOP024,starter,I've a feeling you'd be calm in a crisis and furious about a lost sock.
+TP0326,TOP024,follow_up,"At what point did you think, this was a mistake?"
+TP0327,TOP024,follow_up,What did you eat when it was over?
+TP0328,TOP024,follow_up,Who'd you want with you if you did it again?
+TP0329,TOP024,light,"Tent, hut, or hotel with a view of other people's tents?"
+TP0330,TOP024,light,"What would you never do, no matter how nicely someone asked?"
+TP0331,TOP024,deep,Have you ever been braver for someone else than you'd be for yourself?
+TP0332,TOP024,deep,What have you done that took real nerve and didn't look like it?
+TP0333,TOP024,playful,Our expedition has a bus pass and lunch money. Where are we going?
+TP0334,TOP024,philosophical,Is it still an adventure if you know you'll be fine?
+TP0335,TOP024,story,"Tell me about a plan that was a bad idea from the start, and you went anyway."
+TP0336,TOP024,share,"I once said yes to [activity] without asking a single question, and [what happened]."
+TP0337,TOP025,starter,"What kind of moving about do you actually enjoy, if any?"
+TP0338,TOP025,starter,"Who last dragged you to a class, and have you forgiven them?"
+TP0339,TOP025,starter,Nobody has ever looked dignified getting out of a wetsuit.
+TP0340,TOP025,follow_up,What got you through the first few weeks?
+TP0341,TOP025,follow_up,Is there someone who makes you turn up?
+TP0342,TOP025,follow_up,What goes through your head in the middle of it?
+TP0343,TOP025,light,How do you feel about people who can run and chat at the same time?
+TP0344,TOP025,light,What bit of old kit should you have thrown out years ago?
+TP0345,TOP025,deep,When have you been grateful to your body for something ordinary?
+TP0346,TOP025,deep,Did anyone put you off exercise when you were young? What did they say?
+TP0347,TOP025,playful,"You can win a medal in any event, as long as you invent it. What's the event?"
+TP0348,TOP025,philosophical,"Is discipline something you have, or something you arrange?"
+TP0349,TOP025,story,What physical thing were you truly terrible at the first time you tried?
+TP0350,TOP025,share,"I gave [activity] a go for [length of time], and the bit I liked was [detail]."
+TP0351,TOP026,starter,What home remedy does everyone you know swear by?
+TP0352,TOP026,starter,What do you do when you feel a cold coming on?
+TP0353,TOP026,starter,Tea seems to be the official treatment for absolutely everything.
+TP0354,TOP026,follow_up,"Does it actually work, or is it more the being looked after?"
+TP0355,TOP026,follow_up,"What did people do that helped, and what didn't?"
+TP0356,TOP026,follow_up,How are you finding the day-to-day of it?
+TP0357,TOP026,light,"What kind of patient are you: silent, dramatic or in denial?"
+TP0358,TOP026,light,Somebody must have made you try a mad cure for hiccups.
+TP0359,TOP026,deep,What do people tend to get wrong when someone's ill?
+TP0360,TOP026,deep,Has your idea of a good day changed over the years?
+TP0361,TOP026,playful,A doctor prescribes exactly what you were hoping to hear. What's on the note?
+TP0362,TOP026,philosophical,"Is being healthy about how long you last, or what you can still enjoy?"
+TP0363,TOP026,story,Has a stranger or a nurse ever been unexpectedly kind to you at a bad moment?
+TP0364,TOP026,share,"When I was laid up with [minor illness], the thing that helped most was [small thing]."
+TP0365,TOP027,starter,What do you do that would take more than five minutes to explain?
+TP0366,TOP027,starter,What did you take up with great excitement and quietly put down again?
+TP0367,TOP027,starter,"There's a cupboard somewhere in your home full of abandoned equipment, isn't there?"
+TP0368,TOP027,follow_up,What's the bit that beginners always underestimate?
+TP0369,TOP027,follow_up,How much of your home does it take up now?
+TP0370,TOP027,follow_up,Are the other people who do it as odd as I'm hoping?
+TP0371,TOP027,light,What would your search history say you're into this month?
+TP0372,TOP027,light,"Are you a person who does the hobby, or a person who buys the kit for the hobby?"
+TP0373,TOP027,deep,What do you do that has no point at all and matters to you anyway?
+TP0374,TOP027,deep,Has a hobby ever got you through a bad patch?
+TP0375,TOP027,playful,Your hobby has just been made illegal. What gives you away?
+TP0376,TOP027,philosophical,Does a hobby stay a hobby once someone offers to pay you for it?
+TP0377,TOP027,story,Who's to blame for the strangest thing you've ever got into?
+TP0378,TOP027,share,"I've become slightly obsessed with [hobby], and it started because of [person or accident]."
+TP0379,TOP028,starter,"Do you follow a team, or did you get handed one at birth?"
+TP0380,TOP028,starter,Which defeat are you still not over?
+TP0381,TOP028,starter,"Something about you says Olympics only, but very seriously."
+TP0382,TOP028,follow_up,Who were you with when that happened?
+TP0383,TOP028,follow_up,What do the rival fans say about it?
+TP0384,TOP028,follow_up,Would you still follow them if they dropped two divisions?
+TP0385,TOP028,light,"Which sport makes no sense to you, even after someone's explained it?"
+TP0386,TOP028,light,What do you eat during a match you don't care about?
+TP0387,TOP028,deep,"What did being on a team, or being left off one, teach you early?"
+TP0388,TOP028,deep,Have you ever wanted to win something so much it worried you?
+TP0389,TOP028,playful,"You can add one rule to any sport. Which sport, and what chaos follows?"
+TP0390,TOP028,philosophical,"Why do we say ""we won"" when we were sitting on a sofa?"
+TP0391,TOP028,story,Were you ever there in person for something people still talk about?
+TP0392,TOP028,share,"My finest sporting moment was [modest achievement], and I've been living off it since [year]."
+TP0393,TOP029,starter,What are you halfway through and not admitting you've given up on?
+TP0394,TOP029,starter,What book have you given away more than once?
+TP0395,TOP029,starter,Lending someone a book is really just giving it away slowly.
+TP0396,TOP029,follow_up,What was going on in your life when you read it?
+TP0397,TOP029,follow_up,Who would you not recommend it to?
+TP0398,TOP029,follow_up,Did the ending earn it?
+TP0399,TOP029,light,"Do you fold the corner, or are you a civilised person?"
+TP0400,TOP029,light,What's been sitting by your bed the longest?
+TP0401,TOP029,deep,Which book got to you at exactly the right moment?
+TP0402,TOP029,deep,Is there a character you understood a bit too well?
+TP0403,TOP029,playful,Your life story has footnotes. What's the longest one about?
+TP0404,TOP029,philosophical,Does it matter if a brilliant book was written by someone awful?
+TP0405,TOP029,story,Somewhere there's a book you borrowed and never gave back. Whose is it?
+TP0406,TOP029,share,"I've started [book] more than once, and I always stop at [point]."
+TP0407,TOP030,starter,Where are you usually when a good idea turns up?
+TP0408,TOP030,starter,"What's the last thing you made, even if it was a mess?"
+TP0409,TOP030,starter,I don't believe people who say they've no imagination. They've all rehearsed an argument in the shower.
+TP0410,TOP030,follow_up,What was wrong with the first version?
+TP0411,TOP030,follow_up,How do you know when to stop fiddling with it?
+TP0412,TOP030,follow_up,Was there an accident you decided to keep?
+TP0413,TOP030,light,"What did you build out of cardboard, cushions or mud when you were small?"
+TP0414,TOP030,light,Do you work better with a deadline or a biscuit?
+TP0415,TOP030,deep,Who made you feel you were allowed to make things?
+TP0416,TOP030,deep,Which piece of your own work was the hardest to show people?
+TP0417,TOP030,playful,"You have a week, a shed and unlimited glue. What exists by Sunday?"
+TP0418,TOP030,philosophical,"Is anything really original, or is it all very good mixing?"
+TP0419,TOP030,story,"Tell me about something you made for someone, and how they took it."
+TP0420,TOP030,share,"I'm in the middle of making [thing], and it currently looks like [unflattering comparison]."
+TP0421,TOP031,starter,That looks like it has a story. Where did you find it?
+TP0422,TOP031,starter,What did you wear at fifteen that you thought was the height of style?
+TP0423,TOP031,starter,I'd guess you've got one jacket that's been through everything with you.
+TP0424,TOP031,follow_up,Did anybody try to stop you?
+TP0425,TOP031,follow_up,What do you feel like when you've got it on?
+TP0426,TOP031,follow_up,Would you wear it again now?
+TP0427,TOP031,light,"What have you suffered in for the sake of an occasion? Shoes, I assume."
+TP0428,TOP031,light,Which colour has never once suited you?
+TP0429,TOP031,deep,When have you dressed for the person you wanted people to think you were?
+TP0430,TOP031,deep,Is there something in your wardrobe that belonged to someone else first?
+TP0431,TOP031,playful,"You can only wear one outfit for a year, like a cartoon character. What is it?"
+TP0432,TOP031,philosophical,"Are clothes more for us, or for whoever's looking?"
+TP0433,TOP031,story,When did your clothes let you down in public?
+TP0434,TOP031,share,"I bought [item] for one occasion, and I've worn it [number] times since."
+TP0435,TOP032,starter,Which building round here would you save if they started knocking things down?
+TP0436,TOP032,starter,What did the front door look like at the first place you remember living?
+TP0437,TOP032,starter,"Some rooms make everyone whisper, and I can never work out what does it."
+TP0438,TOP032,follow_up,What was it like inside when it was busy?
+TP0439,TOP032,follow_up,Which corner would you always head for?
+TP0440,TOP032,follow_up,What did they put there instead?
+TP0441,TOP032,light,What's the ugliest building you're secretly fond of?
+TP0442,TOP032,light,Big windows or thick walls?
+TP0443,TOP032,deep,Where have you felt most at home that wasn't yours?
+TP0444,TOP032,deep,Has a building ever let you know you weren't meant to be there?
+TP0445,TOP032,playful,You're adding one secret room to the next place you live. What's behind the bookcase?
+TP0446,TOP032,philosophical,"Does where you live shape you, or do you shape it?"
+TP0447,TOP032,story,Is there a place that's been demolished that you could still walk round in your head?
+TP0448,TOP032,share,I used to walk past [building] all the time and only looked up when [event].
+TP0449,TOP033,starter,Is there a tree you know personally?
+TP0450,TOP033,starter,"What's growing, or failing to grow, on your windowsill?"
+TP0451,TOP033,starter,I can never decide if the sea is calming or just very good at ignoring us.
+TP0452,TOP033,follow_up,What time of year is it at its best?
+TP0453,TOP033,follow_up,"Do you go there alone, or is it somewhere you take people?"
+TP0454,TOP033,follow_up,What did it sound like?
+TP0455,TOP033,light,What creature would you least like to find in the bath?
+TP0456,TOP033,light,Which season turns you into a worse person?
+TP0457,TOP033,deep,What's gone from the outdoors you knew when you were younger?
+TP0458,TOP033,deep,When did you last feel small in a good way?
+TP0459,TOP033,playful,"You wake up as a garden bird. Are you a bully at the feeder, or anxious on the fence?"
+TP0460,TOP033,philosophical,Does a view need somebody to look at it?
+TP0461,TOP033,story,Something wild must have looked straight at you once. What was it?
+TP0462,TOP033,share,"There's a spot near [place] where I go to look at [thing], and I think of it as mine."
+TP0463,TOP034,starter,Who's the worst-behaved animal you've ever lived with or near?
+TP0464,TOP034,starter,Kevin is a perfect name for a dog. Can you beat it?
+TP0465,TOP034,starter,"Cats know exactly what time it is, and they use it against us."
+TP0466,TOP034,follow_up,What's its worst habit?
+TP0467,TOP034,follow_up,"Who does it like best, and is that fair?"
+TP0468,TOP034,follow_up,How did it end up with you?
+TP0469,TOP034,light,Which animal looks to you like a person in a costume?
+TP0470,TOP034,light,Would you rather be ignored by a cat or adored by a very wet dog?
+TP0471,TOP034,deep,Has an animal ever known something was wrong before the people did?
+TP0472,TOP034,deep,Have you ever understood an animal better than you understood its owner?
+TP0473,TOP034,playful,The animals on your street hold a meeting about you. What do they agree on?
+TP0474,TOP034,philosophical,"Do you think animals get bored, or is that just us?"
+TP0475,TOP034,story,Tell me about an animal that got somewhere it absolutely should not have been.
+TP0476,TOP034,share,"At [age], I was terrified of [animal], and it started with [event]."
+TP0477,TOP035,starter,Did you grow up with any kind of faith around you?
+TP0478,TOP035,starter,"Is there a place that feels sacred to you, whatever that word means?"
+TP0479,TOP035,starter,I've met very few people who believe exactly what they were brought up to believe.
+TP0480,TOP035,follow_up,What did it feel like from the inside?
+TP0481,TOP035,follow_up,"Has that stayed with you, or faded?"
+TP0482,TOP035,follow_up,Who could you talk to about it?
+TP0483,TOP035,light,"Which hymn, chant or prayer can you still remember the tune of?"
+TP0484,TOP035,light,"Which holy day has the best food, in your experience?"
+TP0485,TOP035,deep,What do you lean on when nothing can be fixed?
+TP0486,TOP035,deep,"Have you moved towards belief over the years, or away from it?"
+TP0487,TOP035,playful,You're founding a monastery with one very relaxed vow. What is it?
+TP0488,TOP035,philosophical,Does a prayer need someone listening to be worth saying?
+TP0489,TOP035,story,Was there ever a moment you couldn't explain and didn't really want to?
+TP0490,TOP035,share,"I don't talk about it much, but [place or practice] is where I feel most settled."
+TP0491,TOP036,starter,What small bit of rudeness bothers you more than it should?
+TP0492,TOP036,starter,"If a shop gave you too much change, how much would it have to be before you went back?"
+TP0493,TOP036,starter,You can tell a lot from how a person treats whoever brings them the wrong order.
+TP0494,TOP036,follow_up,What did it cost you to stick to that?
+TP0495,TOP036,follow_up,Where's the line for you?
+TP0496,TOP036,follow_up,Would you have said that ten years ago?
+TP0497,TOP036,light,Which rule do you follow even when nobody's about?
+TP0498,TOP036,light,What harmless lie are you going to keep telling forever?
+TP0499,TOP036,deep,"Who did something once that made you think, that's how I want to be?"
+TP0500,TOP036,deep,"When did you last let yourself down, by your own standards?"
+TP0501,TOP036,playful,You're founding a tiny country. What gets people politely deported?
+TP0502,TOP036,philosophical,Is it still kindness if you hope someone notices?
+TP0503,TOP036,story,When was doing the right thing a real nuisance?
+TP0504,TOP036,share,"I once walked away from [thing] because of [principle], and I still wonder about it."
+TP0505,TOP037,starter,What do people get wrong about you in the first ten minutes?
+TP0506,TOP037,starter,"At a party, where would I find you after an hour?"
+TP0507,TOP037,starter,My guess is you plan the whole weekend away and then let someone else take the credit.
+TP0508,TOP037,follow_up,"Were you always like that, or did something bring it out?"
+TP0509,TOP037,follow_up,Would the people who've known you longest agree?
+TP0510,TOP037,follow_up,Who gets to see the other side?
+TP0511,TOP037,light,What do you do that makes you feel about ninety?
+TP0512,TOP037,light,"Do you reply straight away, or three days later with an apology?"
+TP0513,TOP037,deep,When do you feel most like you're acting?
+TP0514,TOP037,deep,Which trait of yours used to be a nuisance and now comes in useful?
+TP0515,TOP037,playful,You come with a safety leaflet. What's in the small print?
+TP0516,TOP037,philosophical,"Is there a real you underneath, or are you a bit different with everyone?"
+TP0517,TOP037,story,When did you last do something so unlike you that people commented?
+TP0518,TOP037,share,"People think I'm [trait], but at home I'm [opposite trait]."
+TP0519,TOP038,starter,What's the earliest thing you can actually picture?
+TP0520,TOP038,starter,"What day would you happily have again, exactly as it was?"
+TP0521,TOP038,starter,Odd how you can forget whole years and remember one particular carpet.
+TP0522,TOP038,follow_up,What else was in the room?
+TP0523,TOP038,follow_up,"Are you sure you remember it, or were you told it?"
+TP0524,TOP038,follow_up,Does anyone else remember it differently?
+TP0525,TOP038,light,What useless phone number or jingle is taking up space in your head?
+TP0526,TOP038,light,What's the last photo on your phone that isn't of a person?
+TP0527,TOP038,deep,Which ordinary moment did you not realise was the last one?
+TP0528,TOP038,deep,Which memory do you go back to when you need it?
+TP0529,TOP038,playful,You can wipe one embarrassing moment from everybody's head but your own. Which goes?
+TP0530,TOP038,philosophical,"If you remembered everything perfectly, would you be happier or just busier?"
+TP0531,TOP038,story,Tell me about a day that sounds boring and wasn't.
+TP0532,TOP038,share,"I can still picture [small detail] from [occasion], and nothing else about that day."
+TP0533,TOP039,starter,What happens every year in your home that would puzzle a visitor?
+TP0534,TOP039,starter,"Is there a tradition you dropped, and did anyone complain?"
+TP0535,TOP039,starter,Every tradition must have started with one person who wouldn't let it go.
+TP0536,TOP039,follow_up,Who's in charge of making sure it happens?
+TP0537,TOP039,follow_up,What happens if someone tries to skip it?
+TP0538,TOP039,follow_up,Do you know how it began?
+TP0539,TOP039,light,What do you have to eat for it to count as a celebration?
+TP0540,TOP039,light,Which festive thing do you do under protest?
+TP0541,TOP039,deep,Which tradition would you hate to be the last person doing?
+TP0542,TOP039,deep,Which celebration feels different from how it used to?
+TP0543,TOP039,playful,Invent a yearly event for the dullest week of the year. What are the rules?
+TP0544,TOP039,philosophical,Should you keep a tradition going if nobody remembers why?
+TP0545,TOP039,story,What happened the year the big celebration went wrong?
+TP0546,TOP039,share,"Every [occasion], we [odd tradition], and I'd be quite upset if it stopped."
+TP0547,TOP040,starter,"What made you laugh until it hurt, most recently?"
+TP0548,TOP040,starter,Who's the funniest person you know who'd never call themselves funny?
+TP0549,TOP040,starter,Nothing's as funny as something that happens where you're not allowed to laugh.
+TP0550,TOP040,follow_up,Did anyone else in the room find it funny?
+TP0551,TOP040,follow_up,Can you do the voice?
+TP0552,TOP040,follow_up,"Is it still funny now, or did you have to be there?"
+TP0553,TOP040,light,What joke do you love that never gets a laugh?
+TP0554,TOP040,light,"Puns: yes, no, or only when you make them?"
+TP0555,TOP040,deep,When has a joke got you through something grim?
+TP0556,TOP040,deep,Have you ever been funny to avoid saying something?
+TP0557,TOP040,playful,You have to tell a joke at a very formal banquet tonight. How badly does it go?
+TP0558,TOP040,philosophical,Can anything be funny if the right person says it?
+TP0559,TOP040,story,When did you get the giggles at the worst possible time?
+TP0560,TOP040,share,"I once made a joke to [person] about [subject], and I can still hear the silence."
+TP0561,TOP041,starter,What do people do in lifts that fascinates you?
+TP0562,TOP041,starter,What's the nicest thing you've seen someone do when they thought nobody was watching?
+TP0563,TOP041,starter,Put out free samples and watch grown adults turn into eight-year-olds.
+TP0564,TOP041,follow_up,What do you think was going on there?
+TP0565,TOP041,follow_up,"Do you do that as well, if you're honest?"
+TP0566,TOP041,follow_up,Did anybody say anything?
+TP0567,TOP041,light,What do people do on buses that should come with a fine?
+TP0568,TOP041,light,How long do you keep waving once you realise it wasn't at you?
+TP0569,TOP041,deep,What have you seen in a crisis that changed what you think of people?
+TP0570,TOP041,deep,When have you gone along with a group and wished you hadn't?
+TP0571,TOP041,playful,You're an alien sent to study this room. What goes in the first report?
+TP0572,TOP041,philosophical,"Are people basically decent, or just basically watched?"
+TP0573,TOP041,story,You must have overheard a truly odd argument at some point. Go on.
+TP0574,TOP041,share,"I saw a stranger [kind or odd act] in [place], and I've thought about it ever since."
+TP0575,TOP042,starter,You get one extra hour a day that nobody else has. Where does it go?
+TP0576,TOP042,starter,Would you rather never queue again or never lose anything again?
+TP0577,TOP042,starter,I give you about a week without electricity. Am I being generous?
+TP0578,TOP042,follow_up,What's the catch you'd be worried about?
+TP0579,TOP042,follow_up,Does your answer change if nobody ever finds out?
+TP0580,TOP042,follow_up,So who would you tell first?
+TP0581,TOP042,light,Handshakes are cancelled. What are we doing instead?
+TP0582,TOP042,light,Every door you open today leads into the same shop. Which one could you bear?
+TP0583,TOP042,deep,"If you could hear an honest recording of what people say about you, would you press play?"
+TP0584,TOP042,deep,"If you started again in a town where nobody knew you, what would you do differently?"
+TP0585,TOP042,playful,Pigeons now run the council. What's improved?
+TP0586,TOP042,philosophical,"If everyone got exactly what they deserved, would you be pleased or nervous?"
+TP0587,TOP042,story,Has anything ever happened to you that you'd have sworn only happens in made-up questions?
+TP0588,TOP042,share,"If somebody gave me a free year, I'd spend it [plan], which probably tells you something."
+TP0589,TOP043,starter,What are you looking forward to that's less than a month away?
+TP0590,TOP043,starter,"Which everyday thing will seem mad in fifty years, do you think?"
+TP0591,TOP043,starter,We were promised flying cars and got toothbrushes that need charging.
+TP0592,TOP043,follow_up,What would have to go right for that to happen?
+TP0593,TOP043,follow_up,Does that excite you or worry you?
+TP0594,TOP043,follow_up,"Is anyone already living like that, do you think?"
+TP0595,TOP043,light,What do you plan to get more difficult about with age?
+TP0596,TOP043,light,What do you hope never gets an upgrade?
+TP0597,TOP043,deep,"What do you want more of, the further on you get?"
+TP0598,TOP043,deep,What do you worry about for people younger than you?
+TP0599,TOP043,playful,A museum in the year 2300 has your kitchen on display. What does the sign get wrong?
+TP0600,TOP043,philosophical,Do we owe anything to people who haven't been born yet?
+TP0601,TOP043,story,What did you once predict with total confidence that never happened?
+TP0602,TOP043,share,"By this time next year, I'm hoping to have [plan], and so far I've done [first step]."
+TP0603,TOP044,starter,What did you have to learn twice?
+TP0604,TOP044,starter,"What piece of advice did you ignore, and were you right to?"
+TP0605,TOP044,starter,Most of the useful things I know came from being wrong in front of people.
+TP0606,TOP044,follow_up,Would you have listened if someone had told you that earlier?
+TP0607,TOP044,follow_up,How long did it take to sink in?
+TP0608,TOP044,follow_up,Do you actually follow it?
+TP0609,TOP044,light,"What should everyone know how to do by now, and you still can't?"
+TP0610,TOP044,light,What's the cheapest mistake that ever taught you something?
+TP0611,TOP044,deep,"What hard thing didn't make you stronger, just tired?"
+TP0612,TOP044,deep,What do you know now about saying sorry?
+TP0613,TOP044,playful,All your wisdom has to fit on one fridge magnet. What does it say?
+TP0614,TOP044,philosophical,Can you learn anything important from someone else's mistakes?
+TP0615,TOP044,story,Which mistake are you quite glad you made?
+TP0616,TOP044,share,"I had to learn [lesson] the hard way, by [what you did]."
+TP0617,TOP045,starter,What's happened to you that nobody believes?
+TP0618,TOP045,starter,Have you ever walked into the wrong room and had to stay?
+TP0619,TOP045,starter,You must have met a celebrity somewhere very boring. Everyone has.
+TP0620,TOP045,follow_up,What did you do in the first ten seconds?
+TP0621,TOP045,follow_up,Was anyone with you who can back this up?
+TP0622,TOP045,follow_up,Have you ever found an explanation?
+TP0623,TOP045,light,Got a good coincidence? Everyone has one.
+TP0624,TOP045,light,What's the strangest thing anyone's ever handed you?
+TP0625,TOP045,deep,"Has something odd ever shifted how you see things, even slightly?"
+TP0626,TOP045,deep,Is there an experience you only tell certain people about?
+TP0627,TOP045,playful,A film crew is recreating one hour of your life. Which hour has the strangest props?
+TP0628,TOP045,philosophical,"When something strange happens, do you want the explanation, or would you rather keep the strangeness?"
+TP0629,TOP045,story,Which completely normal evening went strange on you?
+TP0630,TOP045,share,"I once ended up in [place] with [unlikely company], and I still can't quite explain how."
+TP0631,TOP046,starter,"Your friend's new partner is dull, and they ask what you think. Well?"
+TP0632,TOP046,starter,You find a wallet with cash and no name in it. What happens next?
+TP0633,TOP046,starter,I think you'd be ruthless in a dilemma and sorry about it afterwards.
+TP0634,TOP046,follow_up,What if it was someone you didn't like?
+TP0635,TOP046,follow_up,What would tip you the other way?
+TP0636,TOP046,follow_up,Have you ever actually had to choose like that?
+TP0637,TOP046,light,"One slice left, and everyone's being polite. How long do you wait?"
+TP0638,TOP046,light,You've forgotten someone's name for the third time. Confess or bluff?
+TP0639,TOP046,deep,When have you had to choose between being honest and being kind?
+TP0640,TOP046,deep,"Is there a decision you'd make the same way again, even though it went badly?"
+TP0641,TOP046,playful,"A seagull is about to take a stranger's chips. Shout, act or film it?"
+TP0642,TOP046,philosophical,Is doing nothing ever really a neutral choice?
+TP0643,TOP046,story,Were you ever asked to keep a secret you should never have been given?
+TP0644,TOP046,share,"I had to choose between [option] and [option] once, and I settled it by [odd method]."
+TP0645,TOP047,starter,Do you know how you got your name?
+TP0646,TOP047,starter,What were you nearly called?
+TP0647,TOP047,starter,"Nobody gets to choose their own nickname, which seems unfair."
+TP0648,TOP047,follow_up,Does it feel like it suits you?
+TP0649,TOP047,follow_up,Who still calls you that?
+TP0650,TOP047,follow_up,How should I say it? I'd like to get it right.
+TP0651,TOP047,light,How has your name been mangled on a coffee cup or an envelope?
+TP0652,TOP047,light,What name would you never give a dog?
+TP0653,TOP047,deep,Did you ever want to be called something else?
+TP0654,TOP047,deep,Is there a name only one person ever used for you?
+TP0655,TOP047,playful,"You need an alias by the end of the day. Who are you, and what do you claim to do?"
+TP0656,TOP047,philosophical,Would you be a slightly different person with a different name?
+TP0657,TOP047,story,What's the story behind the oddest nickname you know?
+TP0658,TOP047,share,"I was nearly called [name], and I sometimes wonder how that person would have turned out."
+TP0659,TOP048,starter,What was the first thing anyone ever paid you to do?
+TP0660,TOP048,starter,Ever had to wear a uniform that suited nobody?
+TP0661,TOP048,starter,Something tells me you've had to smile at some very rude customers.
+TP0662,TOP048,follow_up,What was the boss like?
+TP0663,TOP048,follow_up,What did you spend the first money on?
+TP0664,TOP048,follow_up,How did it end?
+TP0665,TOP048,light,What can you still do from an old job without thinking?
+TP0666,TOP048,light,What smell takes you straight back to an old shift?
+TP0667,TOP048,deep,What did you see at work when you were young that you still think about?
+TP0668,TOP048,deep,Who looked out for you when you were new and clueless?
+TP0669,TOP048,playful,You're sent back to do one more shift at your first job. How long before you're sacked?
+TP0670,TOP048,philosophical,Should everyone have to spend a year serving other people?
+TP0671,TOP048,story,"What did you break, lose or burn in your first month somewhere?"
+TP0672,TOP048,share,"At [age], I got paid to [task], and I was [how good] at it."
+TP0673,TOP049,starter,What cheap thing makes you feel rich?
+TP0674,TOP049,starter,"What do you always buy the good version of, even when you're broke?"
+TP0675,TOP049,starter,Clean sheets are the closest most of us get to a five-star hotel.
+TP0676,TOP049,follow_up,When do you let yourself have it?
+TP0677,TOP049,follow_up,Do you share it or hide it?
+TP0678,TOP049,follow_up,Who got you into that?
+TP0679,TOP049,light,"Hot bath, long shower, or neither, just leave me alone?"
+TP0680,TOP049,light,What do you order when somebody else is paying?
+TP0681,TOP049,deep,What felt like luxury when you were young that you hardly notice now?
+TP0682,TOP049,deep,What comfort did you go without for a while and really miss?
+TP0683,TOP049,playful,"You're royalty, but only between four and five in the afternoon. What gets done?"
+TP0684,TOP049,philosophical,Does a treat stop being a treat once you have it every day?
+TP0685,TOP049,story,What did you get yourself on a bad day that actually helped?
+TP0686,TOP049,share,"I always keep [treat] in [hiding place], and I'd rather that didn't get out."
+TP0687,TOP050,starter,Who's the character on your street?
+TP0688,TOP050,starter,Which local shop would you be lost without?
+TP0689,TOP050,starter,I bet there's a group chat near you that gets very heated about bins.
+TP0690,TOP050,follow_up,What was it like when you first moved in?
+TP0691,TOP050,follow_up,Do people actually talk to each other there?
+TP0692,TOP050,follow_up,What's changed most about it?
+TP0693,TOP050,light,What do you know about your neighbours only from their noises?
+TP0694,TOP050,light,Where's the best bench within walking distance?
+TP0695,TOP050,deep,Where did you live without ever feeling you lived there?
+TP0696,TOP050,deep,What would make you stay somewhere for good?
+TP0697,TOP050,playful,Your street is putting on a musical. Who gets the big solo?
+TP0698,TOP050,philosophical,What makes a place a community and not just some houses near each other?
+TP0699,TOP050,story,Has the whole street ever ended up outside at once? What had happened?
+TP0700,TOP050,share,"Near me, there's a [person or animal] who always [habit], and I'd miss it."
+TP0701,TOP051,starter,What have you moved from home to home without ever using?
+TP0702,TOP051,starter,What's in your pocket or bag that's been there far too long?
+TP0703,TOP051,starter,"That thing on the shelf looks out of place, so I'm assuming it's important."
+TP0704,TOP051,follow_up,Where was it before you had it?
+TP0705,TOP051,follow_up,Would anyone else know what it means?
+TP0706,TOP051,follow_up,Has it ever nearly been thrown away?
+TP0707,TOP051,light,What's lurking in the drawer where everything ends up?
+TP0708,TOP051,light,Which mug are other people not allowed to use?
+TP0709,TOP051,deep,What do you own that's worth nothing and can't be replaced?
+TP0710,TOP051,deep,What do you wish you'd kept?
+TP0711,TOP051,playful,"Your belongings vote one of their own out. Who goes, and was it close?"
+TP0712,TOP051,philosophical,"Is the memory in the object, or would it be fine without it?"
+TP0713,TOP051,story,What's the oddest thing you've carried home from somewhere?
+TP0714,TOP051,share,"I've kept a [object] since [time], and it's useless except that [reason]."
+TP0715,TOP052,starter,What smell would you bottle if you could?
+TP0716,TOP052,starter,What could you hear from your bed when you were little?
+TP0717,TOP052,starter,Somebody should sell the smell of rain on a hot pavement.
+TP0718,TOP052,follow_up,Where does that take you?
+TP0719,TOP052,follow_up,When did you last come across it?
+TP0720,TOP052,follow_up,"Is it the smell itself, or who you were with?"
+TP0721,TOP052,light,What sound makes you unreasonably angry?
+TP0722,TOP052,light,What smells wonderful and tastes of nothing?
+TP0723,TOP052,deep,What sound tells you that you're home?
+TP0724,TOP052,deep,Is there a voice you'd know anywhere?
+TP0725,TOP052,playful,You're launching a candle called Tuesday Afternoon. What's in it?
+TP0726,TOP052,philosophical,Could you ever describe a smell to someone who's never smelled it?
+TP0727,TOP052,story,Has a smell ever stopped you in the street?
+TP0728,TOP052,share,"One whiff of [smell] and I'm [age] again, waiting for [person or thing]."
+TP0729,TOP053,starter,What food did you hate and now can't get enough of?
+TP0730,TOP053,starter,Who have you completely changed your mind about?
+TP0731,TOP053,starter,I've got a few opinions I only keep because I've argued for them so long.
+TP0732,TOP053,follow_up,What was the first crack?
+TP0733,TOP053,follow_up,Did you admit it to anyone?
+TP0734,TOP053,follow_up,What would your old self say back?
+TP0735,TOP053,light,What fashion did you mock and then buy?
+TP0736,TOP053,light,What did you write off as overrated until you tried it?
+TP0737,TOP053,deep,What did you once argue for that you'd argue against today?
+TP0738,TOP053,deep,When did being wrong turn out to be good news?
+TP0739,TOP053,playful,You have to spend a day defending an opinion you can't stand. Which would be the most fun?
+TP0740,TOP053,philosophical,How often can you change your mind before people stop believing you?
+TP0741,TOP053,story,Tell me about a conversation that actually shifted you.
+TP0742,TOP053,share,"I was completely wrong about [subject], and it took [person or event] to show me."
+TP0743,TOP054,starter,What's a rule round here that nobody tells newcomers?
+TP0744,TOP054,starter,How early is too early to turn up at someone's house?
+TP0745,TOP054,starter,"There's clearly a system for who sits where in here, and I think I've broken it."
+TP0746,TOP054,follow_up,How did you find out you'd got it wrong?
+TP0747,TOP054,follow_up,Who enforces it?
+TP0748,TOP054,follow_up,Is there a polite way out of it?
+TP0749,TOP054,light,How many times should you refuse a biscuit before you take it?
+TP0750,TOP054,light,"Kiss, hug, handshake or nod: what does a hello take where you're from?"
+TP0751,TOP054,deep,Which rule did you only see once you'd moved away from it?
+TP0752,TOP054,deep,Have you ever been shut out by a rule nobody explained?
+TP0753,TOP054,playful,"One unwritten rule becomes law, enforced by strict grandmothers. Which one?"
+TP0754,TOP054,philosophical,Is politeness a kind of lying?
+TP0755,TOP054,story,What was your first week like somewhere with rules you didn't know?
+TP0756,TOP054,share,I didn't know you weren't supposed to [act] in [place] until [what happened].
+TP0757,TOP055,starter,What have you fixed that you were absurdly proud of?
+TP0758,TOP055,starter,What's broken in your place right now that you've learned to live with?
+TP0759,TOP055,starter,Everybody has one temporary repair that's now basically part of the building.
+TP0760,TOP055,follow_up,What did you use instead of the right tool?
+TP0761,TOP055,follow_up,Is it still holding?
+TP0762,TOP055,follow_up,Where did you learn to do that?
+TP0763,TOP055,light,"Do you read the instructions first, last or in anger?"
+TP0764,TOP055,light,Which tool do you own and not quite understand?
+TP0765,TOP055,deep,What did you learn from watching somebody work with their hands?
+TP0766,TOP055,deep,Is there something you keep mending because you can't bear to replace it?
+TP0767,TOP055,playful,You can repair anything in the world with tape. Where do you start?
+TP0768,TOP055,philosophical,Why does a thing you've mended feel more yours than a thing you bought?
+TP0769,TOP055,story,Which repair made everything worse?
+TP0770,TOP055,share,"I fixed [thing] with [unlikely material], and it lasted [length of time]."
+TP0771,TOP056,starter,Is there a word you use that English doesn't have a good version of?
+TP0772,TOP056,starter,"What's the first rude word you learned in another language, and who taught you?"
+TP0773,TOP056,starter,I think people are slightly different characters in each language they speak.
+TP0774,TOP056,follow_up,When would you actually say it?
+TP0775,TOP056,follow_up,What gets lost if you just translate it?
+TP0776,TOP056,follow_up,Which language do you count or swear in?
+TP0777,TOP056,light,Which word do you love the sound of and never get to use?
+TP0778,TOP056,light,"What do your friends say when they mean ""hurry up""?"
+TP0779,TOP056,deep,What can you only say properly in one language?
+TP0780,TOP056,deep,Is there a language in your family that stopped with someone?
+TP0781,TOP056,playful,The dictionary is letting you add one word. What feeling does it finally name?
+TP0782,TOP056,philosophical,Can you feel something properly if you don't have a word for it?
+TP0783,TOP056,story,Has a bad translation ever landed you in trouble?
+TP0784,TOP056,share,"Where I grew up, we say [word or phrase] for [meaning], and I've never found a proper translation."
+TP0785,TOP057,starter,What journey do you make so often you could do it asleep?
+TP0786,TOP057,starter,Is there a stranger you see so often that you've given them a name?
+TP0787,TOP057,starter,Everyone on the early train seems to have made a silent pact.
+TP0788,TOP057,follow_up,What would you do if they spoke to you?
+TP0789,TOP057,follow_up,What gets you through it?
+TP0790,TOP057,follow_up,What's the best bit of the route?
+TP0791,TOP057,light,"Podcast, music, or staring out of the window like you're in a film?"
+TP0792,TOP057,light,"Where exactly do you stand on the platform, and why is it the right place?"
+TP0793,TOP057,deep,What do you think about on the way home that you don't think about at home?
+TP0794,TOP057,deep,Has a journey you resented ever turned out to be your only time to yourself?
+TP0795,TOP057,playful,You can add one carriage to the usual train. What happens in it?
+TP0796,TOP057,philosophical,"Is travelling time wasted, or is it the only bit of the day that's nobody's?"
+TP0797,TOP057,story,What have you seen on a bus or a train that you still tell people about?
+TP0798,TOP057,share,"I used to see the same [person or thing] at [place] every [day], and we never spoke."
+TP0799,TOP058,starter,What's the strangest place you've ever slept?
+TP0800,TOP058,starter,"Are you asleep in two minutes, or is it more of a negotiation?"
+TP0801,TOP058,starter,"You're far too awake for this hour, so I'm guessing you're a morning person."
+TP0802,TOP058,follow_up,What do you do at three in the morning when it won't come?
+TP0803,TOP058,follow_up,Does it catch up with you the next day?
+TP0804,TOP058,follow_up,Have you found anything that works?
+TP0805,TOP058,light,"Cold pillow, socks on, window open: what are your terms?"
+TP0806,TOP058,light,"How many alarms, honestly?"
+TP0807,TOP058,deep,What goes round your head when you can't drop off?
+TP0808,TOP058,deep,Where have you slept best in your life?
+TP0809,TOP058,playful,"You can bank sleep like money. Are you rich, broke or in serious debt?"
+TP0810,TOP058,philosophical,"If nobody needed sleep, would we live more or just work more?"
+TP0811,TOP058,story,"When did a bed, a tent or a sofa nearly finish you off?"
+TP0812,TOP058,share,"I can't sleep without [odd requirement], and I've taken it as far as [place]."
+TP0813,TOP059,starter,"Is this your kind of weather, or are you just being brave?"
+TP0814,TOP059,starter,What sort of sky makes you want to cancel everything?
+TP0815,TOP059,starter,This is exactly the sort of day that makes people buy barbecues they'll use once.
+TP0816,TOP059,follow_up,What would you normally be doing on a day like this?
+TP0817,TOP059,follow_up,Is it like this where you grew up?
+TP0818,TOP059,follow_up,Did you get caught in it?
+TP0819,TOP059,light,At what temperature do you give in and put a coat on?
+TP0820,TOP059,light,"Umbrella, hood or acceptance?"
+TP0821,TOP059,deep,What does the darkest part of the year do to you?
+TP0822,TOP059,deep,Which place do you miss when the light goes like this?
+TP0823,TOP059,playful,"You control the weather, but only for one postcode. Whose day are you ruining?"
+TP0824,TOP059,philosophical,Would we be different people if we'd grown up under a different sky?
+TP0825,TOP059,story,Ever been properly trapped by the weather? What did you do?
+TP0826,TOP059,share,"Days like this remind me of [place], when we [what you did]."
+TP0827,TOP060,starter,What did you collect as a kid?
+TP0828,TOP060,starter,What do you seem to have too many of without ever deciding to?
+TP0829,TOP060,starter,Three of something is a coincidence. Four is a collection.
+TP0830,TOP060,follow_up,Which one started it?
+TP0831,TOP060,follow_up,What's the one you're still looking for?
+TP0832,TOP060,follow_up,How do you decide what gets in?
+TP0833,TOP060,light,What free thing do you pick up everywhere you go?
+TP0834,TOP060,light,How many bags do you have that are full of other bags?
+TP0835,TOP060,deep,"Do you collect anything that isn't an object, like sayings or sunsets?"
+TP0836,TOP060,deep,"What did you stop collecting, and why then?"
+TP0837,TOP060,playful,You're opening the world's smallest museum. What's in the only glass case?
+TP0838,TOP060,philosophical,Do people like the having or the hunting?
+TP0839,TOP060,story,What's the one that got away?
+TP0840,TOP060,share,"I've got [number] [things] at home, and I can explain every one of them."
+TP0841,TOP061,starter,Who gave you a chance before you'd earned it?
+TP0842,TOP061,starter,Who taught you something without knowing they were teaching?
+TP0843,TOP061,starter,I suspect people come to you for advice more than you go to them.
+TP0844,TOP061,follow_up,What did they actually say?
+TP0845,TOP061,follow_up,Did you believe them at the time?
+TP0846,TOP061,follow_up,What were they like when they were annoyed with you?
+TP0847,TOP061,light,Whose catchphrase have you stolen?
+TP0848,TOP061,light,Who gives the worst advice you've ever heard?
+TP0849,TOP061,deep,Who did you once look up to and quietly outgrow?
+TP0850,TOP061,deep,Is there anyone you look after the way someone once looked after you?
+TP0851,TOP061,playful,You're assigned a completely unsuitable mentor for a year. Who's the funniest choice?
+TP0852,TOP061,philosophical,"Can you teach someone wisdom, or only keep them company until it turns up?"
+TP0853,TOP061,story,Tell me about a telling-off that did you good.
+TP0854,TOP061,share,"Someone called [name] once told me [remark], and I doubt they remember saying it."
+TP0855,TOP062,starter,What nearly happened to you that would have changed everything?
+TP0856,TOP062,starter,How near have you come to sending a message to the person it was about?
+TP0857,TOP062,starter,"Half of us are probably only here because a stranger once shouted ""Look out""."
+TP0858,TOP062,follow_up,When did it hit you how close it was?
+TP0859,TOP062,follow_up,Where would you be now if it had gone the other way?
+TP0860,TOP062,follow_up,Did you change anything afterwards?
+TP0861,TOP062,light,What have you caught just before it hit the floor and never got credit for?
+TP0862,TOP062,light,How late have you turned up for something and still got on?
+TP0863,TOP062,deep,"Which ""no"" turned out to be lucky?"
+TP0864,TOP062,deep,Did you ever nearly not meet someone who matters to you?
+TP0865,TOP062,playful,Whoever's in charge of your luck wants a word about last year. What's top of their list?
+TP0866,TOP062,philosophical,"Is there such a thing as luck, or do we just not notice how often things go right?"
+TP0867,TOP062,story,When did you last get away with it by seconds?
+TP0868,TOP062,share,"I was about [time or distance] away from [what nearly happened], and I still think about it."
+TP0869,TOP063,starter,What has to happen before you can speak to anyone in the morning?
+TP0870,TOP063,starter,What do you always do the minute you get in?
+TP0871,TOP063,starter,I can tell you have a very particular way of making tea.
+TP0872,TOP063,follow_up,What if you skip a step?
+TP0873,TOP063,follow_up,How long have you done it like that?
+TP0874,TOP063,follow_up,Does anyone else have to work around it?
+TP0875,TOP063,light,"Shoes off at the door, or does nobody care?"
+TP0876,TOP063,light,What do you do on a Sunday evening to pretend it isn't Monday yet?
+TP0877,TOP063,deep,What small habit held you together during a rough spell?
+TP0878,TOP063,deep,Is there something you do exactly the way someone before you did it?
+TP0879,TOP063,playful,Your morning gets a live sports commentator. Where does it start to go wrong?
+TP0880,TOP063,philosophical,When does a habit turn into a ritual?
+TP0881,TOP063,story,Tell me about a day your routine got wrecked and it turned out better.
+TP0882,TOP063,share,"Every [time of day], I [ritual], and if I don't, the whole day feels crooked."
+TP0883,TOP064,starter,"What's your hometown famous for, and is that fair?"
+TP0884,TOP064,starter,What did teenagers do for fun round your way?
+TP0885,TOP064,starter,"Every town has one bench, bar or car park where everything happened."
+TP0886,TOP064,follow_up,Could you go back and live there?
+TP0887,TOP064,follow_up,What do you do first when you visit?
+TP0888,TOP064,follow_up,Who's still there?
+TP0889,TOP064,light,What local word or phrase gives you away?
+TP0890,TOP064,light,What would you make a visitor eat there?
+TP0891,TOP064,deep,"What do you say when ""where are you from?"" has a complicated answer?"
+TP0892,TOP064,deep,"What did you have to leave behind to get out, or to stay?"
+TP0893,TOP064,playful,"You're designing the statue for the middle of your old town. Who is it, and what are they holding?"
+TP0894,TOP064,philosophical,"Is home where you started, or where people expect you back?"
+TP0895,TOP064,story,What's the biggest scandal your town ever had?
+TP0896,TOP064,share,"I grew up near [landmark], and everyone there will tell you that [local belief]."
+TP0897,TOP065,starter,"What do you do ""just in case"", even though you don't believe in it?"
+TP0898,TOP065,starter,What were you never allowed to do indoors?
+TP0899,TOP065,starter,"The most sensible people I know still won't say ""it's going well"" out loud."
+TP0900,TOP065,follow_up,Where did that one come from?
+TP0901,TOP065,follow_up,What happened the time you forgot?
+TP0902,TOP065,follow_up,Would you be nervous if I did it now?
+TP0903,TOP065,light,"Do you have a lucky number, and has it ever done anything for you?"
+TP0904,TOP065,light,"Magpies, black cats, ladders: which one gets you?"
+TP0905,TOP065,deep,When did you last catch yourself bargaining with fate?
+TP0906,TOP065,deep,Is there a sign you chose to believe in because you needed to?
+TP0907,TOP065,playful,Make up a superstition right now. What must nobody ever do with a teaspoon?
+TP0908,TOP065,philosophical,"If a lucky charm calms you down and you do better, is it lucky?"
+TP0909,TOP065,story,"Who's the most superstitious person you've known, and what did they make you do?"
+TP0910,TOP065,share,"I still [superstitious act] before [event], and I got it from [person]."
+TP0911,TOP066,starter,What do you watch when nobody else is in?
+TP0912,TOP066,starter,What song would you hate to have come on shuffle in front of people?
+TP0913,TOP066,starter,I don't trust anyone who claims they only like good things.
+TP0914,TOP066,follow_up,How long have you been hiding this?
+TP0915,TOP066,follow_up,Did you start it as a joke?
+TP0916,TOP066,follow_up,Who do you get to enjoy it with?
+TP0917,TOP066,light,What's your perfect terrible snack?
+TP0918,TOP066,light,"Whose gossip do you follow, even though you've never met them?"
+TP0919,TOP066,deep,What did you use to hide that you don't bother hiding now?
+TP0920,TOP066,deep,Who made you feel silly for liking something harmless?
+TP0921,TOP066,playful,Your guilty pleasure is now a university degree. What's in the final exam?
+TP0922,TOP066,philosophical,Why do we feel guilty about things that hurt nobody?
+TP0923,TOP066,story,Has anyone ever caught you enjoying something you'd said you hated?
+TP0924,TOP066,share,"I know far too much about [unfashionable subject], and I'm not even sorry."
+TP0925,TOP067,starter,What can you do that's never come up in conversation before?
+TP0926,TOP067,starter,What are you oddly good at that's no use to anyone?
+TP0927,TOP067,starter,"You know how to do something unexpected with a rope, an engine or a cake. I can tell."
+TP0928,TOP067,follow_up,How did you discover you could do that?
+TP0929,TOP067,follow_up,Has it ever saved the day?
+TP0930,TOP067,follow_up,How long did it take to get that good?
+TP0931,TOP067,light,"Can you whistle, wink or raise one eyebrow? Pick your strongest."
+TP0932,TOP067,light,"What can you peel, fold or park better than anybody?"
+TP0933,TOP067,deep,What are you good at that people never thank you for?
+TP0934,TOP067,deep,What did you learn to do because there was nobody else to do it?
+TP0935,TOP067,playful,Your most pointless talent has made the evening news. What happened?
+TP0936,TOP067,philosophical,Is a talent wasted if you never use it?
+TP0937,TOP067,story,When did you last shock people by being good at something?
+TP0938,TOP067,share,"I can [odd skill], and so far it has impressed exactly [number] people."
+TP0939,TOP068,starter,What did you once queue for that wasn't remotely worth it?
+TP0940,TOP068,starter,How long do you give someone before you decide they're not coming?
+TP0941,TOP068,starter,Whichever queue I join immediately stops moving.
+TP0942,TOP068,follow_up,What did you do to pass the time?
+TP0943,TOP068,follow_up,Did you ever think of giving up?
+TP0944,TOP068,follow_up,How was it when it finally came?
+TP0945,TOP068,light,What do you do while the kettle boils?
+TP0946,TOP068,light,Has any hold music ever driven you to hang up?
+TP0947,TOP068,deep,"What are you waiting for at the moment, if you don't mind me asking?"
+TP0948,TOP068,deep,When was not knowing harder than the answer turned out to be?
+TP0949,TOP068,playful,This queue's been going so long it's become a society. What are the laws?
+TP0950,TOP068,philosophical,"Is patience a virtue, or just having no choice?"
+TP0951,TOP068,story,Tell me about a wait that turned into the best part of the day.
+TP0952,TOP068,share,"I once waited [length of time] for [thing], and the person next to me was [who]."
+TP0953,TOP069,starter,What present are you still proud of having given?
+TP0954,TOP069,starter,What did you unwrap and have to act pleased about?
+TP0955,TOP069,starter,"Some people buy the perfect birthday present ten months early, and I find it sinister."
+TP0956,TOP069,follow_up,How did you know it was the right thing?
+TP0957,TOP069,follow_up,What was their face like?
+TP0958,TOP069,follow_up,What did you do with it in the end?
+TP0959,TOP069,light,What do you buy when you've got ten minutes and one petrol station?
+TP0960,TOP069,light,"Rip the paper, or save it for next year?"
+TP0961,TOP069,deep,Which present told you how well somebody knew you?
+TP0962,TOP069,deep,"Which do you find harder, giving or receiving?"
+TP0963,TOP069,playful,"You must give everyone you know the same thing, forever. What is it, and who complains first?"
+TP0964,TOP069,philosophical,Is there such a thing as a present with no strings at all?
+TP0965,TOP069,story,Has a present ever started an argument?
+TP0966,TOP069,share,"Somebody gave me [gift] when I was [situation], and it was exactly right."
+TP0967,TOP070,starter,"How lost have you ever been, out of ten?"
+TP0968,TOP070,starter,"Do you navigate by street names, landmarks or hope?"
+TP0969,TOP070,starter,"You'd rather walk in a circle for an hour than ask someone, wouldn't you?"
+TP0970,TOP070,follow_up,Who was meant to be in charge of directions?
+TP0971,TOP070,follow_up,What did you find that you weren't looking for?
+TP0972,TOP070,follow_up,At what stage did somebody admit it?
+TP0973,TOP070,light,Which short cut do you swear by that saves no time at all?
+TP0974,TOP070,light,Which way is north right now? No checking.
+TP0975,TOP070,deep,"If you drew the town you grew up in from memory, what would you make too big?"
+TP0976,TOP070,deep,When have you felt lost somewhere you knew well?
+TP0977,TOP070,playful,"You've discovered a small, disappointing island. What do you name it?"
+TP0978,TOP070,philosophical,Has never being lost cost us anything?
+TP0979,TOP070,story,Tell me about a wrong turn that worked out.
+TP0980,TOP070,share,I once followed [directions or person] for [length of time] before I realised I was in [wrong place].
+TP0981,TOP071,starter,What game brings out the worst in you?
+TP0982,TOP071,starter,What could you play for hours when you were younger?
+TP0983,TOP071,starter,I can already tell you're the one who explains the rules and then wins.
+TP0984,TOP071,follow_up,What were the house rules?
+TP0985,TOP071,follow_up,Who always cheated?
+TP0986,TOP071,follow_up,Did you ever let anyone win?
+TP0987,TOP071,light,"Which piece do you have to be, or you won't play?"
+TP0988,TOP071,light,Which game has gone on longest and ended worst?
+TP0989,TOP071,deep,"What sort of loser were you, and are you any better now?"
+TP0990,TOP071,deep,Who did you get close to by playing something together?
+TP0991,TOP071,playful,Turn something from today into a competitive game. How do you score?
+TP0992,TOP071,philosophical,Why do we care so much about winning something that doesn't matter?
+TP0993,TOP071,story,Has a friendly game ever ended with someone leaving the room?
+TP0994,TOP071,share,"I haven't played [game] with [person] since [incident], and we both know why."
+TP0995,TOP072,starter,"Do you like having the place to yourself, or does it get odd after a day?"
+TP0996,TOP072,starter,Dinner out on your own: bliss or torture?
+TP0997,TOP072,starter,There are maybe four people in a lifetime you can be quiet with.
+TP0998,TOP072,follow_up,What did you do with yourself?
+TP0999,TOP072,follow_up,How long before you wanted company?
+TP1000,TOP072,follow_up,Was it a nice quiet or the other sort?
+TP1001,TOP072,light,What do you put on in the background so it isn't silent?
+TP1002,TOP072,light,Library quiet or cafe noise: where does your brain work?
+TP1003,TOP072,deep,When has being alone been exactly what you needed?
+TP1004,TOP072,deep,Have you ever been lonelier in company than on your own?
+TP1005,TOP072,playful,You've taken a vow of silence until Friday. Who's most relieved?
+TP1006,TOP072,philosophical,"Is silence something, or just the absence of something?"
+TP1007,TOP072,story,Where was it so quiet you could hear yourself blink?
+TP1008,TOP072,share,"The first time I [did something] alone, I felt [feeling], and by the end I felt [feeling]."

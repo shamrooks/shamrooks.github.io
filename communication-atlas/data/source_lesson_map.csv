@@ -1,0 +1,8 @@
+map_id,lesson_id,source_table,source_id,used_for,use_type,rights_basis
+SLM001,LES013,studies,STU001,The finding that follow-up questions go with being liked,fact,idea_not_expression
+SLM002,LES013,studies,STU002,The dispute about the speed-dating result,fact,idea_not_expression
+SLM003,LES013,studies,STU003,The authors' reply,fact,idea_not_expression
+SLM004,LES013,concepts,CON016,"Definition, limits and evidence rating",principle,idea_not_expression
+SLM005,LES024,studies,STU016,"Specific repair is preferred when speakers can offer it, across twelve languages",fact,idea_not_expression
+SLM006,LES024,concepts,CON002,"Definition, limits and evidence rating",principle,idea_not_expression
+SLM007,LES046,concepts,CON064,Practitioner principle: a limit is something you do,principle,idea_not_expression

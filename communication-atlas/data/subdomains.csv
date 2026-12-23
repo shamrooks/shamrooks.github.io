@@ -1,0 +1,300 @@
+subdomain_id,domain_id,name,key_questions,origin
+SD001,D01,Purposes of communicating,What do people use talk to do besides exchange information?,brief
+SD002,D01,Signalling and honesty,"When are signals believable, and what makes them costly to fake?",brief
+SD003,D01,Common ground and grounding,How do two people establish that they have understood each other?,added
+SD004,D01,"Transmission, transaction and co-construction models",Which model of communication predicts real failures best?,brief
+SD005,D01,Miscommunication,"Where does understanding break, and how often do people notice?",brief
+SD006,D01,Communication styles,Are styles stable traits or responses to a situation?,brief
+SD007,D01,Norms and context,"How do setting, role and history change what a sentence does?",brief
+SD008,D01,Trust formation,"What builds, breaks and repairs trust over time?",brief
+SD009,D01,Reciprocity,"How closely do people match what they receive, and where does matching stop?",brief
+SD010,D01,What competence means,"Appropriate, effective, ethical: who decides, and can it be measured?",added
+SD011,D02,Implicature and indirectness,How do listeners recover what was meant from what was said?,brief
+SD012,D02,Speech acts,"What makes a promise, request or apology count as one?",added
+SD013,D02,Politeness and face,"How do people protect each other's dignity, and what does it cost in clarity?",added
+SD014,D02,Presupposition and loaded wording,What gets smuggled in by the shape of a sentence?,added
+SD015,D02,Register and code-switching,"How do people shift language between groups, and at what price?",added
+SD016,D02,Hedging and precision,When does hedging inform and when does it weaken?,added
+SD017,D02,"Ambiguity, irony and sarcasm",Why is tone so easily misread?,brief
+SD018,D02,"Language, gender and power","Which claimed differences hold up, and which are folklore?",added
+SD019,D02,Metaphor in thought,How does a chosen metaphor change what seems reasonable?,brief
+SD020,D03,Theory of mind and mentalising,"How do adults infer what others think, and when do they fail?",brief
+SD021,D03,Empathic accuracy,"How well do people read thoughts and feelings, and can it be improved?",added
+SD022,D03,Perspective-taking versus perspective-getting,Does imagining a view work as well as asking for it?,added
+SD023,D03,Attribution errors,Why do we explain others by character and ourselves by circumstances?,brief
+SD024,D03,Illusion of transparency and signal amplification,Why do we overestimate how clear and how visible we are?,added
+SD025,D03,Metaperception and the liking gap,How accurate are our beliefs about how we came across?,added
+SD026,D03,Stereotyping and expectancy,How do expectations shape what others then do?,brief
+SD027,D03,Motivated reasoning in talk,How do goals distort what we hear?,added
+SD028,D03,Thin slices,"What can brief observation support, and what can it not?",brief
+SD029,D04,What listening is made of,"Attention, understanding, benevolent intent: which part matters most?",brief
+SD030,D04,Being heard versus being listened to,How do speakers detect that they were understood?,added
+SD031,D04,Reflective and paraphrasing responses,"When do reflections help, and when do they grate?",brief
+SD032,D04,"Listening for emotion, values and concerns",How do you test a guess about what lies underneath?,brief
+SD033,D04,Critical and informational listening,How do you evaluate a claim without planning a rebuttal?,brief
+SD034,D04,Remembering what people tell you,"Which encoding and note habits help, and what is intrusive?",brief
+SD035,D04,Listening under disagreement,Does good listening reduce polarisation?,added
+SD036,D04,Fake listening,How well can feigned attention be detected?,added
+SD037,D04,Listener fatigue and limits,"What does sustained listening cost, and how is it protected?",added
+SD038,D04,Technology and divided attention,What does a visible phone change?,added
+SD039,D05,Openings and first moves,What makes an opening easy to accept or decline?,brief
+SD040,D05,Turn-taking and timing,How do people time turns to fractions of a second?,added
+SD041,D05,Threading and topic branching,How does one answer offer several next directions?,brief
+SD042,D05,Topic transitions,"What marks a natural shift, and what makes one jarring?",brief
+SD043,D05,Repair,"How do people fix trouble in speaking, hearing and understanding?",added
+SD044,D05,Silence and pauses,"When is silence comfortable, and who decides?",brief
+SD045,D05,Interruptions and overlap,When is overlap supportive and when is it a grab?,brief
+SD046,D05,Balance of talk,"How much should each person speak, and how much does it vary?",brief
+SD047,D05,Reviving a fading conversation,"Is it fading, or is it finished?",brief
+SD048,D05,Closings,Why do conversations rarely end when people want them to?,brief
+SD049,D05,"Rhythm, pace and flow","What does fast, well-timed response signal?",brief
+SD050,D05,Group conversation mechanics,What changes with a third and a fourth speaker?,added
+SD051,D06,Follow-up questions,Why do follow-ups outperform new questions?,brief
+SD052,D06,Question types and what they do,"Open, closed, leading, hypothetical, circular: what does each invite?",brief
+SD053,D06,Question ladders and sequencing,What order moves from easy to meaningful?,brief
+SD054,D06,Avoiding interrogation,How do you balance asking with offering?,brief
+SD055,D06,Sensitive questions,"When do people mind being asked, and when do askers overestimate it?",added
+SD056,D06,Interviewing craft,"What do journalists, oral historians and clinicians know?",added
+SD057,D06,Curiosity as a trait and as a practice,Can curiosity be trained?,brief
+SD058,D06,Testing hunches about a person's interests,How do you guess lightly and update quickly?,brief
+SD059,D06,Clarifying questions,How do you check meaning without challenging competence?,brief
+SD060,D07,Topic networks,"How do subjects connect, and which are hubs?",brief
+SD061,D07,Reading interest and disinterest,"Which cues are informative, and how sure can you be?",brief
+SD062,D07,Being interesting versus impressing,What separates mutual enjoyment from performance?,brief
+SD063,D07,Noticing,How do observational habits supply material?,brief
+SD064,D07,Knowledge breadth and synthesis,How do people make specialist knowledge good company?,brief
+SD065,D07,Making ordinary experience interesting,What detail turns an errand into a story?,brief
+SD066,D07,Opinions worth hearing,How do you hold a view without closing the subject?,brief
+SD067,D07,Small talk as a ritual,What work does small talk do?,added
+SD068,D07,Frameworks as conversation material,How can astrology or MBTI open a subject without labelling a person?,brief
+SD069,D07,Taboo and sensitive subjects,How do people signal that a subject is off limits?,brief
+SD070,D07,Novelty versus shared ground,Do people prefer new topics or familiar ones?,added
+SD071,D08,Reciprocal self-disclosure,How should depth and pace be matched?,brief
+SD072,D08,Perceived responsiveness,"What makes someone feel understood, valued and cared for?",added
+SD073,D08,Depth miscalibration,Why do people expect deeper talk to be more awkward than it is?,added
+SD074,D08,Rapport,"What is rapport made of, and does imitation create it?",brief
+SD075,D08,Synchrony and alignment,Does matching cause liking or follow from it?,brief
+SD076,D08,Shared reality,Why does agreeing on how something feels bond people?,added
+SD077,D08,Oversharing and pacing,When does disclosure burden the listener?,added
+SD078,D08,Capitalising on good news,How should one respond to someone's success?,brief
+SD079,D08,Vulnerability,When is openness admired and when is it punished?,added
+SD080,D08,Weak ties and strangers,What do minimal interactions contribute to well-being?,added
+SD081,D09,Emotion recognition and its limits,"What can be read from a face, a voice or a word?",brief
+SD082,D09,Emotion regulation in conversation,"What works in the moment, and what works before it?",brief
+SD083,D09,Cognitive and affective empathy,"How do they differ, and what is each good for?",brief
+SD084,D09,Validation,Can you validate a feeling without endorsing a conclusion?,brief
+SD085,D09,Support that matches the need,"Solutions, understanding, company or distraction?",brief
+SD086,D09,Advice,"When is advice welcome, and how should it be offered?",brief
+SD087,D09,Co-rumination,When does supportive talk make things worse?,added
+SD088,D09,Emotional boundaries,How do you care without carrying it?,brief
+SD089,D09,Naming emotions,Does labelling feelings calm them?,brief
+SD090,D09,Grief and loss,What do bereaved people report as helpful and unhelpful?,brief
+SD091,D09,Recognising risk,When should you stop coaching and find professional help?,added
+SD092,D10,Reading a situation,What do you look for in the first two minutes?,brief
+SD093,D10,Entering and leaving groups,How do groups show they are open or closed?,brief
+SD094,D10,Status and roles,How is rank displayed and contested in talk?,brief
+SD095,D10,Including people,"What does a good includer do, observably?",brief
+SD096,D10,Exclusion and ostracism,"How fast does exclusion hurt, and what repairs it?",brief
+SD097,D10,Social mistakes and embarrassment,Why do others mind less than we fear?,brief
+SD098,D10,Tact and calibration,How do you adapt without losing yourself?,brief
+SD099,D10,Gossip and reputation,"What does gossip do for groups, and when is it harmful?",added
+SD100,D10,Hosting and facilitation,How does structure change who speaks?,added
+SD101,D10,Boundaries with acquaintances,"How do you decline, deflect and leave?",brief
+SD102,D11,Warmth and competence,How do people trade off being liked and being respected?,brief
+SD103,D11,Speed and accuracy of first impressions,"What is judged at once, and how often is it wrong?",brief
+SD104,D11,Introductions and names,"How do you introduce, remember and correct?",brief
+SD105,D11,Components of charisma,Which behaviours were shown to be teachable?,brief
+SD106,D11,Presence and attention,What do people mean when they say someone is present?,brief
+SD107,D11,Compliments,"Why do people withhold them, and what makes one land?",brief
+SD108,D11,Approval-seeking,How does wanting to be liked undermine being liked?,brief
+SD109,D11,Authenticity,"What do people mean by it, and when does it backfire?",brief
+SD110,D11,Recovering from a poor start,How much new evidence does it take?,brief
+SD111,D11,Dress and presentation,"What does appearance signal, and to whom?",brief
+SD112,D12,Gesture and thought,Do gestures help the speaker as well as the listener?,brief
+SD113,D12,Facial expression,How universal and how diagnostic is it?,brief
+SD114,D12,Gaze,"How long, for whom, and in which culture?",brief
+SD115,D12,Posture and expansiveness,What is left of the power pose?,brief
+SD116,D12,Interpersonal distance,How does comfortable distance vary?,brief
+SD117,D12,Touch and consent,"When is touch welcome, and how is that established?",brief
+SD118,D12,Mimicry and synchrony,What survives replication?,brief
+SD119,D12,Deception cues,"Why does cue-spotting fail, and what works better?",brief
+SD120,D12,"Clusters, baselines and uncertainty",How should a careful person reason from behaviour?,brief
+SD121,D12,Body-language myths,Which claims should be unlearned?,brief
+SD122,D13,Breath and support,What does breath control change that a listener can hear?,brief
+SD123,D13,"Pitch, intonation and melody",What does variation do for attention and meaning?,brief
+SD124,D13,Pace and pausing,"How fast is too fast, and what does a pause do?",brief
+SD125,D13,Resonance and projection,How do you carry without strain?,brief
+SD126,D13,Articulation and intelligibility,What matters more than accent?,brief
+SD127,D13,Fillers and disfluency,When do um and uh help the listener?,brief
+SD128,D13,Vocal warmth and confidence,"What do listeners infer from a voice, and how accurately?",brief
+SD129,D13,Voice care,"What damages voices, and when should one see a specialist?",brief
+SD130,D13,"Accent, bias and identity",How should accent be treated in teaching?,added
+SD131,D14,Finding stories in ordinary life,What makes a small moment tellable?,brief
+SD132,D14,Structure and arc,Which structures suit talk rather than film?,brief
+SD133,D14,Stakes and suspense,How do you make a listener want the next line?,brief
+SD134,D14,Detail and scene,Which details do work?,brief
+SD135,D14,Dialogue and character,How do you bring a person into the room?,brief
+SD136,D14,Compression and expansion,How does a story change between 15 seconds and five minutes?,brief
+SD137,D14,Conversational storytelling,"How are stories launched, supported and matched in talk?",added
+SD138,D14,Collaborative and family stories,What do shared stories do for a group?,brief
+SD139,D14,Business and teaching stories,When does a story clarify and when does it mislead?,brief
+SD140,D14,Transportation,What happens to belief when people are absorbed?,added
+SD141,D14,Ownership and ethics,Whose story is it to tell?,added
+SD142,D14,Oral traditions,"What can griots, rakugo and other traditions teach?",added
+SD143,D15,Theories of humour,"Incongruity, benign violation, superiority: what does each explain?",brief
+SD144,D15,Humour styles,Which kinds of humour build and which erode?,brief
+SD145,D15,Timing and callbacks,Why does a reference back work so well?,brief
+SD146,D15,Banter and teasing,What tells teasing from an attack?,brief
+SD147,D15,Improvisation,"What does yes-and train, and where does it mislead?",brief
+SD148,D15,Self-deprecation,When does it charm and when does it worry people?,brief
+SD149,D15,Humour across cultures and power,"Who may joke about what, with whom?",brief
+SD150,D15,Recovering from a joke that fails,What should you say next?,added
+SD151,D15,Laughter,Why is most laughter not a response to jokes?,added
+SD152,D16,"Ethos, pathos, logos and kairos",What did classical rhetoric actually recommend?,brief
+SD153,D16,Figures and patterns,"What do contrast, repetition and threes do to memory?",brief
+SD154,D16,Argument structure,How do you lay out a case that can be checked?,brief
+SD155,D16,Fallacies and fair criticism,How do you point out a flaw without point-scoring?,brief
+SD156,D16,Framing,"How large are framing effects, and when do they vanish?",brief
+SD157,D16,Explaining simply,How do you find the level a listener needs?,brief
+SD158,D16,Analogy,When does an analogy teach and when does it trap?,brief
+SD159,D16,Curse of knowledge,Why do experts misjudge what others know?,added
+SD160,D16,Impromptu structure,Which structures hold up under time pressure?,brief
+SD161,D16,Intellectual humility,How does admitting doubt affect credibility?,brief
+SD162,D16,Non-Western rhetorical traditions,"What do Chinese, Indian, Arabic and African traditions add?",added
+SD163,D17,Speech design,"What should an audience leave with, and how do you get there?",brief
+SD164,D17,Stage anxiety,"Which treatments work, and how well?",brief
+SD165,D17,Openings and endings,What earns attention and what closes well?,brief
+SD166,D17,Audience engagement,How do you turn listeners into participants?,brief
+SD167,D17,Slides and visuals,When do visuals help understanding?,brief
+SD168,D17,Speaking without notes,What should be memorised and what should not?,brief
+SD169,D17,Questions and hostile rooms,"How do you answer, defer or decline?",brief
+SD170,D17,"Moderating, hosting and panels",What does an invisible host do?,brief
+SD171,D17,Debate,"What does debate train, and what bad habits does it teach?",brief
+SD172,D17,Camera and virtual delivery,What changes when the audience is a lens?,brief
+SD173,D17,Ceremonial speaking,How do you speak at a wedding or a funeral?,added
+SD174,D18,Making friends as an adult,"How much time does it take, and what kind of time?",brief
+SD175,D18,From acquaintance to friend,"What moves are needed, and who makes them?",brief
+SD176,D18,Maintenance,What keeps a friendship alive with little time?,brief
+SD177,D18,Reconnecting,"Why do people hesitate to reach out, and how is it received?",brief
+SD178,D18,Friendship conflict,How is conflict handled where there is no script?,brief
+SD179,D18,One-sidedness and drift,How do you tell a season from an ending?,brief
+SD180,D18,Hosting and gathering,What makes a gathering work?,brief
+SD181,D18,Building a community,What rituals and roles sustain a group?,brief
+SD182,D18,Long-distance friendship,Which contact counts?,brief
+SD183,D18,Loneliness,Which interventions reduce it?,added
+SD184,D19,Expressing interest,How do you make interest clear and refusal easy?,brief
+SD185,D19,Flirting and play,How ambiguous should flirting be?,brief
+SD186,D19,Reading reciprocity and disinterest,Which signals warrant stopping at once?,brief
+SD187,D19,First dates,Which topics and formats help people learn about each other?,brief
+SD188,D19,Dating apps and texting,What predicts a good move from screen to table?,brief
+SD189,D19,Rejection,How do you give it and take it well?,brief
+SD190,D19,Compatibility talks,"When and how should money, children and faith come up?",brief
+SD191,D19,Consent and sexual communication,How do couples talk about wants and limits?,added
+SD192,D19,Attachment and responsiveness,"What do attachment findings support, and what do they not?",brief
+SD193,D19,Conflict and repair in couples,"Which patterns predict trouble, and how strong is the evidence?",brief
+SD194,D19,Long-distance relationships,What does distance change?,brief
+SD195,D19,Ending a relationship,What is owed to the other person?,brief
+SD196,D19,Critique of seduction advice,"Which popular tactics are manipulative, ineffective or both?",brief
+SD197,D19,Safety and coercive control,How do you recognise a relationship where better communication is not the answer?,added
+SD198,D20,Parents and adult children,How do roles renegotiate?,brief
+SD199,D20,Talking with young children,What supports language and emotion?,brief
+SD200,D20,Teenagers,What keeps the channel open?,brief
+SD201,D20,Siblings,"How do old roles persist, and how do they shift?",brief
+SD202,D20,In-laws and blended families,Who speaks to whom about what?,brief
+SD203,D20,Elderly relatives and dementia,What changes when memory fails?,brief
+SD204,D20,Family stories and secrets,"What should be told, when and by whom?",added
+SD205,D20,"Care, money and inheritance",How do families decide before a crisis?,added
+SD206,D20,Estrangement and repair,When is repair wise?,brief
+SD207,D20,Migration and language gaps at home,What happens when generations do not share a language?,added
+SD208,D21,Networking,How do you build ties without using people?,brief
+SD209,D21,Meetings,What makes a meeting produce a decision?,brief
+SD210,D21,"Feedback, given and received",Why does feedback so often fail to help?,brief
+SD211,D21,Managing up,How do you disagree with someone who has power over you?,brief
+SD212,D21,Email and written work,How do you write so that people act?,brief
+SD213,D21,Interviews,What do structured interviews reward?,brief
+SD214,D21,Asking for help,Why do people underestimate willingness to help?,brief
+SD215,D21,Cross-functional talk,How do experts from different fields build shared terms?,brief
+SD216,D21,Remote and hybrid work,What must be made explicit?,brief
+SD217,D21,Incivility and harassment,"When should you talk, document or report?",added
+SD218,D21,Customer and patient communication,What do service and clinical settings teach?,added
+SD219,D22,Vision and direction,What makes a direction concrete enough to act on?,brief
+SD220,D22,Expectations and delegation,How do you hand over an outcome?,brief
+SD221,D22,Psychological safety,What do leaders say that makes candour safe?,brief
+SD222,D22,Coaching and mentoring,How do coaching questions differ from hints?,brief
+SD223,D22,Accountability,How do you hold a line without humiliation?,brief
+SD224,D22,Uncertainty and change,What do people need when answers are missing?,brief
+SD225,D22,Crisis communication,What does crisis research recommend?,brief
+SD226,D22,Bad news at scale,How are layoffs and failures communicated decently?,added
+SD227,D22,Organisational storytelling,What stories does a group tell about itself?,brief
+SD228,D22,Listening at scale,How do leaders hear what is not reaching them?,added
+SD229,D23,Classic compliance findings,How large and how robust are they?,brief
+SD230,D23,Credibility,What earns belief across a divide?,brief
+SD231,D23,Framing and choice presentation,Where is the line between help and steering?,brief
+SD232,D23,Narrative persuasion,When do stories beat statistics?,brief
+SD233,D23,Motivational interviewing,How do people talk themselves into change?,brief
+SD234,D23,Diagnosis and consultative selling,How do you find a real need?,brief
+SD235,D23,Resistance and reactance,What makes pushing counterproductive?,brief
+SD236,D23,Social norms,When does telling people what others do backfire?,brief
+SD237,D23,Persuasion on values and politics,What does deep canvassing show?,added
+SD238,D23,Misinformation and correction,How do you correct someone usefully?,added
+SD239,D23,"Manipulation, defined and resisted",How do you recognise and answer it?,brief
+SD240,D24,Preparation,"Which interests, alternatives and limits should be known beforehand?",brief
+SD241,D24,Interests versus positions,How do you find what lies behind a demand?,brief
+SD242,D24,First offers and anchors,When should you go first?,brief
+SD243,D24,Value creation,How do trades across issues appear?,brief
+SD244,D24,Emotion in negotiation,"What do anger and warmth buy, and what do they cost?",brief
+SD245,D24,Saying no,How do you refuse and keep the relationship?,brief
+SD246,D24,De-escalation,What do crisis negotiators do in order?,brief
+SD247,D24,Mediation,What does a neutral third party change?,brief
+SD248,D24,Pay negotiation and backlash,Who pays a social cost for asking?,brief
+SD249,D24,Everyday disagreement,Which small habits prevent most fights?,brief
+SD250,D24,Restorative and customary practice,"What do circles, sulha and other traditions offer?",added
+SD251,D24,Intractable conflict,What helps where agreement is not possible?,added
+SD252,D25,Preparing for a hard talk,What should be decided before you begin?,brief
+SD253,D25,Breaking bad news,What do clinical protocols teach everyone else?,brief
+SD254,D25,Raising a grievance,How do you describe harm without prosecuting?,brief
+SD255,D25,Receiving criticism,How do you find the useful part?,brief
+SD256,D25,Apology,Which parts of an apology do the work?,brief
+SD257,D25,Asking for and granting forgiveness,Is forgiveness owed?,brief
+SD258,D25,Boundaries,What is the difference between a boundary and a demand?,brief
+SD259,D25,Hostility and insults,"When do you answer, ignore or leave?",brief
+SD260,D25,Deep differences in belief,How do you stay in the room?,brief
+SD261,D25,Serious illness and dying,What do people wish had been said?,added
+SD262,D25,Talking about suicide and crisis,"What is safe to ask, and where do you turn?",added
+SD263,D25,Disengaging,How do you know a conversation should end?,brief
+SD264,D26,Tone and ambiguity in text,How far do writers overestimate their clarity?,brief
+SD265,D26,Channel choice,"When should you type, call or meet?",brief
+SD266,D26,Response timing,"What do delays signal, and to whom?",brief
+SD267,D26,"Emoji, voice notes and stickers","What do they add, and where do they mislead?",brief
+SD268,D26,Group chats,How do groups talk without turns?,brief
+SD269,D26,Video calls,"What makes them tiring, and what helps?",brief
+SD270,D26,Phones in company,What does phone use do to the people present?,added
+SD271,D26,Online conflict and disinhibition,Why do people escalate online?,added
+SD272,D26,From online to in person,When and how should people meet?,brief
+SD273,D26,AI-written messages,What happens to trust when a machine helped write it?,added
+SD274,D26,AI companions and practice partners,"What transfers to people, and what does not?",added
+SD275,D26,Digital boundaries,How do you set availability without offence?,brief
+SD276,D27,Directness and context,What evidence supports high and low context?,brief
+SD277,D27,Face,"How is dignity given, saved and lost?",brief
+SD278,D27,Silence and turn length,What does a pause mean here?,brief
+SD279,D27,Hierarchy and formality,How are respect and closeness marked in language?,brief
+SD280,D27,Hospitality traditions,What do host and guest owe each other?,brief
+SD281,D27,Second-language talk,How should fluent speakers adjust?,brief
+SD282,D27,Interpreters,How do you speak through another person?,added
+SD283,D27,"Humour, compliments and refusal",How do refusal and praise vary?,brief
+SD284,D27,Dating and family norms,"How do expectations differ, and who gets to say?",brief
+SD285,D27,Critique of culture models,What do Hall and Hofstede get wrong?,added
+SD286,D27,Indigenous and oral traditions of talk,"What do yarning, dadirri, palaver and council practice teach?",added
+SD287,D28,Skill acquisition,What does deliberate practice mean for a social skill?,brief
+SD288,D28,Transfer,Why does training so rarely show up in life?,brief
+SD289,D28,Behaviour modelling and role-play,Which training designs work best?,brief
+SD290,D28,Feedback on performance,"Who can give it, and when does it harm?",brief
+SD291,D28,Social anxiety,"What helps, and when is self-help not enough?",brief
+SD292,D28,Shyness and introversion,Why is neither a deficit?,added
+SD293,D28,Autism and the double empathy problem,Whose skill is lacking when two people misunderstand each other?,added
+SD294,D28,Stuttering and speech difference,What do people who stutter ask of listeners?,added
+SD295,D28,Deafness and hearing loss,What makes a conversation accessible?,added
+SD296,D28,ADHD and conversation,Which accommodations help?,added
+SD297,D28,Assessment,"What can be measured fairly, and by whom?",brief
+SD298,D28,Motivation and habit,What sustains practice without compulsion?,brief
+SD299,D28,AI role-play for training,What do trials show so far?,added

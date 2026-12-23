@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Communication atlas</title>
+<meta name="claude:search" content="An explorable reference on human communication, drawn as a nautical chart with 28 islands, one per field. Tap an island to see its ideas, routes and lessons, read concepts with evidence ratings, walk from one conversation topic to the next, search a library of books and studies, and see the course plan and what is still unresearched. Also a knowledge map or research database browser.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400;0,600;0,700;1,500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1e29);--ink:light-dark(#14222c,#e6eff3);--soft:light-dark(#4a5a66,#a9bcc7);
+--sea:light-dark(#a6d8ea,#0f3547);--shoal:light-dark(#d9f0f7,#1b5067);--land:light-dark(#f5d98a,#c9a452);--landink:#14222c;
+--mag:light-dark(#ad0f69,#ff7fc4);--magbg:light-dark(#ad0f69,#b51a72);--line:light-dark(#c9d6dd,#2a4654);--wash:light-dark(#eef8fb,#102a38)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0;font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 6px;font-weight:700;letter-spacing:-.01em}
+h3{font-size:18px;line-height:1.3;margin:0;font-weight:700}p{margin:0 0 10px;max-width:68ch}
+a{color:var(--mag);text-underline-offset:3px}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+header{background:var(--sea)}header .in{padding-block:22px 0}
+header p{margin:8px 0 14px;max-width:62ch}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:11px 14px;min-height:44px;color:var(--ink);text-decoration:none;font-weight:600;border-radius:8px 8px 0 0}
+nav a[aria-current]{background:var(--bg)}
+main{padding-block:24px 56px}section[hidden]{display:none}
+.chart{display:grid;gap:24px}@media(min-width:1040px){.chart{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);align-items:start}#sheet{grid-column:2;grid-row:1/3}#subs{align-self:start}}
+@media(max-width:600px){nav{gap:0;margin-inline:-6px}nav a{padding-inline:8px;font-size:15px}}
+.neat{border:6px solid var(--ink);border-image:repeating-linear-gradient(90deg,var(--ink) 0 28px,var(--bg) 28px 56px) 6;outline:1px solid var(--ink);background:var(--sea)}
+svg{display:block;width:100%}svg g[role]{cursor:pointer}svg text{font:600 13px "Libre Franklin",Arial,sans-serif;fill:var(--ink);text-anchor:middle;paint-order:stroke;stroke:var(--sea);stroke-width:4px;stroke-linejoin:round}
+svg g[role]:focus-visible{outline:none}svg g[role]:focus-visible .isle{stroke:var(--mag);stroke-width:3.5}
+.shoal{fill:var(--shoal)}.isle{fill:var(--land);stroke:var(--landink);stroke-width:1.5}.thin{stroke-dasharray:5 4}
+.on .isle{fill:var(--magbg);stroke:var(--ink)}.on text{fill:var(--mag);font-weight:700}
+.way{fill:none;stroke:var(--ink);opacity:.16}.way.on{stroke:var(--mag);opacity:1;stroke-width:2.5;stroke-dasharray:10 5}
+.key{font-size:14px;color:var(--soft);margin:10px 0 0}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.row input,.row select{height:46px;padding:0 12px;border:1.5px solid var(--soft);border-radius:8px;background:var(--bg);font-size:16px}
+.row input{flex:1 1 240px}.row select{flex:0 1 230px;max-width:100%}
+.b{min-height:44px;padding:8px 14px;border:1.5px solid var(--soft);border-radius:8px;background:none;text-align:start}
+.b:hover{border-color:var(--mag)}.b[aria-pressed=true],.go{background:var(--magbg);border-color:var(--magbg);color:#fff}
+.lnk{background:none;border:0;padding:7px 0;color:var(--mag);text-decoration:underline;text-underline-offset:3px;text-align:start;min-height:38px}
+ul{list-style:none;margin:0;padding:0}
+.list li{border-top:1px solid var(--line);padding:12px 0}.list p{margin:4px 0 0}.meta{color:var(--soft);font-size:14px}
+.sub{font-weight:700;margin:18px 0 2px}
+.ev{display:grid;gap:4px;margin:14px 0 20px}
+.ev button{display:grid;grid-template-columns:150px minmax(0,1fr) 34px;gap:10px;align-items:center;min-height:44px;border:0;background:none;padding:2px 6px;text-align:start;border-radius:6px}
+.ev button[aria-pressed=true]{background:var(--wash);outline:2px solid var(--mag)}.ev i{display:block;height:20px;background:var(--land);border:1px solid var(--landink)}
+.ev button[aria-pressed=true] i{background:var(--magbg)}.ev b{text-align:end}
+details>summary{cursor:pointer;padding:12px 0;list-style:none;display:flex;gap:4px 12px;flex-wrap:wrap;align-items:baseline}
+summary::-webkit-details-marker{display:none}summary h3{text-decoration:underline;text-decoration-color:var(--mag);text-underline-offset:4px}
+.cards>li{border-top:1px solid var(--line)}.cards .body{padding:0 0 18px}
+dl{margin:8px 0;display:grid;grid-template-columns:130px minmax(0,1fr);gap:6px 14px;max-width:80ch}dt{font-weight:600;color:var(--soft)}dd{margin:0}
+@media(max-width:600px){dl{grid-template-columns:minmax(0,1fr);gap:0}dd{margin-bottom:8px}.ev button{grid-template-columns:118px minmax(0,1fr) 28px;font-size:15px}}
+.walk{background:var(--sea);padding:clamp(18px,3vw,34px);border-radius:4px;margin:14px 0}
+.say{font-size:clamp(22px,3.4vw,34px);line-height:1.2;font-weight:600;margin:6px 0 16px;max-width:26ch;min-height:2.4em}
+.trail{display:flex;gap:6px;overflow-x:auto;align-items:center;font-weight:600;padding-bottom:4px}.trail span{flex:none}.trail span+span::before{content:"→";margin-inline-end:6px;color:var(--mag)}
+.two{display:grid;gap:24px}@media(min-width:820px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lv{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));margin:10px 0 28px}
+.lv li{background:var(--wash);padding:12px 14px;border-radius:4px}.lv li.first{background:var(--land);color:var(--landink)}.lv li.first .meta{color:#4a3c10}
+.lv p{margin:4px 0 0;font-size:15px}.err{padding:20px;background:var(--wash)}
+footer{background:var(--sea);padding-block:24px}footer p{margin:0}
+</style></head><body>
+<header><div class="in"><h1>Communication atlas</h1>
+<p>How people talk, listen, argue, court, lead and apologise, charted in 28 fields. Every idea carries its evidence, and thin research is marked as thin.</p>
+<nav aria-label="Views"><a href="#map">Map</a><a href="#ideas">Ideas</a><a href="#topics">Topics</a><a href="#library">Library</a><a href="#course">Course</a><a href="#gaps">Gaps</a></nav></div></header>
+<main class="in"><p id="wait" role="status">Loading the atlas…</p>
+<section id="v-map" hidden><div class="chart"><div><div class="neat"><svg id="map" role="group" aria-label="Map of 28 fields"></svg></div>
+<p class="key">Bigger islands hold more ideas and sources. A dashed coast means the field has only been sketched so far, as on a sea chart. Tap an island to see its routes.</p></div><div id="sheet" aria-live="polite"></div><div id="subs"></div></div></section>
+<section id="v-ideas" hidden><h2 id="ih"></h2><p>Each idea appears once, however many authors teach it. Choose a rating to filter.</p><div class="ev" id="evs"></div>
+<div class="row"><input id="iq" type="search" placeholder="Search ideas" aria-label="Search ideas"><select id="id" aria-label="Field"></select></div><p class="meta" id="in" role="status"></p><ul class="cards" id="il"></ul></section>
+<section id="v-topics" hidden><h2>Walk from one topic to the next</h2><p>Pick a starting point, try a line, then follow a bridge to a neighbouring topic.</p>
+<div class="row"><select id="ts" aria-label="Topic"></select><button class="b" id="tr">Somewhere random</button></div>
+<div class="walk"><div class="trail" id="trail"></div><p class="say" id="say" aria-live="polite"></p><div class="row" id="kinds"></div><button class="b go" id="another">Another line</button></div>
+<div class="two"><div><h3>Bridges from here</h3><ul class="list" id="br"></ul></div><div><h3>Reading the other person</h3><dl id="read"></dl></div></div></section>
+<section id="v-library" hidden><h2 id="lh"></h2><p>Confirmed means found in search results with matching details. Papers and pages have not yet been read in full, so follow the link before you rely on one.</p>
+<div class="row" id="lk"></div><div class="row"><input id="lq" type="search" placeholder="Search titles, people and notes" aria-label="Search the library"><select id="ld" aria-label="Field"></select></div>
+<p class="meta" id="ln" role="status"></p><ul class="list" id="ll"></ul><button class="b" id="lm">Show more</button></section>
+<section id="v-course" hidden><h2 id="ch"></h2><p>Eight levels of thirteen modules. The coloured ones make up the suggested first release.</p><div id="cl"></div></section>
+<section id="v-gaps" hidden><h2 id="gh"></h2><p>What has not been researched or checked, most urgent first.</p><ul class="list" id="gl"></ul></section>
+</main><footer><div class="in"><p>A working research draft. Prompts, examples, exercises and lessons were written for this project and have not been tried with learners. Advice on safety, grief and abuse has not had expert review.</p></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),h=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const NAME={D01:'Foundations',D02:'Meaning',D03:'Perception',D04:'Listening',D05:'Conversation',D06:'Questions',D07:'Topics',D08:'Disclosure',D09:'Emotion',D10:'Groups',D11:'First contact',D12:'Body',D13:'Voice',D14:'Story',D15:'Humour',D16:'Rhetoric',D17:'Stage',D18:'Friends',D19:'Dating',D20:'Family',D21:'Work',D22:'Leading',D23:'Persuasion',D24:'Negotiation',D25:'Hard talks',D26:'Digital',D27:'Cultures',D28:'Learning'};
+const EV={strong:'Strong',moderate:'Moderate',preliminary:'Preliminary',practitioner:'Practitioner',context_dependent:'Depends on context',cultural:'Cultural',speculative:'Speculative',unsupported:'Unsupported'};
+const KIND={starter:'Start',follow_up:'Follow up',light:'Light',deep:'Deeper',playful:'Playful',philosophical:'Big question',story:'Ask for a story',share:'Offer your own'};
+const SRC={Book:'Books',Study:'Studies',Video:'Videos',Podcast:'Podcasts',Article:'Articles',Course:'Courses',Person:'People'};
+const FIRST=new Set(['1.02','1.03','1.06','1.07','1.08','1.09','2.01','2.09']);
+let S={dom:'D05',ev:'',iq:'',id:'',topic:'',kind:'starter',n:0,trail:[],lk:'',lq:'',ld:'',more:40},D={},ready=false,want='';
+const of=t=>D[t]||[],dom=i=>of('domain').find(d=>d.id===i),top=i=>of('topic').find(t=>t.id===i);
+const web=u=>/^https?:/.test(u||'');
+const lnk=(t,u)=>web(u)?`<a href="${h(u)}" target="_blank" rel="noopener">${h(t)}</a>`:h(t);
+const save=()=>self.claude?.hot?.snapshot?.(()=>S);
+const rnd=s=>()=>(s=(s*16807)%2147483647)/2147483647;
+function blob(x,y,r,seed){const R=rnd(seed),n=10,p=[...Array(n)].map((_,i)=>{const a=i/n*Math.PI*2,q=r*(.78+R()*.42);return[x+Math.cos(a)*q*1.18,y+Math.sin(a)*q*.86]});
+ const m=(a,b)=>[(a[0]+b[0])/2,(a[1]+b[1])/2].map(v=>v.toFixed(1)).join(' ');
+ return'M'+m(p[n-1],p[0])+p.map((q,i)=>`Q${q[0].toFixed(1)} ${q[1].toFixed(1)} ${m(q,p[(i+1)%n])}`).join('')+'Z'}
+function draw(){const w=$('map').clientWidth;if(!w||!ready)return;const c=w<620?4:7,cw=w/c,ch=w<620?96:118,ds=of('domain'),H=Math.ceil(ds.length/c)*ch+14;
+ const size=d=>of('concept').filter(x=>x.dom[0]===d.id).length*2+of('source').filter(x=>x.dom.includes(d.id)).length,mx=Math.max(...ds.map(size));
+ const P={};ds.forEach((d,i)=>{const R=rnd(i*977+31);R();P[d.id]=[(i%c+.5)*cw+(R()-.5)*cw*.16,(Math.floor(i/c)+.42)*ch+(R()-.5)*ch*.14+6,Math.min(cw*.3,ch*.33)*(.5+.5*Math.sqrt(size(d)/mx))]});
+ const way=e=>{const[a,b]=[P[e.a],P[e.b]],k=.14,mxx=(a[0]+b[0])/2-(b[1]-a[1])*k,my=(a[1]+b[1])/2+(b[0]-a[0])*k,on=e.a===S.dom||e.b===S.dom;return[on,`<path class="way${on?' on':''}" d="M${a[0]} ${a[1]}Q${mxx} ${my} ${b[0]} ${b[1]}"/>`]};
+ const W=of('route').map(way);$('map').setAttribute('viewBox',`0 0 ${w} ${H}`);$('map').style.height=H+'px';
+ $('map').innerHTML=ds.map((d,i)=>`<path class="shoal" d="${blob(P[d.id][0],P[d.id][1],P[d.id][2]*1.45,i*71+9)}"/>`).join('')+W.filter(x=>!x[0]).map(x=>x[1]).join('')+W.filter(x=>x[0]).map(x=>x[1]).join('')+
+ ds.map((d,i)=>{const[x,y,r]=P[d.id];return`<g role="button" tabindex="0" data-d="${d.id}" aria-label="${h(d.name)}" aria-pressed="${d.id===S.dom}" class="${d.id===S.dom?'on':''}"><rect x="${x-cw/2}" y="${y-ch*.4}" width="${cw}" height="${ch*.9}" fill="transparent"/><path class="isle${d.cov==='seeded'?' thin':''}" d="${blob(x,y,r,i*71+9)}"/><text x="${Math.max(NAME[d.id].length*3.9+4,Math.min(w-NAME[d.id].length*3.9-4,x))}" y="${y+r+17}">${NAME[d.id]}</text></g>`}).join('')}
+function sheet(){const d=dom(S.dom),cs=of('concept').filter(c=>c.dom[0]===d.id),so=of('source').filter(s=>s.dom.includes(d.id)),ms=of('module').filter(m=>m.dom===d.id),rs=of('route').filter(r=>r.a===d.id||r.b===d.id);
+ $('sheet').innerHTML=`<h2>${h(d.name)}</h2><p>${h(d.scope)}.</p><p class="meta">${d.cov==='seeded'?'Only sketched so far':'Partly surveyed'}: ${d.subs.length} subfields, ${cs.length} ideas, ${so.length} sources, ${ms.length} modules.</p>
+ ${cs.length?`<p class="sub">Ideas</p><ul>${cs.slice(0,7).map(c=>`<li><button class="lnk" data-c="${c.id}">${h(c.name)}</button> <span class="meta">${EV[c.ev].toLowerCase()}</span></li>`).join('')}</ul>`:''}
+ <div class="row"><button class="b" data-ideas>All ideas here</button><button class="b" data-lib>Sources here</button></div>
+ <p class="sub">Routes</p><ul>${rs.map(r=>{const o=r.a===d.id?r.b:r.a;return`<li><button class="lnk" data-d="${o}">${h(dom(o).name)}</button><p class="meta">${h(r.why)}.</p></li>`}).join('')}</ul>`;
+ $('subs').innerHTML=`<h3>Subfields of ${h(d.name[0].toLowerCase()+d.name.slice(1))}</h3><p class="meta">${d.subs.map(h).join(', ')}.</p>`}
+function pick(d,go){S.dom=d;save();draw();sheet();if(go&&innerWidth<1040)$('sheet').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+function ideas(open){const all=of('concept'),q=S.iq.toLowerCase(),base=all.filter(c=>(!S.id||c.dom.includes(S.id))&&(!q||[c.name,c.text,c.eg,...c.aka].join(' ').toLowerCase().includes(q)));
+ const n=k=>base.filter(c=>c.ev===k).length,mx=Math.max(1,...Object.keys(EV).map(n)),no=all.filter(c=>!c.ok).length;
+ $('ih').textContent=`${all.filter(c=>c.ev==='strong').length} of ${all.length} ideas have strong evidence`;
+ $('evs').innerHTML=Object.keys(EV).filter(k=>all.some(c=>c.ev===k)).map(k=>`<button data-e="${k}" aria-pressed="${S.ev===k}"><span>${EV[k]}</span><i style="width:${n(k)/mx*100}%"></i><b>${n(k)}</b></button>`).join('');
+ const L=base.filter(c=>!S.ev||c.ev===S.ev);$('in').textContent=`${L.length} shown. ${no} of ${all.length} have no confirmed study linked yet and say so.`;
+ $('il').innerHTML=L.map(c=>`<li><details id="${c.id}"${open===c.id?' open':''}><summary><h3>${h(c.name)}</h3><span class="meta">${EV[c.ev]}, ${h(NAME[c.dom[0]])}</span></summary><div class="body"><p>${h(c.text)}</p><dl>
+ <dt>Evidence</dt><dd>${h(c.note)}${c.ok?'':' <strong>No confirmed study linked yet.</strong>'}</dd><dt>Use when</dt><dd>${h(c.use)}</dd><dt>Avoid when</dt><dd>${h(c.avoid)}</dd><dt>Common slip</dt><dd>${h(c.slip)}</dd><dt>Example</dt><dd>${h(c.eg)}</dd><dt>Practise</dt><dd>${h(c.do)}</dd>
+ ${c.src.length?`<dt>Studies</dt><dd>${c.src.map(s=>`${lnk(s[1],s[2])} (${h(s[0])})`).join(', ')}</dd>`:''}</dl></div></details></li>`).join('')||'<li><p>No ideas match. Clear the search, the field or the rating.</p></li>'}
+function topics(){const t=top(S.topic),ps=t.p[S.kind]||[];$('ts').value=t.id;$('trail').innerHTML=S.trail.map(i=>`<span>${h(top(i).name)}</span>`).join('');$('trail').scrollLeft=9999;
+ $('say').textContent=ps[S.n%ps.length]||'';$('another').hidden=ps.length<2;
+ $('kinds').innerHTML=Object.keys(KIND).filter(k=>t.p[k]).map(k=>`<button class="b" data-k="${k}" aria-pressed="${k===S.kind}">${KIND[k]}</button>`).join('');
+ $('br').innerHTML=t.to.map(([i,b])=>`<li><button class="lnk" data-t="${i}">${h(top(i).name)}</button><p>${h(b)}</p></li>`).join('');
+ $('read').innerHTML=`<dt>Interested</dt><dd>${h(t.more)}</dd><dt>Move on</dt><dd>${h(t.stop)}</dd><dt>Take care</dt><dd>${h(t.care)}</dd>`}
+function step(i,fresh){S.topic=i;S.n=0;S.trail=fresh?[i]:[...S.trail,i].slice(-8);save();topics()}
+function library(){const all=of('source'),q=S.lq.toLowerCase(),b=all.filter(s=>(!S.ld||s.dom.includes(S.ld))&&(!q||(s.title+s.by+s.why).toLowerCase().includes(q))),L=b.filter(s=>!S.lk||s.kind===S.lk);
+ $('lh').textContent=`${all.filter(s=>s.ok).length} of ${all.length} sources confirmed`;
+ $('lk').innerHTML=Object.keys(SRC).map(k=>`<button class="b" data-s="${k}" aria-pressed="${S.lk===k}">${SRC[k]} ${b.filter(s=>s.kind===k).length}</button>`).join('');
+ $('ln').textContent=`${L.length} match`;$('lm').hidden=L.length<=S.more;
+ $('ll').innerHTML=L.slice(0,S.more).map(s=>`<li><h3>${lnk(s.title,s.url)}</h3><span class="meta">${[s.kind,s.by,s.year].filter(Boolean).map(h).join(', ')}${s.ok?'':'. <strong>Not confirmed</strong>'}${web(s.url)?'':'. No link recorded'}</span><p>${h(s.why)}</p></li>`).join('')||'<li><p>Nothing matches. Try another word or field.</p></li>'}
+function course(){const m=of('module'),t=m.reduce((a,x)=>a+x.n,0),w=m.flatMap(x=>x.les);$('ch').textContent=`${m.length} modules planned, ${w.filter(l=>l[1]==='drafted').length} lessons written`;
+ $('cl').innerHTML=[1,2,3,4,5,6,7,8].map(l=>`<h3>Level ${l}</h3><ul class="lv">${m.filter(x=>x.lv===l).map(x=>`<li class="${FIRST.has(x.code)?'first':''}"><strong>${x.code} ${h(x.name)}</strong><p>${h(x.out)}</p><p class="meta">${x.n} lessons planned${x.les.length?', '+x.les.length+' outlined or written':''}</p></li>`).join('')}</ul>`).join('')}
+function gaps(){const g=[...of('gap')].sort((a,b)=>a.pr-b.pr);$('gh').textContent=`${g.length} known gaps`;$('gl').innerHTML=g.map(x=>`<li><h3>${h(x.area)}</h3><span class="meta">Priority ${x.pr}${x.block?', waiting on '+h(x.block[0].toLowerCase()+x.block.slice(1)):''}</span><p>${h(x.text)}. ${h(x.why)}.</p><p><strong>Next:</strong> ${h(x.next)}.</p></li>`).join('')}
+const V={map(){draw();sheet()},ideas,topics,library,course,gaps};
+function show(){if(!ready)return;const v=V[location.hash.slice(1)]?location.hash.slice(1):'map';for(const k in V)$('v-'+k).hidden=k!==v;
+ document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));V[v]();if(want&&v==='ideas'){const w=want;want='';ideas(w);$(w).scrollIntoView()}}
+const goTo=v=>{if(location.hash==='#'+v)show();else {scrollTo(0,0);location.hash=v}};
+$('map').onclick=e=>{const g=e.target.closest('[data-d]');if(g)pick(g.dataset.d,true)};
+$('map').onkeydown=e=>{const g=e.target.closest('[data-d]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();const d=g.dataset.d;pick(d);$('map').querySelector(`[data-d=${d}]`).focus()}};
+$('sheet').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.d)pick(b.dataset.d);
+ else if(b.dataset.c){S.ev=S.iq=$('iq').value='';S.id=$('id').value=S.dom;want=b.dataset.c;goTo('ideas')}
+ else if('ideas'in b.dataset){S.ev=S.iq=$('iq').value='';S.id=$('id').value=S.dom;goTo('ideas')}else{S.lk=S.lq=$('lq').value='';S.ld=$('ld').value=S.dom;goTo('library')}};
+$('evs').onclick=e=>{const b=e.target.closest('[data-e]');if(b){S.ev=S.ev===b.dataset.e?'':b.dataset.e;save();ideas()}};
+$('iq').oninput=e=>{S.iq=e.target.value;save();ideas()};$('id').onchange=e=>{S.id=e.target.value;save();ideas()};
+$('ts').onchange=e=>step(e.target.value,true);$('tr').onclick=()=>{const t=of('topic');step(t[Math.floor(Math.random()*t.length)].id,true)};
+$('kinds').onclick=e=>{const b=e.target.closest('[data-k]');if(b){S.kind=b.dataset.k;S.n=0;save();topics()}};$('another').onclick=()=>{S.n++;save();topics()};
+$('br').onclick=e=>{const b=e.target.closest('[data-t]');if(b){step(b.dataset.t);$('ts').scrollIntoView({block:'start'})}};
+$('lk').onclick=e=>{const b=e.target.closest('[data-s]');if(b){S.lk=S.lk===b.dataset.s?'':b.dataset.s;S.more=40;save();library()}};
+$('lq').oninput=e=>{S.lq=e.target.value;S.more=40;save();library()};$('ld').onchange=e=>{S.ld=e.target.value;S.more=40;save();library()};$('lm').onclick=()=>{S.more+=40;save();library()};
+addEventListener('hashchange',show);const ro=new ResizeObserver(()=>draw());ro.observe($('map').parentNode);
+async function load(old){try{const r=await fetch('atlas.json');if(!r.ok)throw 0;const rd=r.body.getReader(),parts=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);n+=value.length;$('wait').textContent=`Loading the atlas… ${Math.round(n/1024)} KB`}
+ for(const x of JSON.parse(await new Blob(parts).text()))(D[x.t]??=[]).push(x);
+ S={...S,...old};if(!S.topic){const t=of('topic').find(t=>/food/i.test(t.name))||of('topic')[0];S.topic=t.id;S.trail=[t.id]}
+ const o='<option value="">All fields</option>'+of('domain').map(d=>`<option value="${d.id}">${h(d.name)}</option>`).join('');$('id').innerHTML=$('ld').innerHTML=o;$('id').value=S.id;$('ld').value=S.ld;$('iq').value=S.iq;$('lq').value=S.lq;
+ $('ts').innerHTML=[...new Set(of('topic').map(t=>t.group))].map(g=>`<optgroup label="${h(g)}">${of('topic').filter(t=>t.group===g).map(t=>`<option value="${t.id}">${h(t.name)}</option>`).join('')}</optgroup>`).join('');
+ ready=true;$('wait').hidden=true;show()}catch(e){$('wait').className='err';$('wait').textContent='The data file did not load. Reload the page, or serve this folder over http if you opened it from disk.';console.error(e)}}
+if(self.claude?.hot?.ready)claude.hot.ready(load);else load(self.claude?.hot?.data??{});
+}
+</script></body></html>
