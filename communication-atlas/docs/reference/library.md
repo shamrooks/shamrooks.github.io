@@ -6,8 +6,8 @@ Every item with its source, grouped by type and then by main domain. Items marke
 
 | Type | Items | Not confirmed |
 |---|---|---|
-| [Books](#books) | 121 | 9 |
-| [Studies](#studies) | 159 | 7 |
+| [Books](#books) | 121 | 1 |
+| [Studies](#studies) | 159 | 0 |
 | [Videos](#videos) | 73 | 0 |
 | [Podcast episodes](#podcast-episodes) | 59 | 0 |
 | [Articles and newsletters](#articles-and-newsletters) | 40 | 1 |
@@ -18,31 +18,31 @@ Every item with its source, grouped by type and then by main domain. Items marke
 ### Books: Foundations
 
 - [How We Talk: The Inner Workings of Conversation](https://www.hachettebookgroup.com/titles/n-j-enfield/how-we-talk/9780465059942/). N. J. Enfield (2017). The shortest readable route into what conversation research has found, based on recorded talk.
-- Using Language. Herbert H. Clark (1996). Explains why talk breaks down when people misjudge what is already shared.
+- [Using Language](https://openlibrary.org/works/OL2959069W). Herbert H. Clark (1996). Explains why talk breaks down when people misjudge what is already shared.
 - [The Interaction Engine: Language in Social Life and Human Evolution](https://www.cambridge.org/core/books/interaction-engine/A1B3AC730A9F185E51EBFA4E86EFD235). Stephen C. Levinson (2025). A recent and unified argument from a leading figure. The electronic edition is open access.
-- Pedagogy of the Oppressed (Pedagogia do oprimido). Paulo Freire (1968). Asks who has the right to speak and define the problem, which skills books skip.
-- Miteinander reden 1: Störungen und Klärungen. Friedemann Schulz von Thun (1981). A simple square that is widely taught in German-speaking countries and little known in English.
-- Pragmatics of Human Communication. Paul Watzlawick, Janet Beavin Bavelas and Don D. Jackson (1967). Moved attention from faulty individuals to patterns between people.
+- [Pedagogy of the Oppressed (Pedagogia do oprimido)](https://openlibrary.org/works/OL1870556W). Paulo Freire (1968). Asks who has the right to speak and define the problem, which skills books skip.
+- [Miteinander reden 1: Störungen und Klärungen](https://openlibrary.org/works/OL27309150W). Friedemann Schulz von Thun (1981). A simple square that is widely taught in German-speaking countries and little known in English.
+- [Pragmatics of Human Communication](https://openlibrary.org/works/OL4048354W). Paul Watzlawick, Janet Beavin Bavelas and Don D. Jackson (1967). Moved attention from faulty individuals to patterns between people.
 
 ### Books: Language
 
-- Studies in the Way of Words. H. Paul Grice (1989). Origin of the idea of implicature, the base for modern pragmatics.
-- Politeness: Some Universals in Language Usage. Penelope Brown and Stephen C. Levinson (1987). The best-known tool for predicting how direct to be.
-- You Just Don't Understand: Women and Men in Conversation. Deborah Tannen (1990). Popularised the idea that style differences, not bad intent, cause many hurts.
+- [Studies in the Way of Words](https://openlibrary.org/works/OL4459497W). H. Paul Grice (1989). Origin of the idea of implicature, the base for modern pragmatics.
+- [Politeness: Some Universals in Language Usage](https://openlibrary.org/works/OL5271714W). Penelope Brown and Stephen C. Levinson (1987). The best-known tool for predicting how direct to be.
+- [You Just Don't Understand: Women and Men in Conversation](https://openlibrary.org/works/OL2725608W). Deborah Tannen (1990). Popularised the idea that style differences, not bad intent, cause many hurts.
 - [The Myth of Mars and Venus](https://blog.oup.com/?p=1462). Deborah Cameron (2007). The clearest short demonstration of how to test a popular claim about communication.
 
 ### Books: Social cognition and perception
 
-- Mindwise: How We Understand What Others Think, Believe, Feel, and Want. Nicholas Epley (2014). The distinction between imagining a view and asking for it corrects a staple of empathy training.
+- [Mindwise: How We Understand What Others Think, Believe, Feel, and Want](https://openlibrary.org/works/OL19976264W). Nicholas Epley (2014). The distinction between imagining a view and asking for it corrects a staple of empathy training.
 - [Face Value: The Irresistible Influence of First Impressions](https://muse.jhu.edu/book/64584). Alexander Todorov (2017). Explains why first impressions matter and are wrong at the same time.
 - [Duped: Truth-Default Theory and the Social Science of Lying and Deception](https://www.uab.edu/cas/home/research/areas-of-expertise/communication-deception). Timothy R. Levine (2019). Defends trust as sensible, not naive.
 
 ### Books: Listening
 
-- You're Not Listening. Kate Murphy (2020). Reports on working listeners such as bartenders, therapists and intelligence officers.
-- Just Listen. Mark Goulston (2009). Aims at hostile or shut-down people instead of friendly conversation.
+- [You're Not Listening](https://openlibrary.org/works/OL20642112W). Kate Murphy (2020). Reports on working listeners such as bartenders, therapists and intelligence officers.
+- [Just Listen](https://openlibrary.org/works/OL2933286W). Mark Goulston (2009). Aims at hostile or shut-down people instead of friendly conversation.
 - [The Lost Art of Listening](https://www.routledge.com/The-Lost-Art-of-Listening-Third-Edition-How-Learning-to-Listen-Can-Improve/Nichols-Strauss/p/book/9781462542741). Michael P. Nichols (1995). The clearest account of why people who know how to listen still do not do it with those closest to them.
-- Working. Studs Terkel (1974). Shows the results of excellent listening without explaining the technique.
+- [Working](https://openlibrary.org/works/OL3236300W). Studs Terkel (1974). Shows the results of excellent listening without explaining the technique.
 - [Motivational Interviewing: Helping People Change and Grow](https://www.guilford.com/books/Motivational-Interviewing/Miller-Rollnick/9781462552795). William R. Miller and Stephen Rollnick (1991). The best-tested method of helping talk that non-therapists can also learn in part.
 
 ### Books: Conversation craft
@@ -50,19 +50,19 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Supercommunicators](https://www.penguinrandomhouse.com/books/677212). Charles Duhigg (2024). A simple diagnostic question for a stuck talk: is this person seeking help, comfort or recognition?
 - [Talk: The Science of Conversation](https://www.lse.ac.uk/people/elizabeth-stokoe). Elizabeth Stokoe (2018). Uses real calls and meetings to show what works, instead of role play or recall.
 - [Sequence Organization in Interaction: A Primer in Conversation Analysis, Volume 1](https://www.cambridge.org/core/books/sequence-organization-in-interaction/276CD30E23D3444114A90E5E2B24D55F). Emanuel A. Schegloff (2007). The most exact description of how invitations, requests and refusals unfold.
-- The Handbook of Conversation Analysis. Jack Sidnell and Tanya Stivers (editors) (2012). One place to check whether a claim about conversation has research behind it.
+- [The Handbook of Conversation Analysis](https://openlibrary.org/works/OL16532035W). Jack Sidnell and Tanya Stivers (editors) (2012). One place to check whether a claim about conversation has research behind it.
 - [Talk: The Science of Conversation and the Art of Being Ourselves](https://www.penguinrandomhouse.com/books/708473/talk-by-alison-wood-brooks/). Alison Wood Brooks (2025). One author who studies conversation covers topic choice and humour, which most listening books skip.
 
 ### Books: Questions and curiosity
 
-- The Art of the Interview: Lessons from a Master of the Craft. Lawrence Grobel (2004). Inside account of long magazine interviews with difficult stars.
-- Becoming Wise: An Inquiry into the Mystery and Art of Living *. Krista Tippett (2016). Offers a moral case for questions that do not aim to win or expose.
+- [The Art of the Interview: Lessons from a Master of the Craft](https://openlibrary.org/works/OL18151147W). Lawrence Grobel (2004). Inside account of long magazine interviews with difficult stars.
+- [Becoming Wise: An Inquiry into the Mystery and Art of Living](https://openlibrary.org/works/OL20040834W). Krista Tippett (2016). Offers a moral case for questions that do not aim to win or expose.
 - [Humble Inquiry: The Gentle Art of Asking Instead of Telling](https://penguinrandomhouse.com/books/isbn/9781523092628). Edgar H. Schein (2013). Explains how rank silences useful information and what leaders can do about it.
 
 ### Books: Topics and being interesting
 
-- How to Talk to Anyone. Leil Lowndes (1999). Useful as a catalogue of folk tactics to sort into helpful, harmless and manipulative.
-- Conversation: A History of a Declining Art. Stephen Miller (2006). Recovers talk as a pleasure with its own standards instead of a tool for results.
+- [How to Talk to Anyone](https://openlibrary.org/works/OL1874705W). Leil Lowndes (1999). Useful as a catalogue of folk tactics to sort into helpful, harmless and manipulative.
+- [Conversation: A History of a Declining Art](https://openlibrary.org/works/OL5834768W). Stephen Miller (2006). Recovers talk as a pleasure with its own standards instead of a tool for results.
 
 ### Books: Self-disclosure
 
@@ -74,150 +74,150 @@ Every item with its source, grouped by type and then by main domain. Items marke
 ### Books: Emotional intelligence and support
 
 - [The War for Kindness: Building Empathy in a Fractured World](https://www.hachette.co.uk/titles/jamil-zaki/the-war-for-kindness/9781472139320). Jamil Zaki (2019). Covers empathy in police work, hospitals and former hate groups, including its costs.
-- How Emotions Are Made: The Secret Life of the Brain. Lisa Feldman Barrett (2017). Undercuts the idea that faces can be read like text, and argues for a richer emotion vocabulary.
-- It's OK That You're Not OK. Megan Devine (2017). Speaks from the griever's side about what well-meant words feel like.
+- [How Emotions Are Made: The Secret Life of the Brain](https://openlibrary.org/works/OL20183881W). Lisa Feldman Barrett (2017). Undercuts the idea that faces can be read like text, and argues for a richer emotion vocabulary.
+- [It's OK That You're Not OK](https://openlibrary.org/works/OL21151953W). Megan Devine (2017). Speaks from the griever's side about what well-meant words feel like.
 
 ### Books: Social intelligence and groups
 
-- The Presentation of Self in Everyday Life. Erving Goffman (1956). Gives a language for seeing the performance in ordinary encounters without calling it fake.
+- [The Presentation of Self in Everyday Life](https://openlibrary.org/works/OL3282045W). Erving Goffman (1956). Gives a language for seeing the performance in ordinary encounters without calling it fake.
 - [Games People Play](https://www.penguinrandomhouse.com/books/12725/games-people-play-by-eric-berne-md/9780345410030/). Eric Berne (1964). Memorable names for recurring traps help people spot a pattern they are in.
 - [The Art of Gathering](https://www.penguinrandomhouse.com/books/319055/the-art-of-gathering-by-priya-parker/9781594634925/). Priya Parker (2018). Shifts attention from individual talk to the design of the room.
 - ['Kuki' no kenkyu (「空気」の研究, A Study of 'Air')](https://books.bunshun.jp/ud/book/num/9784167306038). Yamamoto Shichihei (山本七平) (1977). A home-grown Japanese critique of reading the room, useful against simple praise of harmony.
 
 ### Books: First impressions
 
-- The Charisma Myth. Olivia Fox Cabane (2012). Treats charisma as trainable and starts from the speaker's own mental state.
-- The Second Circle. Patsy Rodenburg (2008). Turns the vague word presence into a state one can notice in the body.
-- Unreasonable Hospitality. Will Guidara (2022). Shows noticing as a team habit that can be organised.
+- [The Charisma Myth](https://openlibrary.org/works/OL16240171W). Olivia Fox Cabane (2012). Treats charisma as trainable and starts from the speaker's own mental state.
+- [The Second Circle](https://openlibrary.org/works/OL1732757W). Patsy Rodenburg (2008). Turns the vague word presence into a state one can notice in the body.
+- [Unreasonable Hospitality](https://openlibrary.org/works/OL27245328W). Will Guidara (2022). Shows noticing as a team habit that can be organised.
 
 ### Books: Nonverbal communication
 
-- Detecting Lies and Deceit: Pitfalls and Opportunities. Aldert Vrij (2000). The most thorough review of what fails and what helps in lie detection.
-- Nonverbal Communication in Human Interaction. Mark L. Knapp, Judith A. Hall and Terrence G. Horgan (1972). The standard textbook check on body language claims.
-- The Definitive Book of Body Language. Allan Pease and Barbara Pease (2004). Good raw material for a lesson on why cue dictionaries fail.
+- [Detecting Lies and Deceit: Pitfalls and Opportunities](https://openlibrary.org/works/OL2299155W). Aldert Vrij (2000). The most thorough review of what fails and what helps in lie detection.
+- [Nonverbal Communication in Human Interaction](https://openlibrary.org/works/OL2921027W). Mark L. Knapp, Judith A. Hall and Terrence G. Horgan (1972). The standard textbook check on body language claims.
+- [The Definitive Book of Body Language](https://openlibrary.org/works/OL5599445W). Allan Pease and Barbara Pease (2004). Good raw material for a lesson on why cue dictionaries fail.
 - Natyashastra. Attributed to Bharata (-200). Places the audience's felt experience at the centre, with a detailed system of gesture.
 
 ### Books: Voice
 
 - [Voice and the Actor](https://www.wiley-vch.de/en/areas-interest/hobby-leisure/voice-and-the-actor-978-0-02-041555-8). Cicely Berry (1973). Direct, workable exercises from a leading theatre voice coach.
-- Freeing the Natural Voice. Kristin Linklater (1976). A full progressive sequence that treats voice as part of emotional life.
-- The Human Voice. Anne Karpf (2006). Treats voice as a social subject, including why women's voices are judged harshly.
+- [Freeing the Natural Voice](https://openlibrary.org/works/OL4098705W). Kristin Linklater (1976). A full progressive sequence that treats voice as part of emotional life.
+- [The Human Voice](https://openlibrary.org/works/OL2585850W). Anne Karpf (2006). Treats voice as a social subject, including why women's voices are judged harshly.
 
 ### Books: Storytelling
 
-- The Science of Storytelling. Will Storr (2019). Puts character error, not plot stages, at the centre of narrative.
+- [The Science of Storytelling](https://openlibrary.org/works/OL20652355W). Will Storr (2019). Puts character error, not plot stages, at the centre of narrative.
 - [Storyworthy](https://newworldlibrary.com/product/storyworthy). Matthew Dicks (2018). The daily habit of logging one story-worthy moment solves the problem of having nothing to say.
-- Living Narrative: Creating Lives in Everyday Storytelling *. Elinor Ochs and Lisa Capps (2001). Counters the polished stage model by showing how ordinary tellers think aloud with others.
+- [Living Narrative: Creating Lives in Everyday Storytelling](https://openlibrary.org/works/OL20992466W). Elinor Ochs and Lisa Capps (2001). Counters the polished stage model by showing how ordinary tellers think aloud with others.
 
 ### Books: Humour
 
 - [Impro: Improvisation and the Theatre](https://www.routledge.com/Impro-Improvisation-and-the-Theatre/Johnstone/p/book/9780878301171). Keith Johnstone (1979). The status chapter changes how people see ordinary talk, and it can be practised the same day.
-- Truth in Comedy: The Manual of Improvisation. Charna Halpern, Del Close and Kim Johnson (1994). Source of much of the yes-and language now used in business training.
-- Step by Step to Stand-Up Comedy. Greg Dean (2000). Clear mechanical account of how jokes are built.
+- [Truth in Comedy: The Manual of Improvisation](https://openlibrary.org/works/OL3955313W). Charna Halpern, Del Close and Kim Johnson (1994). Source of much of the yes-and language now used in business training.
+- [Step by Step to Stand-Up Comedy](https://openlibrary.org/works/OL7797033W). Greg Dean (2000). Clear mechanical account of how jokes are built.
 - [The Psychology of Humor: An Integrative Approach](https://shop.elsevier.com/books/the-psychology-of-humor/martin/978-0-12-812143-6). Rod A. Martin (2007). Separates kind and hostile uses of humour with research, which no humour advice book does well.
 
 ### Books: Rhetoric
 
-- Made to Stick. Chip Heath and Dan Heath (2007). Its treatment of the curse of knowledge is the most useful short account of why experts explain badly.
-- Rhetoric. Aristotle (-332). Still the most compact theory of why arguments succeed with real audiences.
-- De Oratore (On the Ideal Orator). Marcus Tullius Cicero (-55). A dialogue among working advocates who disagree about talent, training and humour.
-- Institutio Oratoria (The Orator's Education). Marcus Fabius Quintilian (95). Probably the most complete ancient curriculum for communication, with attention to how learners differ.
+- [Made to Stick](https://openlibrary.org/works/OL8423528W). Chip Heath and Dan Heath (2007). Its treatment of the curse of knowledge is the most useful short account of why experts explain badly.
+- [Rhetoric](https://openlibrary.org/works/OL15710664W). Aristotle (-332). Still the most compact theory of why arguments succeed with real audiences.
+- [De Oratore (On the Ideal Orator)](https://openlibrary.org/works/OL15733516W). Marcus Tullius Cicero (-55). A dialogue among working advocates who disagree about talent, training and humour.
+- [Institutio Oratoria (The Orator's Education)](https://openlibrary.org/works/OL10314048W). Marcus Fabius Quintilian (95). Probably the most complete ancient curriculum for communication, with attention to how learners differ.
 - You Talkin' to Me? Rhetoric from Aristotle to Obama. Sam Leith (2011). The most readable guided tour of classical rhetoric with modern speeches.
 - [Thank You for Arguing](https://www.penguin.co.uk/books/305566/thank-you-for-arguing-by-heinrichs-jay/9780241306086). Jay Heinrichs (2007). Brings rhetoric down to family and office scale.
-- Farnsworth's Classical English Rhetoric *. Ward Farnsworth (2010). An arranged collection of real examples instead of rules.
+- [Farnsworth's Classical English Rhetoric](https://openlibrary.org/works/OL18759488W). Ward Farnsworth (2010). An arranged collection of real examples instead of rules.
 
 ### Books: Public speaking and stage
 
 - [Think Faster, Talk Smarter](https://www.simonandschuster.ca/books/Think-Faster-Talk-Smarter/Matt-Abrahams/9781668010327). Matt Abrahams (2023). One of few popular books on unscripted speech: Q&A, toasts, feedback, small talk.
-- Talk Like TED. Carmine Gallo (2014). Handy set of examples to watch alongside the text.
+- [Talk Like TED](https://openlibrary.org/works/OL17076301W). Carmine Gallo (2014). Handy set of examples to watch alongside the text.
 - [TED Talks: The Official TED Guide to Public Speaking](https://www.ted.com/about/programs-initiatives/ted-talks-the-official-ted-guide-to-public-speaking). Chris Anderson (2016). Honest about choices, such as memorising or using notes, where other guides give one rule.
-- Lend Me Your Ears: All You Need to Know About Making Speeches and Presentations. Max Atkinson (2004). Applies conversation analysis to speeches, so the advice rests on recorded audience behaviour.
+- [Lend Me Your Ears: All You Need to Know About Making Speeches and Presentations](https://openlibrary.org/works/OL7918120W). Max Atkinson (2004). Applies conversation analysis to speeches, so the advice rests on recorded audience behaviour.
 - [Speaking for the Chief: Okyeame and the Politics of Akan Royal Oratory](https://iupress.org/9780253112668/speaking-for-the-chief). Kwesi Yankah (1995). Shows eloquence as mediated and collective, by a Ghanaian scholar.
-- Arabic Oration: Art and Function. Tahera Qutbuddin (2019). Fills the usual gap between Roman rhetoric and modern speech.
+- [Arabic Oration: Art and Function](https://openlibrary.org/works/OL32453078W). Tahera Qutbuddin (2019). Fills the usual gap between Roman rhetoric and modern speech.
 
 ### Books: Friendship and community
 
 - [Once Upon a Stranger: The Science of How Small Talk Can Add Up to a Big Life](https://www.hachette.co.uk/titles/dr-gillian-sandstrom/once-upon-a-stranger/9781399734431/). Gillian Sandstrom (2026). Written by a researcher of weak ties who also describes learning the skill.
 - [Platonic: How the Science of Attachment Can Help You Make and Keep Friends](https://www.penguinrandomhouse.com/books/676695/platonic-by-marisa-g-franco-phd/). Marisa G. Franco (2022). Gives friendship the serious treatment usually kept for romance.
-- Friends: Understanding the Power of Our Most Important Relationships. Robin Dunbar (2021). Joins evolution, network data and everyday friendship in one account.
+- [Friends: Understanding the Power of Our Most Important Relationships](https://openlibrary.org/works/OL21682564W). Robin Dunbar (2021). Joins evolution, network data and everyday friendship in one account.
 
 ### Books: Dating and romantic relationships
 
-- The Seven Principles for Making Marriage Work. John M. Gottman with Nan Silver (1999). Rests on decades of recorded couple interaction, unusual for a self-help book.
-- Hold Me Tight. Sue Johnson (2008). Turns a researched couple therapy into seven talks partners can hold at home.
-- Attached. Amir Levine and Rachel Heller (2010). Made adult attachment research readable and reduced shame around wanting closeness.
-- Men Are from Mars, Women Are from Venus. John Gray (1992). A useful case of how a vivid metaphor can outsell evidence.
-- The Ring of the Dove (Tawq al-hamama). Ibn Hazm (1022). An eleventh-century Andalusian jurist's frank account of courtship signals, with personal anecdotes.
-- The Five Love Languages. Gary Chapman (1992). Its popularity makes it a good test case, and it does prompt couples to ask what each values.
+- [The Seven Principles for Making Marriage Work](https://openlibrary.org/works/OL1982054W). John M. Gottman with Nan Silver (1999). Rests on decades of recorded couple interaction, unusual for a self-help book.
+- [Hold Me Tight](https://openlibrary.org/works/OL7909038W). Sue Johnson (2008). Turns a researched couple therapy into seven talks partners can hold at home.
+- [Attached](https://openlibrary.org/works/OL16929630W). Amir Levine and Rachel Heller (2010). Made adult attachment research readable and reduced shame around wanting closeness.
+- [Men Are from Mars, Women Are from Venus](https://openlibrary.org/works/OL263458W). John Gray (1992). A useful case of how a vivid metaphor can outsell evidence.
+- [The Ring of the Dove (Tawq al-hamama)](https://openlibrary.org/works/OL8917316W). Ibn Hazm (1022). An eleventh-century Andalusian jurist's frank account of courtship signals, with personal anecdotes.
+- [The Five Love Languages](https://openlibrary.org/works/OL1680319W). Gary Chapman (1992). Its popularity makes it a good test case, and it does prompt couples to ask what each values.
 
 ### Books: Family communication
 
-- Ways with Words: Language, Life, and Work in Communities and Classrooms. Shirley Brice Heath (1983). Long fieldwork that shows how family talk can be rich and still clash with school expectations.
+- [Ways with Words: Language, Life, and Work in Communities and Classrooms](https://openlibrary.org/works/OL4613450W). Shirley Brice Heath (1983). Long fieldwork that shows how family talk can be rich and still clash with school expectations.
 - [How to Talk So Kids Will Listen and Listen So Kids Will Talk](https://www.simonandschuster.com/books/How-to-Talk-So-Kids-Will-Listen-and-Listen-So-Kids-Will-Talk/Adele-Faber/9781451663884). Adele Faber and Elaine Mazlish (1980). Cartoon before-and-after dialogues make the skills visible at a glance.
-- The Whole-Brain Child. Daniel J. Siegel and Tina Payne Bryson (2011). Easy images that help parents stay calm and curious.
+- [The Whole-Brain Child](https://openlibrary.org/works/OL16460807W). Daniel J. Siegel and Tina Payne Bryson (2011). Easy images that help parents stay calm and curious.
 
 ### Books: Workplace and career communication
 
 - [Good to Talk? Living and Working in a Communication Culture](https://us.sagepub.com/en-us/cab/good-to-talk/book206989). Deborah Cameron (2000). A direct challenge to any communication curriculum, including this one: who decides what counts as good talk?
-- Thanks for the Feedback *. Douglas Stone and Sheila Heen (2014). Almost the only popular book on receiving feedback.
+- [Thanks for the Feedback](https://openlibrary.org/works/OL19667894W). Douglas Stone and Sheila Heen (2014). Almost the only popular book on receiving feedback.
 
 ### Books: Leadership communication
 
 - [Radical Candor](https://radicalcandor.com/books/). Kim Scott (2017). Names the common failure of kind managers who withhold hard truths.
-- The Fearless Organization *. Amy C. Edmondson (2018). Written by the researcher most linked with psychological safety in teams.
+- [The Fearless Organization](https://openlibrary.org/works/OL20185510W). Amy C. Edmondson (2018). Written by the researcher most linked with psychological safety in teams.
 
 ### Books: Persuasion and ethical influence
 
-- Influence. Robert B. Cialdini (1984). Combines lab research with undercover time among salespeople and fundraisers. Written partly as self-defence.
+- [Influence](https://openlibrary.org/works/OL3902892W). Robert B. Cialdini (1984). Combines lab research with undercover time among salespeople and fundraisers. Written partly as self-defence.
 - [Pre-Suasion](https://www.simonandschuster.com/books/Pre-Suasion/Robert-Cialdini/9781501109799). Robert B. Cialdini (2016). Shifts attention from the message to the moment before it and adds shared identity to the earlier list.
-- You Have More Influence Than You Think. Vanessa Bohns (2021). Turns persuasion advice around by asking whether the other person felt free to refuse.
+- [You Have More Influence Than You Think](https://openlibrary.org/works/OL25795906W). Vanessa Bohns (2021). Turns persuasion advice around by asking whether the other person felt free to refuse.
 - [Guiguzi, China's First Treatise on Rhetoric: A Critical Translation and Commentary](https://muse.jhu.edu/book/47768). Attributed to Guiguzi, translated by Hui Wu with commentary by Hui Wu and C. Jan Swearingen (2016). Offers a theory of private persuasion from below, very different from Greek public speech.
 - [How Minds Change: The Surprising Science of Belief, Opinion, and Persuasion](https://www.penguinrandomhouse.com/books/639563/how-minds-change-by-david-mcraney/). David McRaney (2022). Compares several conversational persuasion methods and finds what they share.
 
 ### Books: Negotiation
 
-- Never Split the Difference. Chris Voss with Tahl Raz (2016). Brings hostage negotiation habits into ordinary bargaining in a form people can practise at once.
-- Getting to Yes. Roger Fisher and William Ury (1981). Gave the field its shared vocabulary, including the best alternative to a negotiated agreement.
+- [Never Split the Difference](https://openlibrary.org/works/OL18819818W). Chris Voss with Tahl Raz (2016). Brings hostage negotiation habits into ordinary bargaining in a form people can practise at once.
+- [Getting to Yes](https://openlibrary.org/works/OL1837566W). Roger Fisher and William Ury (1981). Gave the field its shared vocabulary, including the best alternative to a negotiated agreement.
 - [Law and the Public Sphere in Africa: La Palabre and Other Writings](https://muse.jhu.edu/book/27379). Jean-Godefroy Bidima (1997). A philosopher's account, first in French, of a dispute tradition that is neither court nor Western mediation.
 - [Stalling for Time: My Life as an FBI Hostage Negotiator](https://www.penguinrandomhouse.com/books/122380/stalling-for-time-by-gary-noesner/). Gary Noesner (2010). Shows how organisations undermine good negotiation, including a detailed account of Waco.
 - [The Promise of Mediation: The Transformative Approach to Conflict](https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0787974838,descCd-reviews.html). Robert A. Baruch Bush and Joseph P. Folger (1994). The main challenge to settlement-first mediation.
-- The Little Book of Conflict Transformation. John Paul Lederach (2003). Very short statement by an experienced peacebuilder.
-- High Conflict: Why We Get Trapped and How We Get Out. Amanda Ripley (2021). Follows real people who got out of feuds, gangs and politics.
+- [The Little Book of Conflict Transformation](https://openlibrary.org/works/OL1933286W). John Paul Lederach (2003). Very short statement by an experienced peacebuilder.
+- [High Conflict: Why We Get Trapped and How We Get Out](https://openlibrary.org/works/OL24229587W). Amanda Ripley (2021). Follows real people who got out of feuds, gangs and politics.
 
 ### Books: High-stakes and difficult conversations
 
-- Nonviolent Communication. Marshall B. Rosenberg (1999). A complete grammar for hard talk that spread through schools, prisons and peace work.
-- Difficult Conversations. Douglas Stone, Bruce Patton and Sheila Heen (1999). Its account of identity threat explains why skilled people still freeze or attack.
+- [Nonviolent Communication](https://openlibrary.org/works/OL2018966W). Marshall B. Rosenberg (1999). A complete grammar for hard talk that spread through schools, prisons and peace work.
+- [Difficult Conversations](https://openlibrary.org/works/OL13513526W). Douglas Stone, Bruce Patton and Sheila Heen (1999). Its account of identity threat explains why skilled people still freeze or attack.
 - [Crucial Conversations](https://www.mheducation.com/highered/mhp/product/crucial-conversations-tools-talking-when-stakes-high-third-edition). Kerry Patterson, Joseph Grenny, Ron McMillan and Al Switzler (2002). Strong on spotting the moment a talk turns unsafe and pausing content to repair it.
 - [Crisis Talk: Negotiating with Individuals in Crisis](https://www.routledge.com/Crisis-Talk-Negotiating-with-Individuals-in-Crisis/Sikveland-Kevoe-Feldman-Stokoe/p/book/9780367375294). Rein Ove Sikveland, Heidi Kevoe-Feldman and Elizabeth Stokoe (2022). Checks negotiation training against recordings of actual crises in the UK and US.
 - [Mastering Communication with Seriously Ill Patients: Balancing Honesty with Empathy and Hope](https://cambridgeblog.org/2024/02/a-practical-guide-to-discussing-what-matters-most-with-seriously-ill-patients/). Anthony Back, Robert Arnold and James Tulsky (2009). Breaks the hardest talks into small steps with example dialogue. The authors later founded the VitalTalk training group.
 - [Listen: How to Find the Words for Tender Conversations](https://www.williamcollinsbooks.co.uk/products/listen-how-to-find-the-words-for-tender-conversations-kathryn-mannix-9780008435455/). Kathryn Mannix (2021). A palliative care doctor's stories teach tone and pace, which scripts miss.
-- Being Mortal: Medicine and What Matters in the End. Atul Gawande (2014). Shows a skilled professional learning to ask instead of listing options.
+- [Being Mortal: Medicine and What Matters in the End](https://openlibrary.org/works/OL17079567W). Atul Gawande (2014). Shows a skilled professional learning to ask instead of listing options.
 
 ### Books: Digital and AI-mediated communication
 
 - [Reclaiming Conversation: The Power of Talk in a Digital Age](https://penguinrandomhouse.com/books/313732/reclaiming-conversation-by-sherry-turkle). Sherry Turkle (2015). Interview-based account of how devices change family and work talk.
-- Because Internet: Understanding the New Rules of Language *. Gretchen McCulloch (2019). Explains why a full stop in a message can sound cold.
+- [Because Internet: Understanding the New Rules of Language](https://openlibrary.org/works/OL20092649W). Gretchen McCulloch (2019). Explains why a full stop in a message can sound cold.
 - [The Media Equation](https://web.stanford.edu/group/cslipublications/cslipublications/site/1575860538.shtml). Byron Reeves and Clifford Nass (1996). Early experimental base for thinking about talk with machines.
 
 ### Books: Cross-cultural and multilingual communication
 
-- The Culture Map. Erin Meyer (2014). Separates open general talk from blunt criticism, which many models merge.
-- Wisdom Sits in Places: Landscape and Language Among the Western Apache. Keith H. Basso (1996). Shows a whole art of indirect counsel that Western advice books miss.
-- Foundations in Sociolinguistics: An Ethnographic Approach *. Dell Hymes (1974). Provides a checklist for studying the rules of any group you enter.
-- Linguistic Anthropology. Alessandro Duranti (1997). A full textbook map of the field, with method as well as theory.
+- [The Culture Map](https://openlibrary.org/works/OL19982879W). Erin Meyer (2014). Separates open general talk from blunt criticism, which many models merge.
+- [Wisdom Sits in Places: Landscape and Language Among the Western Apache](https://openlibrary.org/works/OL2961038W). Keith H. Basso (1996). Shows a whole art of indirect counsel that Western advice books miss.
+- [Foundations in Sociolinguistics: An Ethnographic Approach](https://openlibrary.org/works/OL21237049W). Dell Hymes (1974). Provides a checklist for studying the rules of any group you enter.
+- [Linguistic Anthropology](https://openlibrary.org/works/OL3344834W). Alessandro Duranti (1997). A full textbook map of the field, with method as well as theory.
 - [Between Us: How Cultures Create Emotions](https://wwnorton.co.uk/books/9781324074731-between-us-30ed2136-c583-4b4a-b2e2-e65f15cf9b27). Batja Mesquita (2022). Changes the question from what do you feel to what is this feeling doing between us.
 - [The Anatomy of Dependence (Amae no kozo)](https://kodansha.us/book/the-anatomy-of-dependence). Takeo Doi (1971). Questions the assumption that healthy adults always state needs directly.
-- Research Is Ceremony: Indigenous Research Methods. Shawn Wilson (2008). Written by an Opaskwayak Cree scholar. Reframes asking questions as entering a relationship.
-- Sand Talk: How Indigenous Thinking Can Save the World. Tyson Yunkaporta (2019). Links talk, image and place in a form that is itself conversational, by an Aboriginal Australian author.
+- [Research Is Ceremony: Indigenous Research Methods](https://openlibrary.org/works/OL13645811W). Shawn Wilson (2008). Written by an Opaskwayak Cree scholar. Reframes asking questions as entering a relationship.
+- [Sand Talk: How Indigenous Thinking Can Save the World](https://openlibrary.org/works/OL20841418W). Tyson Yunkaporta (2019). Links talk, image and place in a form that is itself conversational, by an Aboriginal Australian author.
 
 ### Books: Learning
 
-- Improvisation for the Theater. Viola Spolin (1963). A method for teaching skills through play, which transfers well to communication classes.
+- [Improvisation for the Theater](https://openlibrary.org/works/OL33003W). Viola Spolin (1963). A method for teaching skills through play, which transfers well to communication classes.
 - [The Handbook of Communication Skills](https://www.routledge.com/The-Handbook-of-Communication-Skills/Hargie/p/book/9781032431673). Owen Hargie (editor) (1986). The nearest thing to an academic syllabus for this whole project.
 - Stammering Pride and Prejudice: Difference Not Defect. Patrick Campbell, Christopher Constantino and Sam Simpson (editors) (2019). Essays largely from people who stammer. It challenges any course that treats fluency as the goal.
 - [Unmasking Autism](https://www.penguinrandomhouse.com/books/688819/unmasking-autism-by-devon-price-phd/). Devon Price (2022). Shows why training people to act typical can do harm.
-- Peak: Secrets from the New Science of Expertise *. Anders Ericsson and Robert Pool (2016). Gives a test for any communication exercise: is there a target, feedback and repetition?
+- [Peak: Secrets from the New Science of Expertise](https://openlibrary.org/works/OL21817078W). Anders Ericsson and Robert Pool (2016). Gives a test for any communication exercise: is there a target, feedback and repetition?
 - [Games for Actors and Non-Actors](https://routledge.com/product/isbn/9780367203542). Augusto Boal (1992). Lets a group replay a conflict and try different moves, a strong model for role play.
 
 ## Studies
@@ -232,7 +232,7 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [The Liking Gap in Conversations: Do People Like Us More Than We Think?](https://pubmed.ncbi.nlm.nih.gov/30183512/). Erica J. Boothby and others (2018). People consistently thought their partner liked them less than the partner reported. The gap appeared with strangers in the lab, in a public workshop and among new dorm mates.
 - [Perspective mistaking: Accurately understanding the mind of another requires getting perspective, not taking perspective](https://cris.iucc.ac.il/en/publications/perspective-mistaking-accurately-understanding-the-mind-of-anothe/). Tal Eyal, Mary Steffel, Nicholas Epley (2018). Being told to take the other person's perspective did not reliably improve accuracy, and overall slightly reduced it. Asking the person directly did improve accuracy.
 - [It Takes Two: The Interpersonal Nature of Empathic Accuracy](https://pmc.ncbi.nlm.nih.gov/articles/PMC2708723). Jamil Zaki, Niall Bolger, Kevin Ochsner (2008). Self-rated empathy predicted accuracy only when the other person was expressive. How readable someone is mattered as much as how empathic the observer is.
-- Naturalistic Social Cognition: Empathic Accuracy in Mixed-Sex Dyads. William Ickes and others (1990). The study introduced a way to score accuracy by comparing one person's guesses with the other's own report. Strangers were far from fully accurate, and accuracy varied with interest in the partner.
+- [Naturalistic Social Cognition: Empathic Accuracy in Mixed-Sex Dyads](https://doi.org/10.1037/0022-3514.59.4.730). William Ickes and others (1990). The study introduced a way to score accuracy by comparing one person's guesses with the other's own report. Strangers were far from fully accurate, and accuracy varied with interest in the partner.
 - [The Development of the Liking Gap: Children Older Than 5 Years Think That Partners Evaluate Them Less Positively Than They Evaluate Their Partners](https://research-portal.uu.nl/en/publications/the-development-of-the-liking-gap-children-older-than-5-years-thi/). Wouter Wolf, Amanda Nafe, Michael Tomasello (2021). The gap appeared at around age 5 and grew with age. Its growth followed children's rising doubt about how peers saw them.
 - [Thin slices of expressive behavior as predictors of interpersonal consequences: A meta-analysis](https://typeset.io/pdf/thin-slices-of-expressive-behavior-as-predictors-of-3cie3zu256.pdf). Ambady, N., Rosenthal, R. (1992). Brief observations predicted outcomes moderately well on average. Clips under 30 seconds did about as well as clips of four to five minutes.
 - [First Impressions: Making Up Your Mind After a 100-Ms Exposure to a Face](https://pubmed.ncbi.nlm.nih.gov/16866745/). Willis, J., Todorov, A. (2006). Judgements after a tenth of a second matched closely those made with no time limit. More time mainly raised confidence.
@@ -295,7 +295,7 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [The Impact of Validating and Invalidating Responses on Emotional Reactivity](https://pure.psu.edu/en/publications/the-impact-of-validating-and-invalidating-responses-on-emotional-/). Chad E. Shenk, Alan E. Fruzzetti (2011). People who received dismissive responses showed rising negative feeling, heart rate and skin conductance. Those who received validating responses did not rise in the same way.
 - [Testing an Integrated Model of Advice Giving in Supportive Interactions](https://docs.lib.purdue.edu/dissertations/AAI3263571). Bo Feng (2009). Advice was judged better when it came after emotional support and problem inquiry. Advice given out of that order was judged worse.
 - [Undervaluing Gratitude: Expressers Misunderstand the Consequences of Showing Appreciation](https://www.psychologicalscience.org/publications/observer/obsonline/people-underestimate-the-power-of-saying-thanks.html). Amit Kumar, Nicholas Epley (2018). Writers underestimated how surprised and pleased recipients would be, and overestimated how awkward they would feel. Worry about wording was a main barrier.
-- [Co-Rumination in the Friendships of Girls and Boys](https://pubmed.ncbi.nlm.nih.gov/12487497/) *. Rose, A. J. (2002). Girls did this more than boys. It went with closer friendships and also with more anxious and low mood.
+- [Co-Rumination in the Friendships of Girls and Boys](https://pubmed.ncbi.nlm.nih.gov/12487497/). Rose, A. J. (2002). Girls did this more than boys. It went with closer friendships and also with more anxious and low mood.
 
 ### Studies: Social intelligence and groups
 
@@ -311,7 +311,7 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Communication is 93% Nonverbal: An Urban Legend Proliferates](https://cornerstone.lib.mnsu.edu/ctamj/vol34/iss1/2). Lapakko, D. (2007). The 7-38-55 split comes from two narrow laboratory studies by Mehrabian on judging feelings and liking. The claim has spread well beyond textbooks and does not describe communication in general.
 - [Accuracy of Deception Judgments](https://pubmed.ncbi.nlm.nih.gov/16859438/). Bond, C. F., DePaulo, B. M. (2006). People were right about 54% of the time, when chance is 50%. People whose jobs involve judging credibility did no better than others.
 - [Cues to Deception](https://smg.media.mit.edu/library/DePauloEtAl.Cues%20to%20Deception.pdf). DePaulo, B. M. and others (2003). Most supposed signs of lying showed little or no link to lying. The differences that did appear were very small.
-- [A critical look at meta-analytic evidence for the cognitive approach to lie detection: A re-examination of Vrij, Fisher, and Blank (2017)](https://krimdok.uni-tuebingen.de/Record/1846233585) *. Levine, T. R., Blair, J. P., Carpenter, C. J. (2018). The re-analysis found a much smaller benefit than first claimed. The best results came from the least reliable data and from unusually poor control groups.
+- [A critical look at meta-analytic evidence for the cognitive approach to lie detection: A re-examination of Vrij, Fisher, and Blank (2017)](https://krimdok.uni-tuebingen.de/Record/1846233585). Levine, T. R., Blair, J. P., Carpenter, C. J. (2018). The re-analysis found a much smaller benefit than first claimed. The best results came from the least reliable data and from unusually poor control groups.
 - [Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements](https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856). Barrett, L. F. and others (2019). Facial movements do not map reliably or specifically onto single emotions. The same feeling can show in many ways, and the same face can mean different things by person, setting and culture.
 - [The Chameleon Effect: The Perception-Behavior Link and Social Interaction](https://pubmed.ncbi.nlm.nih.gov/10402679/). Chartrand, T. L., Bargh, J. A. (1999). People unknowingly copied a stranger's mannerisms. Those who were subtly copied reported smoother interactions and liked the other person more.
 - [In the Eye of the Beholder: Eye Contact Increases Resistance to Persuasion](https://pubmed.ncbi.nlm.nih.gov/24068114/). Chen, F. S. and others (2013). Listeners who looked more at a speaker's eyes changed their minds less. Being told to look at the eyes led to less persuasion than being told to look at the mouth.
@@ -320,7 +320,7 @@ Every item with its source, grouped by type and then by main domain. Items marke
 ### Studies: Voice
 
 - [Voice pitch predicts electability, but does not signal leadership ability](https://scholarship.miami.edu/esploro/outputs/journalArticle/Voice-pitch-predicts-electability-but-does/991031577993902976). Klofstad, C. A., Anderson, R. C. (2018). Lower-pitched voices drew more support. Pitch had no relation to measured leadership ability.
-- [Does it hurt to say um?](https://link.springer.com/article/10.1007/BF02175503) *. Christenfeld, N. (1995). Listeners assumed that ums came from nerves or poor preparation, though ums did not track either. In edited tapes, ums made a better impression than silent gaps, and having no pauses did best.
+- [Does it hurt to say um?](https://link.springer.com/article/10.1007/BF02175503). Christenfeld, N. (1995). Listeners assumed that ums came from nerves or poor preparation, though ums did not track either. In edited tapes, ums made a better impression than silent gaps, and having no pauses did best.
 - [Using uh and um in spontaneous speaking](https://gwern.net/doc/psychology/linguistics/2002-clark-2.pdf). Clark, H. H., Fox Tree, J. E. (2002). The authors argue that both work like words. Uh announces a short delay and um a longer one.
 
 ### Studies: Storytelling
@@ -340,7 +340,7 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Psychological Interventions for the Fear of Public Speaking: A Meta-Analysis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6428748/). Ebrahimi, O. V. and others (2019). Psychological treatment reduced the fear by a medium to large amount, with gains held or larger at follow-up. Technology-based delivery worked as well as face-to-face.
 - [Get excited: Reappraising pre-performance anxiety as excitement](https://pubmed.ncbi.nlm.nih.gov/24364682/). Brooks, A. W. (2014). People who relabelled nerves as excitement felt more excited and did better at karaoke, public speaking and maths than people who tried to calm down.
 - [A Meta-Analysis of the Efficacy of Virtual Reality and In Vivo Exposure Therapy as Psychological Interventions for Public Speaking Anxiety](https://pure.qub.ac.uk/en/publications/a-meta-analysis-of-the-efficacy-of-virtual-reality-and-in-vivo-ex/). Reeves, R. and others (2022). Virtual reality exposure reduced speaking anxiety a great deal compared with control groups. Real-life exposure had a similarly large effect.
-- The illusion of transparency and the alleviation of speech anxiety. Savitsky, K., Gilovich, T. (2003). Speakers thought that their nerves showed more than they did. Those told about this bias beforehand felt less stressed and gave better-rated speeches.
+- [The illusion of transparency and the alleviation of speech anxiety](https://doi.org/10.1016/s0022-1031(03)00056-8). Savitsky, K., Gilovich, T. (2003). Speakers thought that their nerves showed more than they did. Those told about this bias beforehand felt less stressed and gave better-rated speeches.
 - [Getting Excited About Public Speaking: A Replication](https://reference-global.com/article/10.58734/plc-2025-0011). Poynter, Pasqualini (2025). Speakers told to say they were excited reported more excitement, as in the original. Observers rated the speeches no differently, and an indirect measure of anxiety showed no difference.
 
 ### Studies: Friendship and community
@@ -371,12 +371,12 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Revisiting Meta-Analytic Estimates of Validity in Personnel Selection: Addressing Systematic Overcorrection for Restriction of Range](https://ink.library.smu.edu.sg/lkcsb_research/6894). Sackett, P. R. and others (2022). Older reviews over-corrected their figures, so most methods predict less well than was claimed. Structured interviews still came out at or near the top, ahead of unstructured ones.
 - [Eliciting Advice Instead of Feedback Improves Developmental Input](https://pubsonline.informs.org/doi/suppl/10.1287/mnsc.2022.03207). Blunden, H. and others (2025). People asked for advice gave more critical and more usable input. The word feedback led them to judge the past, while advice turned them to the future.
 - [Looking Forward to Performance Improvement: A Field Test of the Feedforward Interview for Performance Management](https://www.econbiz.de/Record/looking-forward-to-performance-improvement-a-field-test-of-the-feedforward-interview-for-performance-management/10010496784). Budworth, M.-H., Latham, G. P., Manroop, L. (2015). Employees whose managers used a feedforward interview, built around past successes and future goals, performed better four months later than those given a standard appraisal.
-- Cautionary Comments Regarding the Myers-Briggs Type Indicator. Pittenger, D. J. (2005). The review warns that evidence for sorting people into types is weak and that many people get a different type when they retake the test within weeks.
+- [Cautionary Comments Regarding the Myers-Briggs Type Indicator](https://doi.org/10.1037/1065-9293.57.3.210). Pittenger, D. J. (2005). The review warns that evidence for sorting people into types is weak and that many people get a different type when they retake the test within weeks.
 
 ### Studies: Leadership communication
 
 - [Psychological Safety: A Meta-Analytic Review and Extension](https://digitalcommons.odu.edu/management_fac_pubs/13/). Frazier, M. L. and others (2017). Psychological safety was linked strongly to information sharing and learning. The review also tested whether it predicts performance and helping beyond good leader relations and engagement.
-- Psychological Safety and Learning Behavior in Work Teams. Edmondson, A. (1999). Teams that felt safer asked for help, admitted errors and discussed problems more. That learning behaviour in turn went with better team performance.
+- [Psychological Safety and Learning Behavior in Work Teams](https://doi.org/10.2307/2666999). Edmondson, A. (1999). Teams that felt safer asked for help, admitted errors and discussed problems more. That learning behaviour in turn went with better team performance.
 - [Can Charisma Be Taught? Tests of Two Interventions](https://serval.unil.ch/notice/serval:BIB_FDC9DF7BA052). Antonakis, J., Fenley, M., Liechti, S. (2011). Training in a set of verbal and nonverbal tactics raised charisma ratings from co-workers and from people who watched speeches. Higher charisma also raised ratings of leadership.
 
 ### Studies: Persuasion and ethical influence
@@ -385,15 +385,15 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Does Social Psychology Persist Over Half a Century? A Direct Replication of Cialdini et al.'s (1975) Classic Door-in-the-Face Technique](https://forrt.org/flora-replication-atlas/doi/10.1037/pspa0000261/). Genschow, O. and others (2021). Compliance rates were close to those in the 1975 study. The authors read this as support for a reciprocity explanation.
 - [The Advantages of Compliance or the Disadvantages of Noncompliance? A Meta-Analytic Review of the Relative Persuasive Effectiveness of Gain-Framed and Loss-Framed Messages](https://typeset.io/pdf/the-advantages-of-compliance-or-the-disadvantages-of-40jafv9av1.pdf). O'Keefe, D. J., Jensen, J. D. (2006). Loss-framed appeals were not more persuasive overall than gain-framed appeals. This contradicts a common rule in persuasion advice.
 - [A Meta-Analysis of Research on Inoculation Theory](https://informahealthcare.com/doi/abs/10.1080/03637751003758193). Banas, J. A., Rains, S. A. (2010). Inoculated people resisted later attacks on their view better than people given no message or a purely supportive one.
-- [Psychological Inoculation for Credibility Assessment, Sharing Intention, and Discernment of Misinformation: Systematic Review and Meta-Analysis](https://www.jmir.org/2023/1/e49255) *. Lu, C. and others (2023). Inoculation lowered how credible people found misinformation. It did not reliably lower their intention to share it.
-- [Durably reducing transphobia: A field experiment on door-to-door canvassing](https://escholarship.org/uc/item/2np7q721) *. Broockman, D., Kalla, J. (2016). A conversation that asked voters to recall being judged themselves raised warmth towards transgender people. The gain was still visible at three months and survived exposure to attack ads.
+- [Psychological Inoculation for Credibility Assessment, Sharing Intention, and Discernment of Misinformation: Systematic Review and Meta-Analysis](https://www.jmir.org/2023/1/e49255). Lu, C. and others (2023). Inoculation lowered how credible people found misinformation. It did not reliably lower their intention to share it.
+- [Durably reducing transphobia: A field experiment on door-to-door canvassing](https://escholarship.org/uc/item/2np7q721). Broockman, D., Kalla, J. (2016). A conversation that asked voters to recall being judged themselves raised warmth towards transgender people. The gain was still visible at three months and survived exposure to attack ads.
 - [Reducing Exclusionary Attitudes through Interpersonal Conversation: Evidence from Three Field Experiments](https://www.cambridge.org/core/journals/american-political-science-review/article/abs/reducing-exclusionary-attitudes-through-interpersonal-conversation-evidence-from-three-field-experiments/4AA5B97806A4CAFBAB0651F5DAD8F223). Kalla, J. L., Broockman, D. E. (2020). Trading personal stories without judgement durably lowered exclusionary attitudes towards unauthorised immigrants and transgender people. Effects were real but small.
 - [Motivational interviewing: a systematic review and meta-analysis](https://bjgp.org/content/55/513/305). Rubak, S. and others (2005). Motivational interviewing beat traditional advice giving in about three in four trials. Benefits appeared even in many brief sessions of 15 minutes.
-- [Sequential-Request Persuasive Strategies: Meta-Analysis of Foot-in-the-Door and Door-in-the-Face](https://pure.psu.edu/en/publications/sequentialrequest-persuasive-strategies-metaanalysis-of-footinthe/) *. Dillard, J. P., Hunter, J. E., Burgoon, M. (1984). Both tactics had small effects even under the best conditions. Both seemed to need a prosocial request to work.
+- [Sequential-Request Persuasive Strategies: Meta-Analysis of Foot-in-the-Door and Door-in-the-Face](https://pure.psu.edu/en/publications/sequentialrequest-persuasive-strategies-metaanalysis-of-footinthe/). Dillard, J. P., Hunter, J. E., Burgoon, M. (1984). Both tactics had small effects even under the best conditions. Both seemed to need a prosocial request to work.
 - [A systematic review and meta-analysis of the effectiveness of social norms messaging approaches for improving health behaviours in developed countries](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12727529/). Papakonstantinou, T. and others (2025). The raw average effect was small. It disappeared once publication bias was taken into account, and the authors advise looking at other approaches.
 - [(Mis)Understanding Our Influence Over Others: A Review of the Underestimation-of-Compliance Effect](https://www.psychologicalscience.org/journals/current-directions/0963721415628011/). Bohns, V. K. (2016). People asking for something greatly underestimate how often others agree. They overlook how awkward it feels to say no.
 - [The Nature of Psychological Reactance Revisited: A Meta-Analytic Review](https://academic.oup.com/hcr/article-abstract/39/1/47/4093682). Rains, S. A. (2013). The best-fitting model treats reactance as anger and counter-arguing mixed together. Pushy messages can trigger both and then work against the speaker.
-- A Meta-Analysis of the Effectiveness of the "But You Are Free" Compliance-Gaining Technique. Carpenter, C. J. (2013). Pooled studies showed a clear rise in agreement when the asker reminded people that they could refuse. Press coverage described it as about double the chance of a yes.
+- [A Meta-Analysis of the Effectiveness of the "But You Are Free" Compliance-Gaining Technique](https://doi.org/10.1080/10510974.2012.727941). Carpenter, C. J. (2013). Pooled studies showed a clear rise in agreement when the asker reminded people that they could refuse. Press coverage described it as about double the chance of a yes.
 - [The Effectiveness of the "But-you-are-free" technique: Meta-analysis and re-examination of the technique](https://open.lnu.se/index.php/metapsychology/article/view/2640). Fillon, A. A. and others (2023). Across all studies the effect was medium in size. In the seven studies with low risk of bias there was no reliable effect.
 
 ### Studies: Negotiation
@@ -406,7 +406,7 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [The Road to Forgiveness: A Meta-Analytic Synthesis of Its Situational and Dispositional Correlates](https://www.ovid.com/journals/plbul/pdf/10.1037/a0019993~the-road-to-forgiveness-a-meta-analytic-synthesis-of-its). Fehr, R., Gelfand, M. J., Nag, M. (2010). Forgiveness was tied most to how the hurt person made sense of the event and felt about it, such as empathy and low anger. Stable personality traits mattered less.
 - [Social Incentives for Gender Differences in the Propensity to Initiate Negotiations: Sometimes It Does Hurt to Ask](https://gap.hks.harvard.edu/social-incentives-gender-differences-propensity-initiate-negotiations-sometimes-it-does-hurt-ask). Bowles, H. R., Babcock, L., Lai, L. (2007). Evaluators penalised women more than men for starting a pay negotiation, seeing them as less nice and more demanding. Women were also less willing to ask when the evaluator was a man.
 - [The Effects of Emotional Expressions in Negotiation: A Meta-Analysis and Future Directions for Research](https://profiles.wustl.edu/en/publications/the-effects-of-emotional-expressions-in-negotiation-a-meta-analys/). Sharma, S. and others (2020). Showing negative emotion tended to draw more concessions, because the other side read it as toughness and firm limits. It also lowered trust and goodwill.
-- The four horsemen of power at the bargaining table. Galinsky, A. D., Schaerer, M., Magee, J. C. (2017). The authors name alternatives to the deal as the first source of power: more and better alternatives give more leverage. They also describe other sources that can stand in when alternatives are poor.
+- [The four horsemen of power at the bargaining table](https://doi.org/10.1108/jbim-10-2016-0251). Galinsky, A. D., Schaerer, M., Magee, J. C. (2017). The authors name alternatives to the deal as the first source of power: more and better alternatives give more leverage. They also describe other sources that can stand in when alternatives are poor.
 - [Anchors weigh more than power: Why absolute powerlessness liberates negotiators to achieve better outcomes](https://pubmed.ncbi.nlm.nih.gov/25502144/). Schaerer, M., Swaab, R. I., Galinsky, A. D. (2015). People with a weak alternative felt more powerful but made lower first offers and got worse deals than people with no alternative. The weak alternative acted as a low anchor.
 - [Influence of social motives on integrative negotiation: A meta-analytic review and test of two theories](https://dare.uva.nl/id/403ebedc-c455-47a0-8a00-803afaed87b3). De Dreu, C. K. W., Weingart, L. R., Kwon, S. (2000). Cooperative negotiators fought less, solved more problems and reached better joint outcomes. This held only when they were also unwilling to give in easily.
 
@@ -430,9 +430,9 @@ Every item with its source, grouped by type and then by main domain. Items marke
 
 - [A Critique of Hall's Contexting Model: A Meta-Analysis of Literature on Intercultural Business and Technical Communication](https://cultureinwebdesign.blogspot.com/2010/11/bib11-cardon-p-w-2008-critique-of-halls.html). Cardon, P. W. (2008). The model is widely cited but almost never tested. The author found no solid empirical support for it and called it unsubstantiated.
 - [Beyond culture or beyond control? Reviewing the use of Hall's high-/low-context concept](https://journals.sagepub.com/doi/10.1177/1470595811398797). Kittler, M. G., Rygl, D., Mackinnon, A. (2011). Most studies borrowed country labels that rest on weak evidence. Findings were mixed and often contradictory, so the authors judged the lists flawed or very limited at best.
-- Hofstede's model of national cultural differences and their consequences: A triumph of faith - a failure of analysis. McSweeney, B. (2002). The author argues that the model rests on assumptions that do not hold, such as one uniform culture per country shown by staff of one company. National scores should not be read as causes of behaviour.
+- [Hofstede's model of national cultural differences and their consequences: A triumph of faith - a failure of analysis](https://doi.org/10.1177/0018726702551004). McSweeney, B. (2002). The author argues that the model rests on assumptions that do not hold, such as one uniform culture per country shown by staff of one company. National scores should not be read as causes of behaviour.
 - [Judgments concerning the valence of inter-turn silence across speakers of American English, Italian, and Japanese](https://grammis.ids-mannheim.de/call/public/leser.bibeintrag?v_id=90908). Roberts, F., Margutti, P., Takano, S. (2011). In all three language groups, longer pauses made the speaker seem less willing or less in agreement. The groups differed in their average ratings.
-- [Reexamination of the universality of face: Politeness phenomena in Japanese](https://benjamins.com/online/ebop/publications/39065) *. Matsumoto, Y. (1988). The paper argues that Japanese politeness is less about guarding personal freedom and more about showing one's place in relation to others. This questions the basis of the theory, not only its details.
+- [Reexamination of the universality of face: Politeness phenomena in Japanese](https://benjamins.com/online/ebop/publications/39065). Matsumoto, Y. (1988). The paper argues that Japanese politeness is less about guarding personal freedom and more about showing one's place in relation to others. This questions the basis of the theory, not only its details.
 
 ### Studies: Learning
 
@@ -444,7 +444,7 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Transfer of Training: A Meta-Analytic Review](https://bohrium.dp.tech/paper/arxiv/811150895751364610). Blume, B. D. and others (2010). Use on the job was linked to who the trainee is, such as motivation and conscientiousness, and to a supportive workplace. Interpersonal and other flexible skills depend heavily on that setting.
 - [A Meta-Analytic Review of Behavior Modeling Training](https://qic-wd.org/node/682). Taylor, P. J., Russ-Eft, D. F., Chan, D. W. L. (2005). Effects were largest for learning, smaller for behaviour at work and smallest for results. Factual knowledge faded, but skill and work behaviour held steady or grew.
 - [Deliberate practice and performance in music, games, sports, education, and professions: a meta-analysis](https://pubmed.ncbi.nlm.nih.gov/24986855/). Macnamara, B. N., Hambrick, D. Z., Oswald, F. L. (2014). Practice explained a minority of the differences in every field, more in games and music and almost none in professions.
-- Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology. Dunlosky, J. and others (2013). Of ten methods, self-testing and spreading practice over time earned the highest ratings because they help across many conditions.
+- [Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology](https://doi.org/10.1177/1529100612453266). Dunlosky, J. and others (2013). Of ten methods, self-testing and spreading practice over time earned the highest ratings because they help across many conditions.
 - [Autistic peer-to-peer information transfer is highly effective](https://pmc.ncbi.nlm.nih.gov/articles/PMC7545656). Crompton, C. J. and others (2020). Chains of autistic adults passed on a story as well as chains of non-autistic adults. Mixed chains lost more detail, which suggests a two-way mismatch and not a one-sided deficit.
 - [Information transfer within and between autistic and non-autistic people](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12283400/). Crompton, C. J. and others (2025). It did not. Mixed and same-type chains passed on information equally well. Non-autistic chains showed more rapport, and telling people about a diagnosis improved rapport.
 - [Learning Styles: Concepts and Evidence](https://pubmed.ncbi.nlm.nih.gov/26162104/). Pashler, H. and others (2008). People do state clear preferences. The review found almost no evidence that matching teaching to them improves learning, and very few studies used a design able to test it.

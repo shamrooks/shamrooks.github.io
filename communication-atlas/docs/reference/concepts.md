@@ -2,7 +2,7 @@
 
 _Generated from `data/` by `tools/render.py`. Edit the data, not this page._
 
-119 principles and techniques, each recorded once however many authors teach it. **37 have no confirmed study linked yet**; their ratings rest on general knowledge and may change.
+119 principles and techniques, each recorded once however many authors teach it. **35 have no confirmed study linked yet**; their ratings rest on general knowledge and may change.
 
 ## Foundations: how communication works
 
@@ -64,7 +64,7 @@ Meaning a speaker conveys without stating it, which the listener works out from 
 
 The public dignity each person claims, and the work others do to protect it.
 
-**Evidence: moderate.** The need for dignity shows up widely. The claim that one politeness model fits all cultures has been challenged, for example by Yoshiko Matsumoto, for whom Japanese politeness is more about acknowledging one's place among others than about guarding personal freedom. Depends on context: high. Record **not confirmed**.
+**Evidence: moderate.** The need for dignity shows up widely. The claim that one politeness model fits all cultures has been challenged, for example by Yoshiko Matsumoto, for whom Japanese politeness is more about acknowledging one's place among others than about guarding personal freedom. Depends on context: high. Record confirmed by search.
 
 - **Also called:** saving face; facework
 - **Why it may work:** Requests, criticism and refusals threaten autonomy or approval. Softening, choice and credit reduce the threat.
@@ -112,7 +112,7 @@ Believing your thoughts and feelings show more than they do.
 - **Example:** "I realise I never said this out loud: I was hurt when the plan changed without me."
 - **Counterexample:** Going quiet and waiting to be asked what is wrong.
 - **Practice:** After a talk, write how nervous you think you looked from 1 to 10. Ask two people. Compare.
-- **Studies:** supports: Savitsky 2003
+- **Studies:** supports: [Savitsky 2003](https://doi.org/10.1016/s0022-1031(03)00056-8)
 - **Related:** supports *The liking gap*
 
 ### The liking gap
@@ -465,7 +465,7 @@ Using a type system as a game that lets people talk about themselves.
 - **Example:** "Apparently eights are meant to love money and power. I'm an eight, and I lost my wallet twice this month. What are you supposed to be, and how wrong is it?"
 - **Counterexample:** "You're a Scorpio? That explains it."
 - **Practice:** Use one system as a question. Count how many things you learned that it did not predict.
-- **Studies:** supports: Pittenger 2005
+- **Studies:** supports: [Pittenger 2005](https://doi.org/10.1037/1065-9293.57.3.210)
 - **Related:** supports *Bridging between topics*
 
 ### Familiar ground
@@ -669,7 +669,7 @@ Solving a problem that someone only wanted to share.
 
 Going over the same trouble together, again and again, without movement.
 
-**Evidence: moderate.** Longitudinal studies, mostly of adolescents, link it to closeness and to later low mood. Depends on context: medium. Record **not confirmed**.
+**Evidence: moderate.** Longitudinal studies, mostly of adolescents, link it to closeness and to later low mood. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** venting loops
 - **Why it may work:** It brings friends closer while keeping both in distress.
@@ -855,7 +855,7 @@ Remembering names by pulling them from memory soon after hearing them, more than
 - **Example:** "Tell me if I have this right: Oluwaseun, Marta, and you are Jun."
 - **Counterexample:** "I'm terrible with names," as a permanent excuse.
 - **Practice:** At your next event, recall every name after ten minutes and again on the way home.
-- **Studies:** supports: [Peter E. Morris 2000](https://eprints.lancs.ac.uk/id/eprint/18865); supports: Dunlosky 2013
+- **Studies:** supports: [Peter E. Morris 2000](https://eprints.lancs.ac.uk/id/eprint/18865); supports: [Dunlosky 2013](https://doi.org/10.1177/1529100612453266)
 
 ## Nonverbal communication
 
@@ -1321,7 +1321,7 @@ Reading a racing heart as readiness, not as a warning.
 - **Example:** "My heart's going. Good. It's awake."
 - **Counterexample:** Checking your pulse for signs of failure.
 - **Practice:** Say "I'm excited" aloud before three practice talks. Compare with three without.
-- **Studies:** qualifies: [Brooks 2014](https://pubmed.ncbi.nlm.nih.gov/24364682/); contradicts: [Poynter 2025](https://reference-global.com/article/10.58734/plc-2025-0011); qualifies: Savitsky 2003
+- **Studies:** qualifies: [Brooks 2014](https://pubmed.ncbi.nlm.nih.gov/24364682/); contradicts: [Poynter 2025](https://reference-global.com/article/10.58734/plc-2025-0011); qualifies: [Savitsky 2003](https://doi.org/10.1016/s0022-1031(03)00056-8)
 
 ## Friendship and community
 
@@ -1553,7 +1553,7 @@ A shared belief that people can raise problems, questions and mistakes without b
 - **Example:** "Thank you for telling me on Tuesday and not Friday. What do we know so far?"
 - **Counterexample:** "Why am I only hearing this now?"
 - **Practice:** Note your first sentence after the next three pieces of bad news.
-- **Studies:** supports: Edmondson 1999; supports: [Frazier 2017](https://digitalcommons.odu.edu/management_fac_pubs/13/)
+- **Studies:** supports: [Edmondson 1999](https://doi.org/10.2307/2666999); supports: [Frazier 2017](https://digitalcommons.odu.edu/management_fac_pubs/13/)
 
 ### Outcome-based delegation
 
@@ -1639,7 +1639,7 @@ Making plain that no is an acceptable answer.
 - **Example:** "I'd like to take you to dinner. If that's not how you see me, I'd still like to hear about the marathon."
 - **Counterexample:** "No pressure, but I've already booked."
 - **Practice:** Add a real way out to your next three requests.
-- **Studies:** supports: Carpenter 2013; contradicts: [Fillon 2023](https://open.lnu.se/index.php/metapsychology/article/view/2640)
+- **Studies:** supports: [Carpenter 2013](https://doi.org/10.1080/10510974.2012.727941); contradicts: [Fillon 2023](https://open.lnu.se/index.php/metapsychology/article/view/2640)
 
 ### Foot-in-the-door and door-in-the-face
 
@@ -1762,7 +1762,7 @@ What you will do if there is no deal, and the worst deal you would accept.
 - **Example:** "If they won't move above 48, I stay where I am and ask again in March."
 - **Counterexample:** Deciding your limit during the meeting.
 - **Practice:** Write alternative, limit and target on one card before your next negotiation.
-- **Studies:** supports: Galinsky 2017; qualifies: [Schaerer 2015](https://pubmed.ncbi.nlm.nih.gov/25502144/)
+- **Studies:** supports: [Galinsky 2017](https://doi.org/10.1108/jbim-10-2016-0251); qualifies: [Schaerer 2015](https://pubmed.ncbi.nlm.nih.gov/25502144/)
 - **Related:** prerequisite of *First offer and anchor*
 
 ### First offer and anchor
@@ -1989,7 +1989,7 @@ How far a group relies on shared background and hint, or on explicit words.
 - **Example:** "When something can't be done, how do people here usually say it?"
 - **Counterexample:** Reading an email aloud in a caricature of indirectness.
 - **Practice:** Interview someone about how refusals work in two groups they belong to.
-- **Studies:** contradicts: [Cardon 2008](https://cultureinwebdesign.blogspot.com/2010/11/bib11-cardon-p-w-2008-critique-of-halls.html); contradicts: [Kittler 2011](https://journals.sagepub.com/doi/10.1177/1470595811398797); contradicts: McSweeney 2002
+- **Studies:** contradicts: [Cardon 2008](https://cultureinwebdesign.blogspot.com/2010/11/bib11-cardon-p-w-2008-critique-of-halls.html); contradicts: [Kittler 2011](https://journals.sagepub.com/doi/10.1177/1470595811398797); contradicts: [McSweeney 2002](https://doi.org/10.1177/0018726702551004)
 - **Related:** supports *Perspective-getting*
 
 ### Speaking through an interpreter
@@ -2042,7 +2042,7 @@ Short practice with feedback, spread over time and across different situations.
 - **Example:** The same boundary, practised with a friend, a boss, a cousin and a stranger.
 - **Counterexample:** A six-hour workshop and nothing after.
 - **Practice:** Put one skill in your calendar for days 1, 3, 8 and 21, each in a new setting.
-- **Studies:** supports: [Cepeda 2006](https://pubmed.ncbi.nlm.nih.gov/16719566/); supports: [Adesope 2017](https://education.wsu.edu/documents/2018/01/rethinking-use-tests.pdf/); supports: Dunlosky 2013; qualifies: [Macnamara 2014](https://pubmed.ncbi.nlm.nih.gov/24986855/)
+- **Studies:** supports: [Cepeda 2006](https://pubmed.ncbi.nlm.nih.gov/16719566/); supports: [Adesope 2017](https://education.wsu.edu/documents/2018/01/rethinking-use-tests.pdf/); supports: [Dunlosky 2013](https://doi.org/10.1177/1529100612453266); qualifies: [Macnamara 2014](https://pubmed.ncbi.nlm.nih.gov/24986855/)
 - **Related:** component of *Behaviour modelling*
 
 ### Behaviour modelling

@@ -7,9 +7,9 @@ A research base, curriculum and product plan for teaching people to communicate.
 ## What to trust
 
 - **No paper, book or page has been read in full.** Sources were confirmed through search results, which show titles, authors and abstracts. Details nobody has seen in a live source are listed row by row in `unconfirmed_fields`.
-- **No record has been matched to a registry yet.** `verify-dois` and `verify-books` do that, but need network access to Crossref and Open Library.
-- **37 of 119 concepts have no confirmed study linked.** They are marked `unverified`.
-- **63 of 121 books have no link**, and many book years are unconfirmed.
+- **Existence is well checked, content is not.** 157 of 159 studies match a Crossref record on title, first author, year and journal, and 109 of 121 books match Open Library on title and author. That shows an item is real, not that our summary of it is right.
+- **35 of 119 concepts have no confirmed study linked.** They are marked `unverified`.
+- **4 books have no link** and 11 have an unconfirmed year.
 - **Prompts, exercises, missions, scenarios and lessons are original and untested.** Nobody has tried them with learners.
 - **Clinical, domestic abuse, disability and cultural review has not happened.** Do not publish the material on limits, grief, abuse, suicide or anxiety before it has.
 

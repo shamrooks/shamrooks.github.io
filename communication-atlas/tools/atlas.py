@@ -207,106 +207,124 @@ def norm(text):
     return re.sub(r"[^a-z0-9 ]", "", re.sub(r"<[^>]+>", "", text).lower())
 
 
-def crossref(path):
-    request = urllib.request.Request(f"https://api.crossref.org/{path}", headers={"User-Agent": "communication-atlas/1.0"})
-    with urllib.request.urlopen(request, timeout=30) as reply:
-        return json.load(reply)["message"]
+def fetch(url, pause):
+    """GET JSON politely: wait `pause` seconds first, and back off when refused or cut off."""
+    request = urllib.request.Request(url, headers={"User-Agent": "communication-atlas/1.0"})
+    for attempt in range(5):
+        time.sleep(pause + (2 ** attempt if attempt else 0))
+        try:
+            with urllib.request.urlopen(request, timeout=20) as reply:
+                return json.load(reply)
+        except urllib.error.HTTPError as err:
+            if err.code == 404:
+                return None
+            if err.code not in (429, 500, 502, 503, 504):
+                raise
+            last = f"HTTP {err.code}"
+        except (urllib.error.URLError, OSError) as err:
+            last = str(err)
+    raise RuntimeError(f"gave up after 5 tries: {last}")
+
+
+def verify(table, check):
+    """Run check(row) on every row not yet matched. Saves as it goes, so it can be stopped and rerun."""
+    rows, key, report = load(table), TABLES[table]["fields"][0][0], []
+    todo = [r for r in rows if r["verification"] != "registry_matched"]
+    for row in todo:
+        try:
+            message = check(row)
+        except RuntimeError as err:
+            message = str(err)
+        if message:
+            report.append((row[key], message))
+        save(table, rows)
+    for item, message in report:
+        print(item, message)
+    print(f"{sum(r['verification'] == 'registry_matched' for r in rows)} of {len(rows)} {table} matched")
+
+
+def settle(row, names):
+    row["verification"], row["verified_on"] = "registry_matched", datetime.date.today().isoformat()
+    row["unconfirmed_fields"] = SEP.join(f for f in split(row["unconfirmed_fields"]) if f not in names)
+
+
+def words(text):
+    return norm(text.replace("&amp;", "and").replace("&", "and")).split()
+
+
+def first_author(row):
+    return norm(re.split(r"[,;&]| and ", row["authors"])[0]).split()
 
 
 def title_score(row, item):
-    title = " ".join(item.get("title") or [""])
-    full = title + " " + " ".join(item.get("subtitle") or [])
-    return max(difflib.SequenceMatcher(None, norm(row["title"]), norm(t)).ratio() for t in (title, full))
+    titles = [" ".join(filter(None, [t, sub])) for t in item.get("title", []) for sub in [None, *item.get("subtitle", [])]]
+    mine = norm(row["title"])
+    return max((difflib.SequenceMatcher(None, mine, norm(t)).ratio() for t in titles), default=0)
 
 
 def item_year(item):
-    parts = (item.get("issued") or {}).get("date-parts") or [[None]]
-    return parts[0][0]
+    for key in ("published-print", "issued", "published-online", "published"):
+        parts = item.get(key, {}).get("date-parts", [[None]])
+        if parts[0] and parts[0][0]:
+            return parts[0][0]
 
 
-def verify_dois():
-    """Mark a study registry_matched only when title, first author and year all agree."""
-    rows, today, report = load("studies"), datetime.date.today().isoformat(), []
-    for row in rows:
-        first = norm(re.split(r"[,;&]| and ", row["authors"])[0]).split()
-        try:
-            if row["doi"]:
-                item = crossref("works/" + urllib.parse.quote(row["doi"], safe="/"))
-            else:
-                query = urllib.parse.urlencode({"query.bibliographic": f"{row['title']} {row['authors']}", "rows": 5})
-                found = crossref("works?" + query)["items"]
-                item = max(found, key=lambda i: title_score(row, i), default=None)
-                if item is None:
-                    report.append((row["study_id"], "no candidate"))
-                    continue
-        except urllib.error.HTTPError as err:
-            report.append((row["study_id"], f"HTTP {err.code} for {row['doi'] or 'search'}"))
-            continue
-        except urllib.error.URLError as err:
-            sys.exit(f"Crossref is not reachable: {err.reason}")
+def verify_study(row):
+    """Matched only when title, first author, year (within one) and journal all agree with one Crossref
+    record. Without the journal, preprints and conference abstracts with the same title slip through."""
+    base = "https://api.crossref.org/works"
+    if row["doi"]:
+        reply = fetch(f"{base}/{urllib.parse.quote(row['doi'], safe='/')}", 0.3)
+        items = [reply["message"]] if reply else []
+        if not items:
+            return f"DOI not in Crossref: {row['doi']}"
+    else:
+        query = urllib.parse.urlencode({"query.bibliographic": f"{row['title']} {row['authors'][:80]} {row['year']}", "rows": 8,
+                                        "select": "DOI,title,subtitle,author,container-title,issued,published-print,published-online"})
+        items = fetch(f"{base}?{query}", 1.1)["message"]["items"]
+    names, best = first_author(row), None
+    for item in items:
         families = [norm(a.get("family", a.get("name", ""))) for a in item.get("author", [])]
-        score, year = title_score(row, item), item_year(item)
-        author_ok = any(part and any(part in f.split() or part == f for f in families) for part in first)
-        year_ok = year is not None and abs(year - int(row["year"])) <= 1
-        if score >= 0.85 and author_ok and year_ok:
-            row["doi"], row["verification"], row["verified_on"] = item["DOI"], "registry_matched", today
-            row["url"] = row["url"] or f"https://doi.org/{item['DOI']}"
-            settled = {"doi", "title", "authors"} | ({"year"} if year == int(row["year"]) else set())
-            row["unconfirmed_fields"] = SEP.join(f for f in split(row["unconfirmed_fields"]) if f not in settled)
-        else:
-            report.append((row["study_id"], f"mismatch: title {score:.2f}, author {author_ok}, year {year} vs {row['year']}, got {(item.get('title') or [''])[0][:80]!r} {item.get('DOI')}"))
-        time.sleep(0.1)
-    save("studies", rows)
-    for study, message in report:
-        print(study, message)
-    print(f"{len(rows) - len(report)} of {len(rows)} studies matched")
+        author = any(part in f.split() or part == f for f in families for part in names)
+        year = item_year(item)
+        near = year is not None and abs(year - int(row["year"])) <= 1
+        journals = [words(t)[:4] for t in item.get("container-title", [])]
+        journal = any(j and j == words(row["venue"])[:len(j)] for j in journals)
+        mark = (title_score(row, item) >= 0.85 and author and near and journal, title_score(row, item), author, year, item)
+        if best is None or mark[:2] > best[:2]:
+            best = mark
+    if best is None:
+        return "no candidate"
+    fits, score, author, year, item = best
+    if not fits:
+        return (f"mismatch: title {score:.2f}, author {author}, year {year} vs {row['year']}, "
+                f"journal {(item.get('container-title') or ['none'])[0]!r} vs {row['venue'][:40]!r}, got {(item.get('title') or [''])[0][:60]!r} {item['DOI']}")
+    row["doi"] = row["doi"] or item["DOI"]
+    row["url"] = row["url"] or f"https://doi.org/{item['DOI']}"
+    settle(row, {"doi", "title", "authors"} | ({"year"} if year == int(row["year"]) else set()))
 
 
-def verify_books():
-    """Match books to Open Library by title and author, and fill missing links.
-
-    The recorded year is only cleared when it equals the first publication year;
-    a different year is reported, because later editions are common.
-    """
-    rows, today, report = load("books"), datetime.date.today().isoformat(), []
-    for row in rows:
-        first = norm(re.split(r"[,;&]| and ", row["authors"])[0]).split()
-        query = urllib.parse.urlencode({"title": row["title"].split(":")[0], "author": " ".join(first[-1:]),
-                                        "limit": 5, "fields": "key,title,author_name,first_publish_year"})
-        request = urllib.request.Request(f"https://openlibrary.org/search.json?{query}",
-                                         headers={"User-Agent": "communication-atlas"})
-        try:
-            with urllib.request.urlopen(request, timeout=30) as reply:
-                found = json.load(reply)["docs"]
-        except urllib.error.HTTPError as err:
-            report.append((row["book_id"], f"HTTP {err.code}"))
-            continue
-        except urllib.error.URLError as err:
-            sys.exit(f"Open Library is not reachable: {err.reason}")
-        head = norm(row["title"].split(":")[0])
-        item = next((d for d in found if norm(d["title"].split(":")[0]) == head
-                     and any(first and first[-1] in norm(a).split() for a in d.get("author_name", []))), None)
-        if item is None:
-            report.append((row["book_id"], f"no match for {row['title'][:60]!r}"))
-            continue
-        row["url"] = row["url"] or "https://openlibrary.org" + item["key"]
-        row["verification"], row["verified_on"] = "registry_matched", today
-        settled = {"title", "authors", "url"}
-        if str(item.get("first_publish_year")) == row["year"]:
-            settled.add("year")
-        else:
-            report.append((row["book_id"], f"year {row['year']}, first published {item.get('first_publish_year')}"))
-        row["unconfirmed_fields"] = SEP.join(f for f in split(row["unconfirmed_fields"]) if f not in settled)
-        time.sleep(0.5)
-    save("books", rows)
-    for book, message in report:
-        print(book, message)
-    print(f"{sum(r['verification'] == 'registry_matched' for r in rows)} of {len(rows)} books matched")
+def verify_book(row):
+    """Match on title and author, and fill a missing link. A different first-publication year is
+    reported and stays unconfirmed, because Open Library often records later editions."""
+    head, names = norm(row["title"].split(":")[0].split("(")[0]).strip(), first_author(row)
+    query = urllib.parse.urlencode({"title": row["title"].split(":")[0].split("(")[0].strip(), "author": names[-1] if names else "",
+                                    "limit": 5, "fields": "key,title,author_name,first_publish_year"})
+    reply = fetch(f"https://openlibrary.org/search.json?{query}", 0.4)
+    item = next((d for d in (reply or {}).get("docs", []) if norm(d["title"].split(":")[0]).strip() == head
+                 and any(names and names[-1] in norm(a).split() for a in d.get("author_name", []))), None)
+    if item is None:
+        return f"no match for {row['title'][:60]!r}"
+    row["url"] = row["url"] or "https://openlibrary.org" + item["key"]
+    same = str(item.get("first_publish_year")) == row["year"]
+    settle(row, {"title", "authors", "url"} | ({"year"} if same else set()))
+    if not same:
+        return f"matched, but year {row['year']} here and {item.get('first_publish_year')} there"
 
 
 if __name__ == "__main__":
     commands = {"validate": lambda: sys.exit(0 if validate() else 1), "build": build, "stats": stats,
-                "dictionary": dictionary, "verify-dois": verify_dois, "verify-books": verify_books}
+                "dictionary": dictionary, "verify-dois": lambda: verify("studies", verify_study), "verify-books": lambda: verify("books", verify_book)}
     if len(sys.argv) != 2 or sys.argv[1] not in commands:
         sys.exit(__doc__)
     commands[sys.argv[1]]()

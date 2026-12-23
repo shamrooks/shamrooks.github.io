@@ -20,7 +20,7 @@ Early: learning designer, researcher-editor, product engineer, and part-time cli
 
 The live list is `data/gaps.csv`. In order of value:
 
-1. Match every study to a registry record and clear `unconfirmed_fields`.
+1. Resolve the 2 studies and 12 books without a registry match, and clear `unconfirmed_fields`.
 2. Read in full the 25 studies that carry the most lessons. Until now only abstracts and search summaries have been used.
 3. Search in ten more languages with native readers.
 4. Deepen voice, leadership, family, digital and cross-cultural domains.

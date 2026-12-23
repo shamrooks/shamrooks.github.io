@@ -20,7 +20,7 @@ Everything in the Atlas is there to answer one of those four parts. A resource t
 
 | Level | Meaning |
 |---|---|
-| `registry_matched` | A study: title, first author and year agree with the Crossref record. A book: title and author agree with Open Library. |
+| `registry_matched` | A study: title, first author, year (within one) and journal agree with the Crossref record. A book: title and author agree with Open Library. |
 | `search_confirmed` | A live search result showed the item with that title and author |
 | `unverified` | Rests on general knowledge; treat as a lead |
 | `original` | Written for this project |
