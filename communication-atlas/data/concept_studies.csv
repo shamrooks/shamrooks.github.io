@@ -259,3 +259,89 @@ CS257,CON053,STU239,supports,"Varied, louder delivery made speakers sound confid
 CS258,CON003,STU240,supports,"Shows listeners adding a meaning the words do not state, and taking extra time to do it."
 CS259,CON087,STU241,qualifies,"Gives some support for three, but only where people suspect they are being persuaded. It is not a general law."
 CS260,CON089,STU242,supports,"Teaching through comparison helps on average, though lessons are not spoken analogies."
+CS261,CON120,STU319,supports,Speakers thought ambiguous sentences had been understood when they had not.
+CS262,CON120,STU320,supports,The same bias appeared even without a shared language.
+CS263,CON121,STU324,supports,"Distracted listeners gave fewer specific reactions, and speakers told the story less well."
+CS264,CON122,STU322,contradicts,The average gap was small beside the spread between individuals.
+CS265,CON123,STU294,supports,Seven kinds of friendly talk did about equally well.
+CS266,CON124,STU312,supports,Prompted self-explanation improved learning.
+CS267,CON124,STU311,supports,Explaining one thing lowered people's rated knowledge of another.
+CS268,CON124,STU310,contradicts,Explaining a policy did not make views less extreme.
+CS269,CON125,STU313,supports,Interactive teaching gave the largest learning gain.
+CS270,CON126,STU308,supports,Answering objections was more credible and persuasive. Unanswered ones hurt.
+CS271,CON127,STU307,supports,A small average advantage for metaphor.
+CS272,CON127,STU309,qualifies,Most message design choices make little average difference.
+CS273,CON128,STU314,supports,"Jargon raised difficulty, and with it resistance."
+CS274,CON128,STU315,qualifies,It also made incomplete explanations feel more satisfying.
+CS275,CON129,STU198,supports,"Repeated statements were judged truer, with a medium effect."
+CS276,CON129,STU317,supports,The effect lasted a month but faded.
+CS277,CON130,STU397,supports,Best estimate of campaign contact on general-election choice was zero.
+CS278,CON130,STU309,supports,Message design choices had small and unstable effects.
+CS279,CON131,STU398,supports,Listening raised liking and lowered defensiveness but added no persuasion. A personal story did.
+CS280,CON132,STU260,supports,Benefits rose from slow to moderate and then levelled or reversed.
+CS281,CON132,STU261,qualifies,Fast speech dulled the ability to tell strong arguments from weak.
+CS282,CON133,STU259,supports,The same cues signalled certainty and honesty in three languages.
+CS283,CON133,STU239,supports,"Varied, louder delivery sounded confident without seeming insincere."
+CS284,CON134,STU258,supports,Listeners largely agreed after one hello.
+CS285,CON134,STU256,qualifies,Low pitch sways judgements more than it reflects real traits.
+CS286,CON135,STU263,supports,"Voices with fry were rated less hireable, with a larger penalty for women."
+CS287,CON135,STU264,supports,Only listeners used to the dialect separated rising statements from questions.
+CS288,CON136,STU253,supports,Only the amplifier group improved among teachers with voice problems.
+CS289,CON136,STU250,supports,Ten minutes of rest or straw phonation partly reversed the strain.
+CS290,CON136,STU243,contradicts,A Cochrane review found no evidence that training prevents voice problems.
+CS291,CON137,STU301,supports,More shared laughter went with feeling more alike.
+CS292,CON137,STU302,supports,Friends laughed more than strangers when discussing differences.
+CS293,CON138,STU305,supports,People laughed when something seemed both wrong and harmless.
+CS294,CON139,STU296,supports,"Jokes that landed raised status, and inappropriate ones lowered it."
+CS295,CON139,STU297,qualifies,Humour raised ratings for a male presenter and lowered them for a female one.
+CS296,CON140,STU303,qualifies,"Scores rose, but the gain shrank against the wait-list. Mental health did not change."
+CS297,CON140,STU304,qualifies,Only using humour to cope beat placebo. Listing funny things did not.
+CS298,CON141,STU214,supports,People enjoyed topics they had called boring more than they predicted.
+CS299,CON141,STU213,supports,People expected talk to pall sooner than it did.
+CS300,CON142,STU291,supports,Interest rose with novelty when people felt able to understand.
+CS301,CON143,STU289,supports,Self-centred and banal behaviour was rated most boring.
+CS302,CON143,STU288,qualifies,Being thought boring also follows stereotypes about jobs and hobbies.
+CS303,CON144,STU292,supports,"People felt better and helped more, and found it harder to focus."
+CS304,CON145,STU272,supports,Fifty years of work links routines and rituals with family functioning.
+CS305,CON145,STU273,supports,Holiday rituals went with closeness and enjoyment.
+CS306,CON145,STU275,qualifies,"Compared with themselves over time, children who had more family meals did no better."
+CS307,CON146,STU277,supports,What teenagers told was among the best predictors of parental knowledge.
+CS308,CON147,STU282,supports,Loose privacy limits left children caught between parents.
+CS309,CON148,STU267,supports,Six percent reported estrangement from a mother and 26 percent from a father. Most ended.
+CS310,CON148,STU269,supports,Clashing values predicted it better than broken social norms.
+CS311,CON149,STU283,supports,Unwanted advice from either parent went with worse mood.
+CS312,CON150,STU351,supports,Friends who used AI help seemed to make less effort.
+CS313,CON150,STU356,supports,Heavy abbreviations seemed insincere and got shorter replies.
+CS314,CON150,STU350,supports,The same reply was valued less when labelled AI.
+CS315,CON151,STU358,supports,Turn switches slowed greatly on Zoom.
+CS316,CON151,STU359,supports,Video pairs produced fewer creative ideas but chose just as well.
+CS317,CON152,STU355,supports,Agreeable replies left people surer and less willing to repair.
+CS318,CON153,STU326,supports,Practice with AI feedback improved skills. Practice alone did not bring the same gains.
+CS319,CON153,STU327,supports,Feedback added skill beyond the confidence that simulation gave.
+CS320,CON153,STU332,supports,Only the group with feedback was rated as improved.
+CS321,CON153,STU341,qualifies,Too much feedback swamped weak performers.
+CS322,CON154,STU392,supports,Debriefs improved performance by roughly a quarter.
+CS323,CON155,STU393,supports,Teams exposed to mild rudeness diagnosed and performed worse.
+CS324,CON156,STU391,supports,"Some displeasure went with better second halves, and more went with worse."
+CS325,CON157,STU394,supports,Errors and preventable harm fell after a standard method with training.
+CS326,CON157,STU395,qualifies,Introducing checklists alone did not reduce deaths.
+CS327,CON158,STU362,supports,"Reassuring refusals went with higher satisfaction, and hostile ones with lower."
+CS328,CON158,STU361,supports,Quality of sexual talk mattered more than how often it happens.
+CS329,CON159,STU371,contradicts,Men described indirect refusals clearly.
+CS330,CON159,STU207,contradicts,Ordinary refusals rarely contain a bare no and are still understood.
+CS331,CON160,STU402,supports,"Standard accents were favoured, and ease of understanding did not explain it."
+CS332,CON160,STU403,supports,"Bias was larger for women, and clarity did not predict it."
+CS333,CON160,STU404,qualifies,"Trained recruiters could set accent aside, and warnings helped."
+CS334,CON160,STU406,contradicts,Lower truth ratings for accented speech did not replicate.
+CS335,CON161,STU407,supports,Practice helped listeners with new speakers of the same accent.
+CS336,CON162,STU409,supports,Non-native speakers felt a loss of standing whatever their fluency.
+CS337,CON162,STU408,supports,People using English as a shared language headed off trouble by checking and rephrasing.
+CS338,CON163,STU410,qualifies,Mixed teams helped relations inside football and not beyond it.
+CS339,CON164,STU388,supports,Offers were more welcome and less awkward than givers expected.
+CS340,CON164,STU385,supports,Contact and room to express feelings helped. Advice helped least.
+CS341,CON165,STU386,contradicts,"Sharing feelings did not speed adjustment, even for people who wanted to talk."
+CS342,CON165,STU387,qualifies,Therapy helped a little overall and more for people in marked distress.
+CS343,CON166,STU372,supports,No study in the review found a significant rise in suicidal thoughts after asking.
+CS344,CON166,STU375,supports,"A randomised trial found no added distress, including among students at higher risk."
+CS345,CON166,STU376,supports,Questions framed to expect a no made denial more likely.
+CS346,CON166,STU377,qualifies,Training changed intentions far more than behaviour.

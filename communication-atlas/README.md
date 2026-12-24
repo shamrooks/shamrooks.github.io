@@ -1,17 +1,19 @@
 # The Communication Atlas
 
-A research base, curriculum and product plan for teaching people to communicate. This is the first tranche: the map is complete enough to work from, the library is about half of what the brief hopes for, and three lessons exist out of 582 planned.
+A research base, curriculum and product plan for teaching people to communicate. The map is complete enough to work from, the library is past the halfway mark on every type of source except video, and three lessons exist out of 582 planned.
 
 **Start with** the [explorer](explorer/index.html) (a map you can click through), or the [taxonomy](docs/reference/taxonomy.md) if you prefer to read.
 
 ## What to trust
 
 - **No paper, book or page has been read in full.** Sources were confirmed through search results, which show titles, authors and abstracts. Details nobody has seen in a live source are listed row by row in `unconfirmed_fields`.
-- **Existence is well checked, content is not.** 157 of 159 studies match a Crossref record on title, first author, year and journal, and 109 of 121 books match Open Library on title and author. That shows an item is real, not that our summary of it is right.
-- **35 of 119 concepts have no confirmed study linked.** They are marked `unverified`.
-- **4 books have no link** and 11 have an unconfirmed year.
+- **Existence is well checked, content is not.** 319 of 411 studies match a Crossref record on title, first author, year and journal, and 148 of 301 books match Open Library on title and author. That shows an item is real, not that our summary of it is right.
+- **One concept has no study linked** and is marked `unverified`. A linked study is not proof: the rating and the reason beside it say how far the evidence goes.
+- **4 books have no link** and 25 have an unconfirmed year.
 - **Prompts, exercises, missions, scenarios and lessons are original and untested.** Nobody has tried them with learners.
 - **Clinical, domestic abuse, disability and cultural review has not happened.** Do not publish the material on limits, grief, abuse, suicide or anxiety before it has.
+
+Editors working on suicide need [the collected guidance](docs/09-suicide-guidance-for-editors.md), which still needs a clinician.
 
 The full list of what is missing is in [`data/gaps.csv`](data/gaps.csv).
 
@@ -19,13 +21,13 @@ The full list of what is missing is in [`data/gaps.csv`](data/gaps.csv).
 
 | Deliverable | Where | State |
 |---|---|---|
-| 1. Knowledge encyclopedia | [Taxonomy](docs/reference/taxonomy.md), [research strategy](docs/01-research-strategy.md) | 28 domains, 299 subdomains; seven domains only sketched |
-| 2. Creator directory | [Creators](docs/reference/creators.md) | First tranche |
-| 3. Master resource library | [Library](docs/reference/library.md) | First tranche |
-| 4. Concept database | [Concepts](docs/reference/concepts.md) | First tranche |
+| 1. Knowledge encyclopedia | [Taxonomy](docs/reference/taxonomy.md), [research strategy](docs/01-research-strategy.md) | 28 domains, 299 subdomains |
+| 2. Creator directory | [Creators](docs/reference/creators.md) | Second tranche |
+| 3. Master resource library | [Library](docs/reference/library.md) | Second tranche |
+| 4. Concept database | [Concepts](docs/reference/concepts.md) | Second tranche |
 | 5. Topic encyclopedia | [Topics](docs/reference/topics.md) | 72 topics, linked by 268 bridges |
 | 6. Master curriculum | [Architecture](docs/04-curriculum-architecture.md), [curriculum map](docs/reference/curriculum-map.md), [lessons](lessons/) | All modules mapped, 3 lessons drafted, 43 outlined |
-| 7. Practical training library | [Practice](docs/reference/practice.md) | First tranche |
+| 7. Practical training library | [Practice](docs/reference/practice.md) | Second tranche |
 | 8. App product blueprint | [Blueprint](docs/06-product-blueprint.md), `data/features.csv` | First version |
 | 9. Competitive intelligence | [Report](docs/07-competitive-intelligence.md), [market notes](docs/market-notes.md) | 36 competitors, from search results only |
 | 10. Evidence and ethics framework | [Framework](docs/02-evidence-and-ethics.md) | First version |
@@ -36,20 +38,20 @@ The full list of what is missing is in [`data/gaps.csv`](data/gaps.csv).
 
 | | Now | Ambition |
 |---|---|---|
-| Creators and experts | 102 | 200+ |
-| Books | 121 | 300+ |
-| Videos | 73 | 500+ |
-| Podcast episodes | 59 | 200+ |
-| Studies | 159 | 200+ |
-| Courses | 46 | 100+ |
-| Concepts | 119 | 300+ |
+| Creators and experts | 165 | 200+ |
+| Books | 301 | 300+ |
+| Videos | 219 | 500+ |
+| Podcast episodes | 165 | 200+ |
+| Studies | 411 | 200+ |
+| Courses | 101 | 100+ |
+| Concepts | 166 | 300+ |
 | Topics and prompts | 1,080 | 1,000+ |
-| Exercises and missions | 168 | 500+ |
-| Scenarios | 84 | 300+ |
+| Exercises and missions | 186 | 500+ |
+| Scenarios | 100 | 300+ |
 | Modules | 104 | 100 to 200 |
 | Lessons written | 3 | 500 to 1,000 |
 
-The low numbers mostly mean "not yet": this is one tranche of work. They will not be filled by padding. The [research strategy](docs/01-research-strategy.md) says when to stop searching a subject.
+The low numbers mostly mean "not yet". They will not be filled by padding. The [research strategy](docs/01-research-strategy.md) says when to stop searching a subject.
 
 ## Working with the data
 

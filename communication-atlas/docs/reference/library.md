@@ -6,12 +6,12 @@ Every item with its source, grouped by type and then by main domain. Items marke
 
 | Type | Items | Not confirmed |
 |---|---|---|
-| [Books](#books) | 121 | 1 |
-| [Studies](#studies) | 159 | 0 |
-| [Videos](#videos) | 73 | 0 |
-| [Podcast episodes](#podcast-episodes) | 59 | 0 |
-| [Articles and newsletters](#articles-and-newsletters) | 40 | 1 |
-| [Courses](#courses) | 46 | 1 |
+| [Books](#books) | 301 | 1 |
+| [Studies](#studies) | 411 | 0 |
+| [Videos](#videos) | 219 | 0 |
+| [Podcast episodes](#podcast-episodes) | 165 | 0 |
+| [Articles and newsletters](#articles-and-newsletters) | 90 | 1 |
+| [Courses](#courses) | 101 | 1 |
 
 ## Books
 
@@ -44,6 +44,19 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [The Lost Art of Listening](https://www.routledge.com/The-Lost-Art-of-Listening-Third-Edition-How-Learning-to-Listen-Can-Improve/Nichols-Strauss/p/book/9781462542741). Michael P. Nichols (1995). The clearest account of why people who know how to listen still do not do it with those closest to them.
 - [Working](https://openlibrary.org/works/OL3236300W). Studs Terkel (1974). Shows the results of excellent listening without explaining the technique.
 - [Motivational Interviewing: Helping People Change and Grow](https://www.guilford.com/books/Motivational-Interviewing/Miller-Rollnick/9781462552795). William R. Miller and Stephen Rollnick (1991). The best-tested method of helping talk that non-therapists can also learn in part.
+- [The Unwomanly Face of War](https://penguinrandomhouse.com/books/540744/the-unwomanly-face-of-war-by-svetlana-alexievich). Svetlana Alexievich (1985). Built from many voices with little commentary. It lets readers notice how testimony moves from the approved story to the private one.
+- [Kiku chikara: Kokoro o hiraku 35 no hinto (聞く力 心をひらく35のヒント, The Power of Listening)](https://books.bunshun.jp/ud/book/num/9784166608416). Agawa Sawako (阿川佐和子) (2012). A Japanese magazine interviewer's view of listening. It treats short listener responses as a skill in their own right, which English guides often neglect.
+- [The Other Side of Language: A Philosophy of Listening (Filosofia dell'ascolto)](https://www.routledge.com/The-Other-Side-of-Language-A-Philosophy-of-Listening/Fiumara/p/book/9780415049276). Gemma Corradi Fiumara (1990). Makes a philosophical case that listening produces thought in the speaker and is not a passive gap between turns.
+- [Listening (À l'écoute)](https://journals.library.columbia.edu/index.php/currentmusicology/article/view/5149). Jean-Luc Nancy (2002). Turns attention to the sound of a voice as something to attend to in itself, where most listening guides care only about content.
+- [Listening: Processes, Functions, and Competency](https://www.routledge.com/Listening-Processes-Functions-and-Competency/Worthington-Bodie-Fitch-Hauser/p/book/9781032491257). Debra L. Worthington and Margaret E. Fitch-Hauser (2012). The clearest single textbook on listening as a field, covering cognition, health, work, school and online settings in one place.
+- [Deep Listening: A Composer's Sound Practice](https://www.iuniverse.com/BookStore/BookDetails/119524-deep-listening). Pauline Oliveros (2005). A composer's set of attention exercises. It trains the raw capacity to notice sound, which conversation courses usually assume people already have.
+- [Listening with the Third Ear: The Inner Experience of a Psychoanalyst](https://wellcomecollection.org/works/k5v9sv8j). Theodor Reik (1948). Popularised the phrase third ear and gives a first-person account of how a clinician forms hunches while listening.
+- [Time to Think: Listening to Ignite the Human Mind](https://www.hachette.co.uk/titles/nancy-kline/time-to-think/9781788403313/). Nancy Kline (1999). Makes a strict promise not to interrupt the central practice, and applies it to pairs and to meetings.
+- [Hungry Listening: Resonant Theory for Indigenous Sound Studies](https://bcstudies.ubc.ca/book_film_review/hungry-listening-resonant-theory-for-indigenous-sound-studies/). Dylan Robinson (2020). Argues that listening is not always kind. It can be greedy, and some things are not meant for every listener. This challenges the idea that more listening is always better.
+- [Are You Listening?](https://libcat.library.tamu.edu/Record/in00000273713/Description). Ralph G. Nichols and Leonard A. Stevens (1957). An early popular book on listening as a skill. Much later advice about daydreaming and bad habits repeats it.
+- [How to Listen: Discover the Hidden Key to Better Communication](https://academic.macmillan.com/academictrade/9781774581919/howtolisten). Oscar Trimboli (2022). Starts with the listener's own state and distractions before turning to the speaker. It is linked to the author's survey of workplace listeners.
+- [The Handbook of Listening](https://www.wiley-vch.de/en/areas-interest/humanities-social-sciences/the-handbook-of-listening-978-1-119-55414-1). Debra L. Worthington and Graham D. Bodie (editors) (2020). The first broad academic reference on listening. It is strong on measurement problems that popular books pass over.
+- [Momo](https://michaelende.de/en/book/momo). Michael Ende (1973). A novel, included on purpose. It gives children and adults a shared picture of what unhurried listening does for the speaker.
 
 ### Books: Conversation craft
 
@@ -52,17 +65,49 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Sequence Organization in Interaction: A Primer in Conversation Analysis, Volume 1](https://www.cambridge.org/core/books/sequence-organization-in-interaction/276CD30E23D3444114A90E5E2B24D55F). Emanuel A. Schegloff (2007). The most exact description of how invitations, requests and refusals unfold.
 - [The Handbook of Conversation Analysis](https://openlibrary.org/works/OL16532035W). Jack Sidnell and Tanya Stivers (editors) (2012). One place to check whether a claim about conversation has research behind it.
 - [Talk: The Science of Conversation and the Art of Being Ourselves](https://www.penguinrandomhouse.com/books/708473/talk-by-alison-wood-brooks/). Alison Wood Brooks (2025). One author who studies conversation covers topic choice and humour, which most listening books skip.
+- [We Need to Talk: How to Have Conversations That Matter](https://celesteheadlee.com/we-need-to-talk/). Celeste Headlee (2017). A radio interviewer's direct warning against answering someone's story with your own is the most useful part.
+- [Lectures on Conversation](https://www.schweitzer-online.de/en/buch/Sacks/Lectures-Conversation/9781557867056/A31628153/). Harvey Sacks, edited by Gail Jefferson (1992). The founding lectures of conversation analysis, taught from 1964. They let readers watch the method being invented on calls and group talk.
+- [Conversational Style: Analyzing Talk Among Friends](https://deborahtannen.com/conversational-style). Deborah Tannen (1984). A turn-by-turn study of one Thanksgiving dinner. It gives solid grounds for not treating every overlap as rude interruption.
+- [Forms of Talk](https://www.pennpress.org/9780812211122/forms-of-talk/). Erving Goffman (1981). Introduces footing, the shift from joking to serious or from quoting to speaking for yourself. The essay on lectures also explains why live talks beat reading.
+- [Conversational Repair and Human Understanding](https://library.oapen.org/handle/20.500.12657/31344). Makoto Hayashi, Geoffrey Raymond and Jack Sidnell (editors) (2013). The most thorough collection on repair, the skill that rescues talk when it goes wrong. It includes studies of languages other than English, and an open-access version is listed.
+- [On Dialogue](https://www.routledge.com/On-Dialogue/Bohm/p/book/9780415336413). David Bohm, edited by Lee Nichol (1996). Sets out a group practice with no leader and no goal, where the aim is to notice how thinking works.
+- [Les interactions verbales (Verbal Interactions)](https://www.cambridge.org/core/journals/language-in-society/article/kerbrat-orecchionicatherine-les-interactions-verbales-vol-i-paris-armand-colin-1990-pp-318/16BCCCE4EEF5B0177A6AB7CF477C4A26). Catherine Kerbrat-Orecchioni (1990). A French synthesis in three volumes that joins conversation analysis, politeness theory and cross-cultural comparison, which English works usually split.
 
 ### Books: Questions and curiosity
 
 - [The Art of the Interview: Lessons from a Master of the Craft](https://openlibrary.org/works/OL18151147W). Lawrence Grobel (2004). Inside account of long magazine interviews with difficult stars.
 - [Becoming Wise: An Inquiry into the Mystery and Art of Living](https://openlibrary.org/works/OL20040834W). Krista Tippett (2016). Offers a moral case for questions that do not aim to win or expose.
 - [Humble Inquiry: The Gentle Art of Asking Instead of Telling](https://penguinrandomhouse.com/books/isbn/9781523092628). Edgar H. Schein (2013). Explains how rank silences useful information and what leaders can do about it.
+- [A More Beautiful Question](https://academic.macmillan.com/academictrade/9781632861054/amorebeautifulquestion). Warren Berger (2014). Treats questioning as a creative habit rather than an interview or rapport tool, with a simple order for moving from puzzlement to action.
+- [Curious: The Desire to Know and Why Your Future Depends on It](https://www.hachettebookgroup.com/titles/ian-leslie/curious/9780465097623/). Ian Leslie (2014). Argues that you need some knowledge before you can be curious, which counters the advice to just ask questions with no preparation.
+- [Learning to Question: A Pedagogy of Liberation (Por uma pedagogia da pergunta)](https://www.record.com.br/en/products/por-uma-pedagogia-da-pergunta). Paulo Freire and Antonio Faundez (1985). The book is itself a recorded dialogue between two exiled educators, so its form shows the kind of joint questioning it argues for.
+- [Memory-Enhancing Techniques for Investigative Interviewing: The Cognitive Interview](https://ojp.gov/ncjrs/virtual-library/abstracts/memory-enhancing-techniques-investigative-interviewing-cognitive). Ronald P. Fisher and R. Edward Geiselman (1992). One of the few questioning manuals whose method was developed and tested by memory researchers, with sample interviews that are analysed line by line.
+- [The Ethnographic Interview](https://www-users.york.ac.uk/~ss44/books/pages/s/JamesPSpradley.htm). James P. Spradley (1979). Gives a full taxonomy of question types and an order for using them, including the grand tour question, which transfers well to everyday curiosity.
+- [The News Interview: Journalists and Public Figures on the Air](https://www.cambridge.org/core/books/news-interview/3EAC414152BEAB1078419B8E9DAB66B9). Steven Clayman and John Heritage (2002). Shows in transcripts how question wording builds in assumptions and limits the answer, and how public figures sidestep. Useful for anyone who has to ask or face hard questions.
+- ["Why Do You Ask?": The Function of Questions in Institutional Discourse](https://wrap.warwick.ac.uk/48364/). Alice F. Freed and Susan Ehrlich (editors) (2010). Brings together studies of questioning across many workplaces, so readers can compare what the same question form does in each.
+- [Interview with History (Intervista con la storia)](https://en.wikipedia.org/wiki/Interview_with_History). Oriana Fallaci (1974). A rare record of openly adversarial interviewing at length with heads of state, by a journalist who puts her own reactions on the page.
+- [The Mom Test](https://www.simonandschuster.co.uk/books/The-Mom-Test/Rob-Fitzpatrick/9798893312577). Rob Fitzpatrick (2013). Short, blunt guide to avoiding leading questions. Its rule about asking for specifics over opinions works well outside business.
+- [Open Socrates: The Case for a Philosophical Life](https://wwnorton.co.uk/books/9781631498466-open-socrates). Agnes Callard (2025). Defends disagreement as cooperation, and treats being shown wrong as a benefit you receive from a partner. This is a strong counterweight to advice that prizes only harmony.
+- [InterViews: Learning the Craft of Qualitative Research Interviewing](https://us.sagepub.com/en-us/nam/interviews/book239402?page=2). Steinar Kvale and Svend Brinkmann (1996). Pairs a practical list of question types with a serious look at power and ethics, including why an interview is not an equal conversation.
+- [Doing Oral History](https://www.oupcanada.com/catalog/9780199329335.html). Donald A. Ritchie (1995). A question-and-answer manual that covers the whole life of an interview, from first contact to archive and legal permission.
+- [Ask: Tap Into the Hidden Wisdom of People Around You for Unexpected Breakthroughs in Leadership and Life](https://www.hachettebookgroup.com/titles/jeff-wetzler/ask/9780306832697/?lens=hachette-go). Jeff Wetzler (2024). Covers what happens before and after the question, including why others stay quiet and how to close the loop.
+- [Listening to People: A Practical Guide to Interviewing, Participant Observation, Data Analysis, and Writing It All Up](https://press.uchicago.edu/ucp/books/book/chicago/L/bo114845989.html). Annette Lareau (2021). A senior sociologist gives practical advice on when to probe and what to let pass, which most conversation books leave vague.
+- [Why? What Makes Us Curious](https://www.simonandschuster.com/books/Why/Mario-Livio/9781476792101). Mario Livio (2017). Combines a plain tour of curiosity research with portraits of Leonardo and Feynman, plus interviews with unusually curious people.
 
 ### Books: Topics and being interesting
 
 - [How to Talk to Anyone](https://openlibrary.org/works/OL1874705W). Leil Lowndes (1999). Useful as a catalogue of folk tactics to sort into helpful, harmless and manipulative.
 - [Conversation: A History of a Declining Art](https://openlibrary.org/works/OL5834768W). Stephen Miller (2006). Recovers talk as a pleasure with its own standards instead of a tool for results.
+- [The Art of Conversation](https://www.wiley-vch.de/en/areas-interest/humanities-social-sciences/the-art-of-conversation-978-0-7456-1288-1). Peter Burke (1993). Shows that rules such as do not dominate or do not bore have been taught for centuries, and that they also marked who belonged to polite society.
+- [The Age of Conversation (La civiltà della conversazione)](https://nyrb.com/products/the-age-of-conversation-paperback). Benedetta Craveri (2001). Follows real hosts and guests closely enough to show topic choice, tact and guest selection as skills that one person can manage for a whole room.
+- [Conversation: How Talk Can Change Our Lives](https://www.spiritualityandpractice.com/book-reviews/view/2607/conversation). Theodore Zeldin (1998). Sets a different goal from most guides. It asks what new thought a conversation could create, not how smoothly it went.
+- [Small Talk](https://www.routledge.com/Small-Talk/Coupland/p/book/9780582414266). Justine Coupland (editor) (2000). Studies recorded small talk in settings such as family dinners, phone calls, offices and supermarkets, which few advice books ever do.
+- [Galateo: Or, The Rules of Polite Behavior (Il Galateo)](https://chicagodistributioncenter.org/ucp/books/book/chicago/G/bo15113035.html). Giovanni Della Casa (1558). An early and funny list of conversational faults that readers will still recognise, such as telling your dreams at length.
+- [The Fine Art of Small Talk](https://www.hachettebookgroup.com/titles/debra-fine/the-fine-art-of-small-talk/9780306831218/). Debra Fine (2005). A very plain beginner's kit with ready openers and exits, written by an engineer who found small talk hard.
+- [Grooming, Gossip, and the Evolution of Language](https://en.wikipedia.org/wiki/Grooming,_Gossip_and_the_Evolution_of_Language). Robin Dunbar (1996). Gives a serious evolutionary reason why talk about people is so common and need not be trivial.
+- [Gossip](https://nationalhumanitiescenter.org/fellows-book/gossip/). Patricia Meyer Spacks (1985). Defends gossip as intimate moral reasoning, using letters, diaries and fiction where others use group theory.
+- [The Complete Essays](https://www.degruyterbrill.com/document/doi/10.1515/9780804780773/html). Michel de Montaigne (1580). Models interesting talk about ordinary things. The writer mixes anecdote, doubt and frank self-report without trying to impress.
+- [The Art of Conversation: A Guided Tour of a Neglected Pleasure](https://www.penguinrandomhouse.com/books/302447/the-art-of-conversation-by-catherine-blyth). Catherine Blyth (2008). A witty, well-read guide that spends real time on bores, awkward topics and pleasure, which business guides tend to skip.
 
 ### Books: Self-disclosure
 
@@ -76,6 +121,15 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [The War for Kindness: Building Empathy in a Fractured World](https://www.hachette.co.uk/titles/jamil-zaki/the-war-for-kindness/9781472139320). Jamil Zaki (2019). Covers empathy in police work, hospitals and former hate groups, including its costs.
 - [How Emotions Are Made: The Secret Life of the Brain](https://openlibrary.org/works/OL20183881W). Lisa Feldman Barrett (2017). Undercuts the idea that faces can be read like text, and argues for a richer emotion vocabulary.
 - [It's OK That You're Not OK](https://openlibrary.org/works/OL21151953W). Megan Devine (2017). Speaks from the griever's side about what well-meant words feel like.
+- [On Becoming a Person: A Therapist's View of Psychotherapy](https://search.worldcat.org/oclc/172718). Carl R. Rogers (1961). The source behind most modern advice on reflective listening. It explains the attitude behind the technique, and why technique alone sounds false.
+- [The Managed Heart: Commercialization of Human Feeling](https://www.ucpress.edu/flyer/books/the-managed-heart/paper). Arlie Russell Hochschild (1983). Named emotional labour. It asks who pays the price for charm and warmth, a question that most books on emotional skill avoid.
+- [Against Empathy: The Case for Rational Compassion](https://en.wikipedia.org/wiki/Against_Empathy). Paul Bloom (2016). The strongest popular counterargument to the view that more empathy is always better. It helps readers separate feeling with someone from caring for them.
+- [Emotional Intelligence: Why It Can Matter More Than IQ](https://www.penguinrandomhouse.com/books/69105/emotional-intelligence-by-daniel-goleman/9780553383713). Daniel Goleman (1995). Made emotional skill a mainstream topic in schools and workplaces, so learners need to know where the vocabulary came from.
+- [Permission to Feel](https://academic.macmillan.com/academictrade/9781250212832/permissiontofeel). Marc Brackett (2019). Contrasts judging a feeling with investigating it, a simple shift that works in support conversations. The approach comes from a school programme that has been studied.
+- [There Is No Good Card for This: What to Say and Do When Life Is Scary, Awful, and Unfair to People You Love](https://www.npr.org/2017/02/13/514164179/there-is-no-good-card-for-this-what-to-say-when-condolences-isnt-enough). Kelsey Crowe and Emily McDowell (2017). Speaks to the nervous helper with short sample dialogues and humour. It covers practical help as well as words.
+- [Never in Anger: Portrait of an Eskimo Family](https://en.wikipedia.org/wiki/Jean_Briggs). Jean L. Briggs (1970). A candid record of what it is like to be the emotionally clumsy one in another culture. She was gently shut out for losing her temper.
+- [Unnatural Emotions: Everyday Sentiments on a Micronesian Atoll and Their Challenge to Western Theory](https://press.uchicago.edu/ucp/books/book/chicago/U/bo5953294.html). Catherine A. Lutz (1988). Follows single emotion words from Ifaluk through daily use, which shows how a word can tell people what they owe each other.
+- [How to Know a Person: The Art of Seeing Others Deeply and Being Deeply Seen](https://www.penguinrandomhouse.com/books/652822/how-to-know-a-person-by-david-brooks/9780593230060). David Brooks (2023). Asks how to understand a whole life, not just manage one conversation, and is candid about failing a friend with depression.
 
 ### Books: Social intelligence and groups
 
@@ -83,12 +137,19 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Games People Play](https://www.penguinrandomhouse.com/books/12725/games-people-play-by-eric-berne-md/9780345410030/). Eric Berne (1964). Memorable names for recurring traps help people spot a pattern they are in.
 - [The Art of Gathering](https://www.penguinrandomhouse.com/books/319055/the-art-of-gathering-by-priya-parker/9781594634925/). Priya Parker (2018). Shifts attention from individual talk to the design of the room.
 - ['Kuki' no kenkyu (「空気」の研究, A Study of 'Air')](https://books.bunshun.jp/ud/book/num/9784167306038). Yamamoto Shichihei (山本七平) (1977). A home-grown Japanese critique of reading the room, useful against simple praise of harmony.
+- [The Pocket Oracle and Art of Prudence (Oráculo manual y arte de prudencia)](https://www.penguin.co.uk/books/60469/the-pocket-oracle-and-art-of-prudence/9780141442457.html). Baltasar Gracián (1647). Three hundred short maxims offer a colder, strategic view of social life that makes a useful foil to warm modern advice.
 
 ### Books: First impressions
 
 - [The Charisma Myth](https://openlibrary.org/works/OL16240171W). Olivia Fox Cabane (2012). Treats charisma as trainable and starts from the speaker's own mental state.
 - [The Second Circle](https://openlibrary.org/works/OL1732757W). Patsy Rodenburg (2008). Turns the vague word presence into a state one can notice in the body.
 - [Unreasonable Hospitality](https://openlibrary.org/works/OL27245328W). Will Guidara (2022). Shows noticing as a team habit that can be organised.
+- [The Book of the Courtier (Il libro del cortegiano)](https://www.penguin.co.uk/books/34848/the-book-of-the-courtier-by-castiglione-baldesar/9780140441925). Baldassare Castiglione (1528). The source of the idea of sprezzatura, or practised ease. It is itself written as an evening game of conversation in which speakers disagree.
+- [A History of Charisma](https://www.springer.com/9780230551534). John Potts (2009). Shows that people who promise to teach charisma are using a word that long meant something given and not learned.
+- [On Charisma and Institution Building: Selected Papers](https://mitpressbookstore.mit.edu/book/9780226877242). Max Weber, edited by S. N. Eisenstadt (1968). The base text for treating charisma as a relationship granted by followers, not a personal trait or trick.
+- [Presence: Bringing Your Boldest Self to Your Biggest Challenges](https://en.wikipedia.org/wiki/Power_posing). Amy Cuddy (2015). The best-known statement of power posing. It makes a strong case study in how a popular idea can outrun its first study.
+- [It](https://muse.jhu.edu/book/226). Joseph Roach (2007). Explains magnetism as a performance of contradictions, using theatre history back to the 1600s, instead of listing habits of likeable people.
+- [First Impressions](https://guilford.com/books/First-Impressions/Ambady-Skowronski/9781593857165). Nalini Ambady and John J. Skowronski (editors) (2008). Collects leading researchers on several channels, including faces, behaviour and rooms, so readers can compare which cues carry real information.
 
 ### Books: Nonverbal communication
 
@@ -102,12 +163,41 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Voice and the Actor](https://www.wiley-vch.de/en/areas-interest/hobby-leisure/voice-and-the-actor-978-0-02-041555-8). Cicely Berry (1973). Direct, workable exercises from a leading theatre voice coach.
 - [Freeing the Natural Voice](https://openlibrary.org/works/OL4098705W). Kristin Linklater (1976). A full progressive sequence that treats voice as part of emotional life.
 - [The Human Voice](https://openlibrary.org/works/OL2585850W). Anne Karpf (2006). Treats voice as a social subject, including why women's voices are judged harshly.
+- [For More than One Voice: Toward a Philosophy of Vocal Expression](https://sup.org/books/theory-and-philosophy/more-one-voice). Adriana Cavarero (2003). Gives a reason to care about a person's actual voice, as the sound of that one person, and not as an instrument to polish.
+- [This Is the Voice](https://www.simonandschuster.com/books/This-Is-the-Voice/John-Colapinto/9781982128753). John Colapinto (2021). The best general reader's tour of voice science, driven by the author's own damaged voice.
+- [The Right to Speak: Working with the Voice](https://mitpressbookstore.mit.edu/book/9781350289475). Patsy Rodenburg (1992). Joins the politics of who feels allowed to speak with a full physical voice course. Useful for people who were told their voice was wrong.
+- [Foundations of Voice Studies: An Interdisciplinary Approach to Voice Production and Perception](https://wellcomecollection.org/works/w9kfsmrf). Jody Kreiman and Diana Sidtis (2011). Sets out what listeners can and cannot reliably tell from a voice, and so supplies a check on popular claims about vocal impressions.
+- [English with an Accent: Language, Ideology, and Discrimination in the United States](https://www.taylorfrancis.com/books/mono/10.4324/9780203348802/english-accent-rosina-lippi-green). Rosina Lippi-Green (1997). Says that understanding is shared work, so listeners who refuse their half cannot blame the speaker's accent. This corrects accent-reduction advice.
+- [The Voice Book for Trans and Non-Binary People: A Practical Guide to Creating and Sustaining Authentic Voice and Communication](https://uk.jkp.com/products/the-voice-book-for-trans-and-nonbinary-people). Matthew Mills and Gillie Stoneham (2017). Rare guidance that treats changing one's voice as a matter of identity and situation as well as sound. Written by two specialist therapists.
+- [The Ear and the Voice (L'oreille et la voix)](https://libcat.library.tamu.edu/Record/in00002048236). Alfred A. Tomatis (1987). Included to help learners judge a well-known claim. The general link between hearing yourself and controlling your voice is sound, but the therapy built on it is not well supported.
+- [Voice Work: Art and Science in Changing Voices](https://repository.lsu.edu/facultybooks/634). Christina Shewell (2009). Compares three voice professions side by side and offers one shared way to describe any voice.
+- [The Use and Training of the Human Voice](https://search.worldcat.org/oclc/245027). Arthur Lessac (1967). Offers a distinct American method that builds on physical sensation, an alternative to the British breath-and-text line.
+- [Finding Your Voice: A Step-by-Step Guide for Actors](https://www.nickhernbooks.co.uk/finding-your-voice). Barbara Houseman (2002). A very orderly self-study book by a former Royal Shakespeare Company coach. A British Voice Association review praised its sensible, kind tone.
+- [The Voice Book: Caring For, Protecting, and Improving Your Voice](https://chicagoreviewpress.com/the-voice-book-products-9781641603300.php). Kate DeVore and Starr Cookman (2009). Puts vocal health first, from two speech-language pathologists. That makes it safer for teachers and call workers than style-led books.
+- [Set Your Voice Free: How to Get the Singing or Speaking Voice You Want](https://www.hachettebookgroup.com/titles/donna-frazier/set-your-voice-free/9780316311267/). Roger Love with Donna Frazier (1999). Carries scales from singing into speaking practice, which appeals to people bored by theatre methods.
+- [A Voice and Nothing More](https://mitpressbookstore.mit.edu/book/9780262541879). Mladen Dolar (2006). Explains, through Freud, Lacan and Kafka, why voices can haunt, command or embarrass us beyond their words.
+- [The Race of Sound: Listening, Timbre, and Vocality in African American Music](https://www.dukeupress.edu/the-race-of-sound). Nina Sun Eidsheim (2019). Moves attention from the speaker to the listener's habits. It asks what you assume when you guess who is speaking.
+- [Kotoba ga hirakareru toki (ことばが劈かれるとき, When Words Break Open)](https://chikumashobo.co.jp/product/9784480021786/). Takeuchi Toshiharu (竹内敏晴) (1975). A theatre director's account of losing hearing and speech in childhood and slowly recovering them. It joins memoir to voice teaching.
 
 ### Books: Storytelling
 
 - [The Science of Storytelling](https://openlibrary.org/works/OL20652355W). Will Storr (2019). Puts character error, not plot stages, at the centre of narrative.
 - [Storyworthy](https://newworldlibrary.com/product/storyworthy). Matthew Dicks (2018). The daily habit of logging one story-worthy moment solves the problem of having nothing to say.
 - [Living Narrative: Creating Lives in Everyday Storytelling](https://openlibrary.org/works/OL20992466W). Elinor Ochs and Lisa Capps (2001). Counters the polished stage model by showing how ordinary tellers think aloud with others.
+- [The Death of Luigi Trastulli and Other Stories: Form and Meaning in Oral History](https://www.sunypress.edu/isbn/9780791404294). Alessandro Portelli (1991). Changes how a listener treats mistakes in a story: ask what the wrong date does for the teller rather than simply correcting it.
+- [The Grammar of Fantasy: An Introduction to the Art of Inventing Stories (Grammatica della fantasia)](https://abramsbooks.com/product/grammar-of-fantasy_9781592703050). Gianni Rodari (1973). Teaches invention rather than structure. Its word-pairing game gets a group telling stories within minutes.
+- [The Truth About Stories: A Native Narrative](https://49thshelf.com/Books/T/The-Truth-About-Stories). Thomas King (2003). Written as spoken lectures that return to the same opening tale, so it shows oral technique while arguing about power and responsibility.
+- [Oral Literature in Africa](https://www.openbookpublishers.com/product/97). Ruth Finnegan (1970). A continent-wide survey that treats delivery, gesture and audience response as part of the text. The revised edition is free to read and links to field recordings.
+- [The Singer of Tales](https://chs.harvard.edu/now-available-online-the-singer-of-tales/). Albert B. Lord (1960). Shows how fluent performers build long stories live from reusable parts. This supports practising story structure in place of memorising a script.
+- [Conversational Narrative: Storytelling in Everyday Talk](https://www.benjamins.com/catalog/cilt.203). Neal R. Norrick (2000). Studies transcribed everyday stories, including retold family ones. It explains why polished stage technique can sound odd at a dinner table.
+- [How to Tell a Story: The Essential Guide to Memorable Storytelling from The Moth](https://www.randomhousebooks.com/books/635183). The Moth (Meg Bowles, Catherine Burns, Jenifer Hixson, Sarah Austin Jenness and Kate Tellers) (2022). Editors who coach first-time tellers share how they find and shape a story. It covers practical uses such as toasts and job interviews.
+- [The Wounded Storyteller: Body, Illness, and Ethics](https://www.bibliovault.org/BV.landing.epl?ISBN=9780226260037). Arthur W. Frank (1995). Names the chaos story, which listeners often interrupt or tidy up. This is very useful for anyone supporting a sick friend.
+- [Seduced by Story: The Use and Abuse of Narrative](https://complit.yale.edu/node/2375). Peter Brooks (2022). A leading narrative scholar warns against the storytelling craze he helped to inspire. A good antidote to business storytelling books.
+- [Morphology of the Folktale (Morfologiya skazki)](https://ubcpress.ca/morphology-of-the-folktale). Vladimir Propp (1928). The first strict attempt to describe plot structure from a body of tales. Many later story formulas echo it, often without credit.
+- [Acts of Meaning](https://www.barnesandnoble.com/w/acts-of-meaning-jerome-bruner/1112326426). Jerome Bruner (1990). Explains when people reach for a story, namely when something breaks an expectation. That gives a practical test for whether an event is worth telling.
+- [The Situation and the Story: The Art of Personal Narrative](https://www.pw.org/best-books/the_situation_and_the_story_the_art_of_personal_narrative). Vivian Gornick (2001). Its single distinction helps people see why a true and dramatic event can still fall flat when told.
+- [The Story Paradox: How Our Love of Storytelling Builds Societies and Tears Them Down](https://www.hachettebookgroup.com/titles/jonathan-gottschall/the-story-paradox/9781541645967/). Jonathan Gottschall (2021). Focuses on the harm done by stories that need an enemy, which few storytelling guides mention.
+- [The Way of the Storyteller](https://www.penguinrandomhouse.com/books/323023/the-way-of-the-storyteller-by-ruth-sawyer/). Ruth Sawyer (1942). An early working storyteller's memoir and manual in one, with accounts of tellers she heard on her travels and eleven full tales.
 
 ### Books: Humour
 
@@ -115,6 +205,19 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Truth in Comedy: The Manual of Improvisation](https://openlibrary.org/works/OL3955313W). Charna Halpern, Del Close and Kim Johnson (1994). Source of much of the yes-and language now used in business training.
 - [Step by Step to Stand-Up Comedy](https://openlibrary.org/works/OL7797033W). Greg Dean (2000). Clear mechanical account of how jokes are built.
 - [The Psychology of Humor: An Integrative Approach](https://shop.elsevier.com/books/the-psychology-of-humor/martin/978-0-12-812143-6). Rod A. Martin (2007). Separates kind and hostile uses of humour with research, which no humour advice book does well.
+- [Laughter: A Scientific Investigation](https://penguinrandomhouse.com/books/332702/laughter-by-robert-r-provine). Robert R. Provine (2000). Moved the study of laughter from jokes to everyday talk by recording it where it happened.
+- [Homo Ludens: A Study of the Play Element in Culture](https://en.wikipedia.org/wiki/Homo_Ludens). Johan Huizinga (1938). The founding theory of play as a social form with its own rules and boundaries. First published in Dutch.
+- [Laughter: An Essay on the Meaning of the Comic (Le Rire)](https://www.gutenberg.org/ebooks/4352). Henri Bergson (1900). Names a pattern comedy writers still use: rigid behaviour where flexibility was needed. First published in French.
+- [Laughter in Interaction](https://www.cambridge.org/core/books/laughter-in-interaction/4629463A15293CFEBD21EE70AAC966F2). Phillip Glenn (2003). Shows turn by turn how laughing with someone becomes laughing at them. It is also a gentle entry to conversation analysis.
+- [Good Humor, Bad Taste: A Sociology of the Joke](https://www.degruyterbrill.com/document/doi/10.1515/9783110898996/html). Giselinde Kuipers (2006). Interviews 70 people, half of them keen joke tellers, and has them rate 35 jokes. It explains why a joke that works in one group falls flat in another.
+- [Born Standing Up: A Comic's Life](https://www.simonandschuster.com/books/Born-Standing-Up/Steve-Martin/9781416553656). Steve Martin (2007). An unusually exact memoir of practice: what he tried, what he cut, and why he removed the cues that tell an audience when to laugh.
+- [The Ambiguity of Play](https://www.schweitzer-online.de/en/buch/Sutton-Smith/Ambiguity-Play/9780674005815/A2995359/). Brian Sutton-Smith (1997). Shows that the common claim that play helps children learn is one cultural story among seven, and not a settled fact.
+- [Inside Jokes: Using Humor to Reverse-Engineer the Mind](https://penguinrandomhouse.com/books/655433/inside-jokes-by-matthew-m-hurley-daniel-c-dennett-and-reginald-b-adams-jr/9780262518697). Matthew M. Hurley, Daniel C. Dennett and Reginald B. Adams Jr. (2011). Joins philosophy, computer science and psychology in one testable account of why finding an error can feel good.
+- [Laughter and Ridicule: Towards a Social Critique of Humour](https://us.sagepub.com/en-us/cam/book/laughter-and-ridicule). Michael Billig (2005). Challenges the assumption that humour is good for you, and gives a name to pointedly not laughing: unlaughter.
+- [Humor, Seriously: Why Humor Is a Secret Weapon in Business and Life](https://www.gsb.stanford.edu/index%2Ephp/faculty-research/books/humor-seriously). Jennifer Aaker and Naomi Bagdonas (2021). Turns a Stanford business course into small, low-risk uses of humour, with a section on jokes that go wrong.
+- [Rakugo: The Popular Narrative Art of Japan](https://muse.jhu.edu/book/75607). Heinz Morioka and Miyoko Sasaki (1990). A full scholarly treatment in English of a comic tradition built on dialogue between characters played by one person. It widens the picture beyond stand-up.
+- [Conversational Joking: Humor in Everyday Talk](https://www.cambridge.org/core/journals/language-in-society/article/abs/neal-r-norrick-conversational-joking-humor-in-everyday-talk-bloomington-indiana-university-press-1993-pp-x-175-hb-2995/EFD6C95EEA08C03F946818647BB3CD72). Neal R. Norrick (1993). Sorts everyday humour into jokes, anecdotes, wordplay and irony, using real recorded talk and not prepared material.
+- [Poking a Dead Frog: Conversations with Today's Top Comedy Writers](https://penguinrandomhouse.com/books/313460/poking-a-dead-frog-by-mike-sacks). Mike Sacks (2014). Working writers from radio, television, print and film compare how they actually write and get hired.
 
 ### Books: Rhetoric
 
@@ -140,6 +243,14 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Once Upon a Stranger: The Science of How Small Talk Can Add Up to a Big Life](https://www.hachette.co.uk/titles/dr-gillian-sandstrom/once-upon-a-stranger/9781399734431/). Gillian Sandstrom (2026). Written by a researcher of weak ties who also describes learning the skill.
 - [Platonic: How the Science of Attachment Can Help You Make and Keep Friends](https://www.penguinrandomhouse.com/books/676695/platonic-by-marisa-g-franco-phd/). Marisa G. Franco (2022). Gives friendship the serious treatment usually kept for romance.
 - [Friends: Understanding the Power of Our Most Important Relationships](https://openlibrary.org/works/OL21682564W). Robin Dunbar (2021). Joins evolution, network data and everyday friendship in one account.
+- [Bowling Alone: The Collapse and Revival of American Community](https://www.simonandschuster.com/books/Bowling-Alone-Revised-and-Updated/Robert-D-Putnam/9781982130848). Robert D. Putnam (2000). Assembled a very wide range of data on clubs, visits, voting and trust, and made social capital a public idea.
+- [The Great Good Place](https://en.wikipedia.org/wiki/The_Great_Good_Place_(book)). Ray Oldenburg (1989). Coined the term third place and described the features that make a cafe or barbershop sociable.
+- [Palaces for the People: How Social Infrastructure Can Help Fight Inequality, Polarization, and the Decline of Civic Life](https://www.penguin.co.uk/books/1114463/palaces-for-the-people/). Eric Klinenberg (2018). Moves the question of loneliness from personal skill to the design and funding of shared places. It builds on the author's study of deaths in the 1995 Chicago heat wave.
+- [Big Friendship: How We Keep Each Other Close](https://www.simonandschuster.com/books/Big-Friendship/Aminatou-Sow/9781982111915). Aminatou Sow and Ann Friedman (2020). Two friends tell the story of their own near break together, including going to therapy as a pair and the strain of race between them.
+- [The Other Significant Others: Reimagining Life with Friendship at the Center](https://www.publishersweekly.com/9781250280916). Rhaina Cohen (2024). Profiles friends who own homes, raise children and give care together, and shows how they define a bond without a script.
+- [Deep Secrets: Boys' Friendships and the Crisis of Connection](https://www.schweitzer-online.de/en/buch/Way/Deep-Secrets/9780674046641/A25731047/). Niobe Way (2011). Follows hundreds of interviews through adolescence with Black, Latino, Asian American and white boys. It overturns the idea that boys do not want intimacy.
+- [How to Be a Friend: An Ancient Guide to True Friendship (Laelius de Amicitia)](https://press.princeton.edu/isbn/9780691183893). Marcus Tullius Cicero, translated by Philip Freeman (-44). A short, readable classical source that treats candour and the slow ending of a friendship as practical skills. Princeton's 2018 edition prints the Latin beside the English.
+- [You're the Only One I Can Tell: Inside the Language of Women's Friendships](https://penguinrandomhouse.com/books/251701/youre-the-only-one-i-can-tell-by-deborah-tannen). Deborah Tannen (2017). Applies close attention to talk to friendship itself, using interviews with about 80 women aged nine to 97.
 
 ### Books: Dating and romantic relationships
 
@@ -149,12 +260,29 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Men Are from Mars, Women Are from Venus](https://openlibrary.org/works/OL263458W). John Gray (1992). A useful case of how a vivid metaphor can outsell evidence.
 - [The Ring of the Dove (Tawq al-hamama)](https://openlibrary.org/works/OL8917316W). Ibn Hazm (1022). An eleventh-century Andalusian jurist's frank account of courtship signals, with personal anecdotes.
 - [The Five Love Languages](https://openlibrary.org/works/OL1680319W). Gary Chapman (1992). Its popularity makes it a good test case, and it does prompt couples to ask what each values.
+- [The All-or-Nothing Marriage: How the Best Marriages Work](https://penguinrandomhouse.com/books/318510/the-all-or-nothing-marriage-by-eli-j-finkel). Eli J. Finkel (2017). Offers a reasoned case for expecting less of a partner for a while, alongside small habits that cost little time.
+- [Mating in Captivity](https://www.harpercollins.ca/9780060753634/mating-in-captivity). Esther Perel (2006). Argues against the common rule that more talk and more sharing always help a couple.
+- [Why Love Hurts: A Sociological Explanation](https://cris.huji.ac.il/en/publications/why-love-hurts-a-sociological-explanation/). Eva Illouz (2012). Moves the explanation from the self to society, which few books on dating attempt. It compares modern courtship with that of the 19th century.
+- [Modern Romance](https://www.npr.org/2015/06/15/413986198/from-dating-exhaustion-to-flo-rida-aziz-ansari-surveys-modern-romance). Aziz Ansari with Eric Klinenberg (2015). A comedian and a sociologist ran focus groups and interviews in several countries, including in Tokyo, Buenos Aires and Paris, and read real message exchanges.
+- [Sexual Citizens: A Landmark Study of Sex, Power, and Assault on Campus](https://www.sociology.cam.ac.uk/sexual-citizens). Jennifer S. Hirsch and Shamus Khan (2020). Shows in students' own accounts why teaching a consent script is not enough.
+- [All About Love: New Visions](https://bookshop.org/p/books/all-about-love-new-visions-bell-hooks/8888106). bell hooks (2000). Gives a definition firm enough to test a relationship against, and applies it to family and friends as well as partners.
+- [A Lover's Discourse: Fragments (Fragments d'un discours amoureux)](https://academic.macmillan.com/academictrade/9780374532314/aloversdiscourse). Roland Barthes (1977). Names the small recurring moments of infatuation, one by one, better than any manual. First published in French.
 
 ### Books: Family communication
 
 - [Ways with Words: Language, Life, and Work in Communities and Classrooms](https://openlibrary.org/works/OL4613450W). Shirley Brice Heath (1983). Long fieldwork that shows how family talk can be rich and still clash with school expectations.
 - [How to Talk So Kids Will Listen and Listen So Kids Will Talk](https://www.simonandschuster.com/books/How-to-Talk-So-Kids-Will-Listen-and-Listen-So-Kids-Will-Talk/Adele-Faber/9781451663884). Adele Faber and Elaine Mazlish (1980). Cartoon before-and-after dialogues make the skills visible at a glance.
 - [The Whole-Brain Child](https://openlibrary.org/works/OL16460807W). Daniel J. Siegel and Tina Payne Bryson (2011). Easy images that help parents stay calm and curious.
+- [Family Lexicon (Lessico famigliare)](https://nyrb.com/products/a_family_lexicon). Natalia Ginzburg (1963). No other book in the collection shows so well how pet phrases and repeated stories create belonging. First published in Italian; it won the Strega Prize.
+- [Parent Effectiveness Training](https://en.wikipedia.org/wiki/Parent_Effectiveness_Training). Thomas Gordon (1970). The main route by which active listening and I-messages reached the public. Many later guides repeat its method.
+- [Fault Lines: Fractured Families and How to Mend Them](https://www.penguinrandomhouse.com/books/595000/fault-lines-by-karl-pillemer-phd/). Karl Pillemer (2020). Draws on a national survey of more than 1,300 people and on interviews with 100 who had reconciled. Few books rest on people who actually did it.
+- [Dinner Talk: Cultural Patterns of Sociability and Socialization in Family Discourse](https://www.routledge.com/Dinner-Talk-Cultural-Patterns-of-Sociability-and-Socialization-in-Family-Discourse/Blum-Kulka/p/book/9780805817768). Shoshana Blum-Kulka (1997). Compares recorded dinners of Israeli, American Israeli and Jewish American families, so differences can be heard and not guessed.
+- [Your Competent Child (Dit kompetente barn)](https://www.publishersweekly.com/9780374527334). Jesper Juul (1995). Separates equal worth from equal power, a distinction English parenting books often blur. First published in Danish and widely read in Germany and Scandinavia.
+- [Listening Is an Act of Love: A Celebration of American Life from the StoryCorps Project](https://www.penguinrandomhouse.com/books/297812/listening-is-an-act-of-love-by-dave-isay/9780143114345). Dave Isay (editor) (2007). About fifty edited conversations between family members, friends and colleagues, from a large public recording project. It works as a model for interviewing a relative.
+- [The Dance of Anger: A Woman's Guide to Changing the Patterns of Intimate Relationships](https://bookshop.org/book/9780062319043). Harriet Lerner (1985). Explains why others push back when one person changes, and how to hold steady without a fight. That warning is missing from most advice on speaking up.
+- [I Only Say This Because I Love You: Talking in Families](https://deborahtannen.com/i-only-say-this-because-i-love-you). Deborah Tannen (2001). Focuses on adult children, siblings and in-laws, whom most family books ignore, and explains disputes from real talk.
+- [Between Parent and Child](https://www.penguinrandomhouse.com/books/60402/between-parent-and-child-revised-and-updated-by-dr-haim-g-ginott-edited-by-dr-alice-ginott-and-dr-h-wallace-goddard/9780609809884). Haim G. Ginott (1965). The direct source of the method in How to Talk So Kids Will Listen. Useful for seeing how old and how consistent this advice is.
+- [What My Mother and I Don't Talk About: Fifteen Writers Break the Silence](https://simonandschuster.co.uk/books/What-My-Mother-and-I-Dont-Talk-About/Michele-Filgate/9781982107352). Michele Filgate (editor) (2019). Fifteen writers approach the same silence from very different positions, including abuse and affection.
 
 ### Books: Workplace and career communication
 
@@ -165,6 +293,12 @@ Every item with its source, grouped by type and then by main domain. Items marke
 
 - [Radical Candor](https://radicalcandor.com/books/). Kim Scott (2017). Names the common failure of kind managers who withhold hard truths.
 - [The Fearless Organization](https://openlibrary.org/works/OL20185510W). Amy C. Edmondson (2018). Written by the researcher most linked with psychological safety in teams.
+- [Leadership Is Language: The Hidden Power of What You Say and What You Don't](https://www.penguin.co.uk/books/311944/leadership-is-language/9780241373668). L. David Marquet (2020). Works at the level of the sentence. It studies the sinking of the SS El Faro to show how talk on a ship's bridge hid doubt.
+- [Dialogue and the Art of Thinking Together](https://www.penguinrandomhouse.com/books/85559/dialogue-by-william-isaacs/). William Isaacs (1999). Extends David Bohm's idea of dialogue into group facilitation, using years of work with companies and communities.
+- [Sensemaking in Organizations](https://us.sagepub.com/en-us/cab/sensemaking-in-organizations/book4988). Karl E. Weick (1995). Explains why a plausible story can matter more than an accurate forecast in a confusing moment. It underlies much later work on crisis communication.
+- [Lincoln at Gettysburg: The Words That Remade America](https://www.simonandschuster.ca/books/Lincoln-at-Gettysburg/Garry-Wills/9781439126455). Garry Wills (1992). Traces one speech to its sources, its rivals on the day and its drafts, showing how much craft lies in plain words.
+- [Surrounded by Idiots (Omgiven av idioter)](https://en.wikipedia.org/wiki/Thomas_Erikson). Thomas Erikson (2014). A widely sold book, and useful mainly as a case study in how appealing personality types are. First published in Swedish.
+- [Leadership on the Line: Staying Alive through the Dangers of Leading](https://www.hks.harvard.edu/publications/leadership-line-staying-alive-through-dangers-leading). Ronald A. Heifetz and Marty Linsky (2002). Prepares leaders for the ways groups silence them: attack, distraction, seduction and sidelining.
 
 ### Books: Persuasion and ethical influence
 
@@ -173,6 +307,12 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [You Have More Influence Than You Think](https://openlibrary.org/works/OL25795906W). Vanessa Bohns (2021). Turns persuasion advice around by asking whether the other person felt free to refuse.
 - [Guiguzi, China's First Treatise on Rhetoric: A Critical Translation and Commentary](https://muse.jhu.edu/book/47768). Attributed to Guiguzi, translated by Hui Wu with commentary by Hui Wu and C. Jan Swearingen (2016). Offers a theory of private persuasion from below, very different from Greek public speech.
 - [How Minds Change: The Surprising Science of Belief, Opinion, and Persuasion](https://www.penguinrandomhouse.com/books/639563/how-minds-change-by-david-mcraney/). David McRaney (2022). Compares several conversational persuasion methods and finds what they share.
+- [Not Born Yesterday: The Science of Who We Trust and What We Believe](https://press.princeton.edu/books/ebook/9780691198842/not-born-yesterday). Hugo Mercier (2020). Turns the usual warning around. The bigger problem is often that people reject good information.
+- [Propaganda: The Formation of Men's Attitudes (Propagandes)](https://en.wikipedia.org/wiki/Propaganda:_The_Formation_of_Men%27s_Attitudes). Jacques Ellul (1962). Describes integration propaganda, the quiet kind that makes people fit in, which most accounts of persuasion miss. First published in French.
+- [The Art of Being Right (Eristische Dialektik)](https://gutenberg.org/cache/epub/10731/pg10731-images.html). Arthur Schopenhauer (1831). A compact list of 38 unfair moves in argument, useful for spotting them. First written in German and published after the author's death.
+- [SPIN Selling](https://books.google.com/books/about/SPIN_Selling.html?id=eOGwcJ4NYncC). Neil Rackham (1988). Based on watching about 35,000 real sales calls, which is rare for a sales book. It found that methods for small sales can hurt large ones.
+- [Cultish: The Language of Fanaticism](https://amandamontell.com/cultish/). Amanda Montell (2021). Compares the language of deadly sects, sales schemes and exercise classes, so readers can hear the same devices at different strengths.
+- [Merchants of Doubt: How a Handful of Scientists Obscured the Truth on Issues from Tobacco Smoke to Global Warming](https://histsci.fas.harvard.edu/publications/merchants-doubt). Naomi Oreskes and Erik M. Conway (2010). Follows one persuasion strategy through documents across tobacco, acid rain, ozone and climate. It shows that doubt can persuade as well as claims do.
 
 ### Books: Negotiation
 
@@ -183,6 +323,10 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [The Promise of Mediation: The Transformative Approach to Conflict](https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0787974838,descCd-reviews.html). Robert A. Baruch Bush and Joseph P. Folger (1994). The main challenge to settlement-first mediation.
 - [The Little Book of Conflict Transformation](https://openlibrary.org/works/OL1933286W). John Paul Lederach (2003). Very short statement by an experienced peacebuilder.
 - [High Conflict: Why We Get Trapped and How We Get Out](https://openlibrary.org/works/OL24229587W). Amanda Ripley (2021). Follows real people who got out of feuds, gangs and politics.
+- [Women Don't Ask: Negotiation and the Gender Divide](https://press.princeton.edu/isbn/9780691089409). Linda Babcock and Sara Laschever (2003). Moved attention from how people bargain to whether they bargain at all, and named the social cost of asking.
+- [The First Move: A Negotiator's Companion](https://www.pon.harvard.edu/shop/the-first-move-a-negotiators-companion). Alain Lempereur and Aurélien Colson (2010). A French method, developed from the authors' Méthode de négociation, that questions American habits of moving quickly to the issue.
+- [No Future Without Forgiveness](https://penguinrandomhouse.com/books/181253/no-future-without-forgiveness-by-desmond-tutu). Desmond Tutu (1999). The chair of the Truth and Reconciliation Commission describes how hearings were run and what it cost people to speak and to listen.
+- [Bargaining for Advantage: Negotiation Strategies for Reasonable People](https://serc.carleton.edu/resources/36440.html). G. Richard Shell (1999). The most balanced general guide. It treats leverage openly, uses research, and tells cooperative people how to protect themselves.
 
 ### Books: High-stakes and difficult conversations
 
@@ -193,12 +337,28 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Mastering Communication with Seriously Ill Patients: Balancing Honesty with Empathy and Hope](https://cambridgeblog.org/2024/02/a-practical-guide-to-discussing-what-matters-most-with-seriously-ill-patients/). Anthony Back, Robert Arnold and James Tulsky (2009). Breaks the hardest talks into small steps with example dialogue. The authors later founded the VitalTalk training group.
 - [Listen: How to Find the Words for Tender Conversations](https://www.williamcollinsbooks.co.uk/products/listen-how-to-find-the-words-for-tender-conversations-kathryn-mannix-9780008435455/). Kathryn Mannix (2021). A palliative care doctor's stories teach tone and pace, which scripts miss.
 - [Being Mortal: Medicine and What Matters in the End](https://openlibrary.org/works/OL17079567W). Atul Gawande (2014). Shows a skilled professional learning to ask instead of listing options.
+- [I Never Thought of It That Way: How to Have Fearlessly Curious Conversations in Dangerously Divided Times](https://www.simonandschuster.co.uk/books/I-Never-Thought-of-It-That-Way/Monica-Guzman/9781637740330). Mónica Guzmán (2022). Written by a liberal journalist about staying close to parents who voted for Donald Trump. It offers more than 30 practical tools.
 
 ### Books: Digital and AI-mediated communication
 
 - [Reclaiming Conversation: The Power of Talk in a Digital Age](https://penguinrandomhouse.com/books/313732/reclaiming-conversation-by-sherry-turkle). Sherry Turkle (2015). Interview-based account of how devices change family and work talk.
 - [Because Internet: Understanding the New Rules of Language](https://openlibrary.org/works/OL20092649W). Gretchen McCulloch (2019). Explains why a full stop in a message can sound cold.
 - [The Media Equation](https://web.stanford.edu/group/cslipublications/cslipublications/site/1575860538.shtml). Byron Reeves and Clifford Nass (1996). Early experimental base for thinking about talk with machines.
+- [Personal Connections in the Digital Age](https://www.microsoft.com/en-us/research/?p=192810). Nancy K. Baym (2010). The clearest single survey of research on relationships carried on through media. It sorts claims by medium and situation, not by whether technology is good or bad.
+- [It's Complicated: The Social Lives of Networked Teens](https://www.degruyterbrill.com/document/doi/10.12987/9780300166439/html?lang=en). danah boyd (2014). Shows how teens manage audiences in public, for example by posting messages that only friends can decode. Built on about eight years of research.
+- [How the World Changed Social Media](https://www.uclpress.co.uk/products/83039). Daniel Miller and co-authors (2016). Sums up nine field studies, each lasting 15 months in a different community. Few other books on social media rest on fieldwork outside the English-speaking world.
+- [The Breakup 2.0: Disconnecting over New Media](https://www.degruyterbrill.com/document/doi/10.7591/9780801458637/html). Ilana Gershon (2010). Introduces media ideologies as a practical tool: ask what a channel means to the other person before you use it.
+- [Computer Power and Human Reason: From Judgment to Calculation](https://en.wikipedia.org/wiki/Computer_Power_and_Human_Reason). Joseph Weizenbaum (1976). The maker of ELIZA describes his alarm when users treated a simple pattern matcher as if it understood them. It is the founding first-hand account of this problem.
+- [Behind Their Screens: What Teens Are Facing (and Adults Are Missing)](https://penguinrandomhouse.com/books/710573/behind-their-screens-by-emily-weinstein-and-carrie-james/). Emily Weinstein and Carrie James (2022). Uses a survey of more than 3,500 teens, and teens' own accounts of the dilemmas, to show where standard adult advice fails.
+- [Migration and New Media: Transnational Families and Polymedia](https://www.routledge.com/Migration-and-New-Media-Transnational-Families-and-Polymedia/Madianou-Miller/p/book/9780415679299). Mirca Madianou and Daniel Miller (2012). Coins polymedia from long fieldwork with Filipino mothers working abroad and the children they left. It includes the children's view, which often differs from the mothers'.
+- [Breaking the Social Media Prism: How to Make Our Platforms Less Polarizing](https://sociology.duke.edu/books/breaking-social-media-prism-how-make-our-platforms-less-polarizing). Chris Bail (2021). Reports field experiments and interviews that question the idea that simply seeing the other side reduces hostility.
+- [Personal, Portable, Pedestrian: Mobile Phones in Japanese Life](https://mitpressbookstore.mit.edu/book/9780262590259). Mizuko Ito, Daisuke Okabe and Misa Matsuda (editors) (2005). Essays by Japanese researchers, mostly written first in Japanese, on mobile messaging before the West had it. It breaks the habit of treating American use as the default.
+- [Alone Together: Why We Expect More from Technology and Less from Each Other](https://www.hachettebookgroup.com/titles/sherry-turkle/alone-together/9780465093656/?lens=basic-books). Sherry Turkle (2011). Its first half, on children and older people with sociable robots, anticipated today's debate about AI companions.
+- [The Ambivalent Internet: Mischief, Oddity, and Antagonism Online](https://datasociety.net/library/the-ambivalent-internet-mischief-oddity-and-antagonism-online/). Whitney Phillips and Ryan M. Milner (2017). Treats memes and pranks as folklore, which explains why a joke can bond one group and wound another.
+- [Digital Body Language: How to Build Trust and Connection, No Matter the Distance](https://mitpressbookstore.mit.edu/book/9781250852625). Erica Dhawan (2021). Turns vague irritation about messages at work into norms a team can name and agree.
+- [The Emoji Code: The Linguistics Behind Smiley Faces and Scaredy Cats](https://us.macmillan.com/tradebooksforcourses/academictrade/9781250129062/theemojicode). Vyvyan Evans (2017). A book-length linguistic account of emoji for general readers, linking them to gesture and intonation.
+- [Love Machines: How Artificial Intelligence Is Transforming Our Relationships](https://blackwells.co.uk/bookshop/product/Love-Machines-by-James-Muldoon/9780571399277). James Muldoon (2026). Reports from users themselves, including young women in China who built AI boyfriends, and does not mock them.
+- [Artificial Intimacy: Who We Become When We Talk to Machines](https://www.hachettebookgroup.com/titles/sherry-turkle/artificial-intimacy/9780316573962/). Sherry Turkle (2026). Follows talk with chatbots across the whole life course and applies five decades of the author's fieldwork to generative AI.
 
 ### Books: Cross-cultural and multilingual communication
 
@@ -210,6 +370,12 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [The Anatomy of Dependence (Amae no kozo)](https://kodansha.us/book/the-anatomy-of-dependence). Takeo Doi (1971). Questions the assumption that healthy adults always state needs directly.
 - [Research Is Ceremony: Indigenous Research Methods](https://openlibrary.org/works/OL13645811W). Shawn Wilson (2008). Written by an Opaskwayak Cree scholar. Reframes asking questions as entering a relationship.
 - [Sand Talk: How Indigenous Thinking Can Save the World](https://openlibrary.org/works/OL20841418W). Tyson Yunkaporta (2019). Links talk, image and place in a form that is itself conversational, by an Aboriginal Australian author.
+- [Indigenous Storywork: Educating the Heart, Mind, Body, and Spirit](https://ubcpress.ca/indigenous-storywork). Jo-ann Archibald (Q'um Q'um Xiiem) (2008). A Stó:lō scholar worked with Elders to set out seven principles for telling and using stories well, including when permission is needed.
+- [Songlines: The Power and Promise](https://thamesandhudson.com.au/products/first-knowledges-songlines). Margo Neale and Lynne Kelly (2020). An Indigenous curator and a non-Indigenous memory researcher write in clearly separate voices, which models how to share a subject.
+- [Aroha: Māori Wisdom for a Contented Life Lived in Harmony with Our Planet](https://www.penguin.co.nz/books/aroha-9780143775225). Hinemoa Elder (2020). A Māori psychiatrist explains the sayings through work and family life, and keeps the Māori text first.
+- [Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge and the Teachings of Plants](https://www.sciencefriday.com/articles/braiding-sweetgrass-excerpt/). Robin Wall Kimmerer (2013). A Potawatomi botanist describes learning Potawatomi as an adult and finding that its grammar treats many things as living beings.
+- [Decolonising the Mind: The Politics of Language in African Literature](https://en.wikipedia.org/wiki/Decolonising_the_Mind). Ngũgĩ wa Thiong'o (1986). The author explains the decision to stop writing fiction in English. It makes language choice a question of power, which most intercultural guides avoid.
+- [In Other Words (In altre parole)](https://penguinrandomhouse.com/books/251467/in-other-words-by-jhumpa-lahiri/9780399566219). Jhumpa Lahiri, translated by Ann Goldstein (2015). A celebrated writer in English gives up mastery and records what it feels like to be a beginner. Written and first published in Italian.
 
 ### Books: Learning
 
@@ -219,13 +385,43 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Unmasking Autism](https://www.penguinrandomhouse.com/books/688819/unmasking-autism-by-devon-price-phd/). Devon Price (2022). Shows why training people to act typical can do harm.
 - [Peak: Secrets from the New Science of Expertise](https://openlibrary.org/works/OL21817078W). Anders Ericsson and Robert Pool (2016). Gives a test for any communication exercise: is there a target, feedback and repetition?
 - [Games for Actors and Non-Actors](https://routledge.com/product/isbn/9780367203542). Augusto Boal (1992). Lets a group replay a conflict and try different moves, a strong model for role play.
+- [Life on Delay: Making Peace with a Stutter](https://penguinrandomhouse.com/books/670021/life-on-delay-by-john-hendrickson). John Hendrickson (2023). A journalist who stutters reports on his own life and interviews people from his past, including the brother who bullied him, alongside therapists and other people who stutter.
+- [Stutterer Interrupted: The Comedian Who Almost Didn't Happen](https://www.simonandschuster.com/books/Stutterer-Interrupted/Nina-G/9781631526428). Nina G (2019). A working stand-up comic who stutters and has dyslexia explains which responses from listeners help and which insult. It joins disability rights with stagecraft.
+- [Authoring Autism: On Rhetoric and Neurological Queerness](https://www.dukeupress.edu/authoring-autism). M. Remi Yergeau (2018). An autistic scholar of rhetoric turns the tools of rhetoric on autism research. It questions what counts as communicating at all.
+- [Loud Hands: Autistic People, Speaking](https://catalog.nypl.org/search/i9781938800023). Autistic Self Advocacy Network, project led by Julia Bascom (2012). An early anthology by autistic writers that mixes history, argument and personal testimony. It set the tone for much later autistic writing.
+- [Deaf in America: Voices from a Culture](https://cdhh.idaho.gov/library/book/deaf-in-america/). Carol Padden and Tom Humphries (1988). Two Deaf scholars explain the culture from inside, through its stories, jokes and everyday talk. A pioneering work of Deaf Studies.
+- [The Cry of the Gull (Le Cri de la mouette)](https://www.schweitzer-online.de/en/buch/Laborit/Cry-Gull/9781563680861/A15299688/). Emmanuelle Laborit (1994). A memoir by a deaf French actor who was the first deaf performer to win a Molière award. It shows the moment language arrives and what came before. First published in French.
+- [Deaf Gain: Raising the Stakes for Human Diversity](https://blogs.bmj.com/medical-humanities/2016/04/08/the-reading-room-deaf-gain/). H-Dirksen L. Bauman and Joseph J. Murray (editors) (2014). Gathers evidence from linguistics, psychology, art and design on what hearing people can learn from Deaf communication.
+- [Sounds Like Home: Growing Up Black and Deaf in the South](https://gupress.gallaudet.edu/Books/S/Sounds-Like-Home). Mary Herring Wright (1999). A rare first-hand account of Black Deaf life in North Carolina from the 1920s to the 1940s. The author later took part in research on Black ASL.
+- [Quiet: The Power of Introverts in a World That Can't Stop Talking](https://www.penguinrandomhouse.com/books/22821). Susan Cain (2012). Changed how the public talks about introversion. Most later books for quiet people repeat it.
+- [Make It Stick: The Science of Successful Learning](https://source.washu.edu/2014/04/science-of-learning-book-offers-tips-to-make-it-stick/). Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel (2014). The clearest account of memory research for people designing practice. Two of its authors did much of the research.
+- [The Reason I Jump](https://en.wikipedia.org/wiki/The_Reason_I_Jump). Naoki Higashida, translated by KA Yoshida and David Mitchell (2007). Useful as a case study in how strongly people want a hidden voice to be found, and in how to weigh claims about assisted communication.
+- [Social Skills for Teenagers with Developmental and Autism Spectrum Disorders: The PEERS Treatment Manual](https://www.routledge.com/Social-Skills-for-Teenagers-with-Developmental-and-Autism-Spectrum-Disorders/Laugeson-Frankel/p/book/9780415872034). Elizabeth A. Laugeson and Fred Frankel (2010). The manual behind one of the more researched social skills programmes for teenagers. It specifies each session in full.
+- [How to Be Yourself: Quiet Your Inner Critic and Rise Above Social Anxiety](https://academic.macmillan.com/academictrade/9781250122223/howtobeyourself). Ellen Hendriksen (2018). A clinical psychologist turns the standard treatment for social anxiety into readable steps, and draws on her own experience of it.
+- [Haben: The Deafblind Woman Who Conquered Harvard Law](https://habengirma.com/book/). Haben Girma (2019). Shows in detail how a Deafblind person joins a party, a class or a conversation, using typed text and braille.
 
 ## Studies
+
+### Studies: Foundations
+
+- [Conceptual Pacts and Lexical Choice in Conversation](https://www.cs.columbia.edu/~julia/papers/brennan96.pdf). Susan E. Brennan, Herbert H. Clark (1996). Partners formed temporary agreements about how to see and name an object, and kept using those terms with each other.
+- [Taking Perspective in Conversation: The Role of Mutual Knowledge in Comprehension](https://www.coli.uni-saarland.de/~masta/WS13/Keysar_etal_00.pdf). Boaz Keysar and others (2000). Listeners at first considered objects that only they could see, then corrected themselves using shared knowledge.
+- [The closeness-communication bias: Increased egocentrism among friends versus strangers](https://faculty.wharton.upenn.edu/wp-content/uploads/2015/02/2.-Savitsky-Comm-Bias.pdf). Kenneth Savitsky and others (2011). People following a friend's directions made more self-centred errors than those following a stranger's. People also overestimated how well friends and spouses understood ambiguous phrases.
+- [Quality Conversation Can Increase Daily Well-Being](https://news.ku.edu/news/article/2023/02/01/just-one-quality-conversation-friend-boosts-daily-well-being-0). Hall, Jeffrey A. and others (2023). People assigned to one of seven friendly communication acts reported better well-being that evening than controls. Which act they used mattered little.
+- [Different languages, similar encoding efficiency: Comparable information rates across the human communicative niche](https://pmc.ncbi.nlm.nih.gov/articles/PMC6984970). Christophe Coupé and others (2019). Languages with more information per syllable were spoken more slowly, so all sat near a similar information rate.
+- [Speakers' overestimation of their effectiveness](https://pubmed.ncbi.nlm.nih.gov/12009039/). Boaz Keysar, Anne S. Henly (2002). Speakers of ambiguous sentences tended to think they had been understood when they had not. Informed overhearers did not share this bias.
+- [The extreme illusion of understanding](https://mdl.uchicago.edu/research/lau-2022-the-extreme-illusion-of-understanding). Becky Ka Ying Lau and others (2022). Speakers and listeners both overestimated understanding, even when they shared no language.
+- [Speaker–listener neural coupling underlies successful communication](https://pmc.ncbi.nlm.nih.gov/articles/PMC2922522). Greg J. Stephens, Lauren J. Silbert, Uri Hasson (2010). A listener's brain activity tracked the speaker's during an unrehearsed story. Closer tracking went with better understanding.
+- [Are women really (not) more talkative than men? A registered report of binary gender similarities/differences in daily word use](https://experts.arizona.edu/en/publications/are-women-really-not-more-talkative-than-men-a-registered-report-/). Colin A. Tidwell, Matthias R. Mehl, et al. (2025). Women averaged about 1,000 more words a day, with huge differences between individuals. The gap was clear only in early and middle adulthood.
+- [The CANDOR corpus: Insights from a large multimodal dataset of naturalistic conversation](https://pmc.ncbi.nlm.nih.gov/articles/PMC10065445). Andrew Reece, Gus Cooney, et al. (2023). Provides about seven million words of unscripted talk with audio, video and follow-up surveys from the speakers.
+- [Listeners as Co-Narrators](https://www.responsebasedpractice.com/wp-content/uploads/2020/04/Listeners-as-Co-Narrators.pdf). Janet B. Bavelas, Linda Coates, Trudy Johnson (2000). When listeners were distracted they gave fewer specific reactions, and speakers told their stories less well, most of all at the ending.
 
 ### Studies: Language
 
 - [Divergence in Dialogue](https://pmc.ncbi.nlm.nih.gov/articles/PMC4053332). Patrick G. T. Healey, Matthew Purver, Christine Howes (2014). People repeated each other's sentence structures less often than chance would predict. The authors conclude that speakers systematically diverge in structure.
 - [Language Style Matching Predicts Relationship Initiation and Stability](https://pubmed.ncbi.nlm.nih.gov/21149854/). Molly E. Ireland and others (2011). Pairs with more similar function-word use were more likely to want contact again. Couples with more similar messages were more likely to be together three months later.
+- [A Link Between Local Enrichment and Scalar Diversity](https://www.frontiersin.org/article/10.3389/fpsyg.2018.02092). Chao Sun, Ye Tian, Richard Breheny (2018). Rates of implied meaning again varied widely across 43 word scales, and the ranking matched earlier work by van Tiel and colleagues. The authors trace part of the variation to local pragmatic processes.
+- [Some utterances are underinformative: The onset and time course of scalar inferences](https://orca.cardiff.ac.uk/id/eprint/3267/). Lewis Bott, Ira A. Noveck (2004). People who read 'some' as 'some but not all' took the longest to respond, which suggests the unstated meaning is worked out and not automatic.
 
 ### Studies: Social cognition and perception
 
@@ -237,6 +433,9 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Thin slices of expressive behavior as predictors of interpersonal consequences: A meta-analysis](https://typeset.io/pdf/thin-slices-of-expressive-behavior-as-predictors-of-3cie3zu256.pdf). Ambady, N., Rosenthal, R. (1992). Brief observations predicted outcomes moderately well on average. Clips under 30 seconds did about as well as clips of four to five minutes.
 - [First Impressions: Making Up Your Mind After a 100-Ms Exposure to a Face](https://pubmed.ncbi.nlm.nih.gov/16866745/). Willis, J., Todorov, A. (2006). Judgements after a tenth of a second matched closely those made with no time limit. More time mainly raised confidence.
 - [A Model of (Often Mixed) Stereotype Content: Competence and Warmth Respectively Follow From Perceived Status and Competition](https://collaborate.princeton.edu/en/publications/a-model-of-often-mixed-stereotype-content-competence-and-warmth-r-3/). Fiske, S. T. and others (2002). Views of groups sorted along warmth and competence, often high on one and low on the other. Perceived status went with competence, and perceived competition with low warmth.
+- [The Actor-Observer Asymmetry in Attribution: A (Surprising) Meta-Analysis](https://doi.org/10.1037/0033-2909.132.6.895). Bertram F. Malle (2006). Across 173 published studies the average asymmetry was close to zero. It appeared only under certain conditions, such as hypothetical events or unusual actors.
+- [Many Labs 2: Investigating Variation in Replicability Across Samples and Settings](https://journals.sagepub.com/doi/10.1177/2515245918810225). Richard A. Klein, and colleagues (2018). Fourteen of 28 findings replicated. Correspondence bias, tested through a study of cultural variation, was among those that did.
+- [Reconsidering the 'bias' in 'the correspondence bias'](https://www.mit.edu/~k2smith/publication/correspondence_bias). Drew E. Walker, Kevin A. Smith, Edward Vul (2022). The judgements usually called errors can fit unbiased reasoning under uncertainty about how strong the situation was. The error label came from comparing people with a questionable standard.
 
 ### Studies: Listening
 
@@ -244,6 +443,8 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Listening to Understand: The Role of High-Quality Listening on Speakers' Attitude Depolarization During Disagreements](https://pubmed.ncbi.nlm.nih.gov/37917499/). Guy Itzchakov and others (2024). Speakers who received high-quality listening felt a more positive connection with the listener and reflected with less defensiveness. That went with less polarised attitudes.
 - [Conveying and Detecting Listening During Live Conversation](https://www.hks.harvard.edu/publications/conveying-and-detecting-listening-during-live-conversation). Hanne K. Collins and others (2024). Minds wandered often, and listeners could change their attention when asked. Speakers and outside observers mostly failed to detect it and assumed they were being heard.
 - [How to foster perceived partner responsiveness: High-quality listening is key](https://centaur.reading.ac.uk/id/eprint/102361). Guy Itzchakov, Harry T. Reis, Netta Weinstein (2022). Listening and responsiveness are separate but overlapping ideas. Both involve understanding, positive regard and care, and the authors propose that each strengthens the other over time.
+- [Active Listening in Peer Interviews: The Influence of Message Paraphrasing on Perceptions of Listening Skill](https://stars.library.ucf.edu/scopus2010/1477). Harry Weger, Gina R. Castle, Melissa C. Emmett (2010). Paraphrasing made the listener more likeable than a simple acknowledgement did. It did not raise satisfaction or the sense of being understood.
+- [The Relative Effectiveness of Active Listening in Initial Interactions](https://reachfamilies.umn.edu/sites/default/files/prtw/2021-09/Weger_2014__2021091010606.pdf). Harry Weger Jr. and others (2014). People felt more understood after active listening than after advice or simple acknowledgement. Active listening and advice did equally well on satisfaction and liking.
 
 ### Studies: Conversation craft
 
@@ -254,6 +455,7 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Universal Principles in the Repair of Communication Problems](https://pmc.ncbi.nlm.nih.gov/articles/PMC4573759). Mark Dingemanse and others (2015). Every language had the same three types of prompt for repair, from an open request to a specific check. People tended to use the most specific type they could, which saves effort for the other person.
 - [Fast response times signal social connection in conversation](https://pmc.ncbi.nlm.nih.gov/articles/PMC8794835). Emma M. Templeton and others (2022). Shorter gaps between turns went with stronger feelings of connection for strangers and for friends. Listeners rated the same talk as more connected when the gaps were edited to be shorter.
 - [Hello, stranger? Pleasant conversations are preceded by concerns about starting one](https://pubmed.ncbi.nlm.nih.gov/34618536/). Juliana Schroeder, Donald Lyons, Nicholas Epley (2022). Commuters assigned to talk had a more positive journey and learned more than those assigned to solitude or their usual routine. Worry about how to start the talk was a main barrier.
+- [Keep Talking: (Mis)Understanding the Hedonic Trajectory of Conversation](https://supp.apa.org/psycarticles/supplemental/pspi0000379/pspi0000379_supp.html). Michael Kardas, Juliana Schroeder, Ed O'Brien (2021). People expected enjoyment to fall faster than it did, partly because they underestimated how much they would find to say.
 
 ### Studies: Questions and curiosity
 
@@ -265,11 +467,19 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Talking with strangers is surprisingly informative](https://pmc.ncbi.nlm.nih.gov/articles/PMC9407669). Stav Atir, Kristina A. Wald, Nicholas Epley (2022). People expected to learn less than they later said they had learned. The gap shrank when the outcome was easier to predict, such as with a close friend.
 - [The Role of Wait Time in Higher Cognitive Level Learning](https://bibbase.org/network/publication/tobin-theroleofwaittimeinhighercognitivelevellearning-1987). Tobin, K. (1987). When the average pause passed about three seconds, both classroom talk and achievement changed for the better. Longer pauses give both sides time to think.
 - [The (better than expected) consequences of asking sensitive questions](https://ideas.repec.org/a/eee/jobhdp/v162y2021icp136-154.html). Hart, E., VanEpps, E. M., Schweitzer, M. E. (2021). Askers expected sensitive questions to hurt how they were seen and the relationship more than they did. Many held back as a result and missed useful information.
+- [Boomerasking: Answering Your Own Questions](https://www.bps.org.uk/research-digest/improve-your-conversation-skills-ditch-boomerasking). Alison Wood Brooks, Michael Yeomans (2025). People who asked a question and then turned to their own answer were liked less.
 
 ### Studies: Topics and being interesting
 
 - ["Eavesdropping on Happiness" Revisited: A Pooled, Multisample Replication of the Association Between Life Satisfaction and Observed Daily Conversation Quantity and Quality](https://pmc.ncbi.nlm.nih.gov/articles/PMC6139582/). Anne Milek and others (2018). Life satisfaction was linked to more time talking, less time alone and more substantive conversation. The claimed harm of small talk did not replicate.
 - [Human Conversational Behavior](https://link.springer.com/doi/10.1007/bf02912493). R. I. M. Dunbar, Anna Marriott, N. D. C. Duncan (1997). Social and personal topics took up about two thirds of talking time. The authors read this as support for the idea that talk evolved partly to maintain bonds.
+- [Conversations About Boring Topics Are More Interesting Than We Think](https://gwern.net/doc/psychology/cognitive-bias/illusion-of-depth/2026-trinh.pdf). Elizabeth Trinh, Nicole Thio, Nadav Klein (2026). People enjoyed conversations on topics they had called boring more than they predicted, even when both partners found the topic boring.
+- [Boring People: Stereotype Characteristics, Interpersonal Attributions, and Social Reactions](https://pubmed.ncbi.nlm.nih.gov/35257607). Wijnand A. P. van Tilburg, Eric R. Igou, Mehr Panjwani (2023). People tied boredom to certain jobs, hobbies and traits such as lacking humour or being negative. Those described that way were seen as less warm and competent, and were avoided.
+- [Boredom in Interpersonal Encounters: Antecedents and Social Implications](https://scholars.duke.edu/individual/pub676979). Mark R. Leary and others (1986). Self-centred and banal behaviour was judged most boring. Boring speakers disclosed and informed less, and used proportionally more questions and acknowledgements.
+- [When curiosity breeds intimacy: taking advantage of intimacy opportunities and transforming boring conversations](https://pubmed.ncbi.nlm.nih.gov/22092143/). Todd B. Kashdan and others (2011). Curious people felt close after both small talk and intimate talk. Less curious people needed the intimate task.
+- [What Is Interesting? Exploring the Appraisal Structure of Interest](https://typeset.io/pdf/what-is-interesting-exploring-the-appraisal-structure-of-cikvc5rpg1.pdf). Paul J. Silvia (2005). Interest rose when something seemed new or complex and people also felt able to understand it.
+- [Office Chit-Chat as a Social Ritual: The Uplifting Yet Distracting Effects of Daily Small Talk at Work](https://ore.exeter.ac.uk/repository/handle/10871/123633). Jessica R. Methot and others (2021). On days with more small talk people felt better and helped more. They also found it harder to focus.
+- [The Management of Topics in Ordinary Conversation](https://etheses.whiterose.ac.uk/26984). Yuening Yang (2019). People treat topic as something to manage together, in orderly ways. The thesis describes separate starts, gradual shifts and shifts triggered by something just said.
 
 ### Studies: Self-disclosure
 
@@ -282,6 +492,8 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Intimacy as an Interpersonal Process: The Importance of Self-Disclosure, Partner Disclosure, and Perceived Partner Responsiveness in Interpersonal Exchanges](https://pubmed.ncbi.nlm.nih.gov/9599440/). Jean-Philippe Laurenceau, Lisa Feldman Barrett, Paula R. Pietromonaco (1998). Intimacy was highest when both people disclosed. Feeling that the partner was responsive carried part of the effect, and disclosing feelings mattered more than disclosing facts.
 - [Why a Simple Act of Kindness Is Not as Simple as It Seems: Underestimating the Positive Impact of Our Compliments on Others](https://ecommons.cornell.edu/entities/publication/0698c45d-1d7b-474b-87d5-ed8c784e6172). Erica J. Boothby, Vanessa K. Bohns (2021). Givers underestimated how good a compliment made the other person feel. They also overestimated how bothered or uncomfortable the person would be.
 - [Insufficiently complimentary?: Underestimating the positive impact of compliments creates a barrier to expressing them](https://www.psychologytoday.com/za/blog/ulterior-motives/202110/you-probably-don-t-compliment-other-people-often-enough). Xuan Zhao, Nicholas Epley (2021). People expected their compliments to do less good than they did. Recipients cared about the warmth, while givers worried about the phrasing.
+- [Merged Minds: Generalized Shared Reality in Dyadic Relationships](https://blogs.cuit.columbia.edu/mayarossignacmilon/files/2020/07/Rossignac-Milon.JPSP_.2020.pdf). Maya Rossignac-Milon and others (2020). Across nine studies, shared reality went with closeness. When it was threatened, couples high in it did things to restore it, such as mentioning inside jokes and shared memories.
+- [Liking for the norm-breaker in self-disclosure](https://scilit.com/publications/d2ec0ccc36999621b70cbd94b68e1644). Alan L. Chaikin, Valerian J. Derlega (1974). Intimate disclosure face to face led to lower liking in this study, unlike the average result in later pooled work.
 
 ### Studies: Emotional intelligence and support
 
@@ -296,11 +508,26 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Testing an Integrated Model of Advice Giving in Supportive Interactions](https://docs.lib.purdue.edu/dissertations/AAI3263571). Bo Feng (2009). Advice was judged better when it came after emotional support and problem inquiry. Advice given out of that order was judged worse.
 - [Undervaluing Gratitude: Expressers Misunderstand the Consequences of Showing Appreciation](https://www.psychologicalscience.org/publications/observer/obsonline/people-underestimate-the-power-of-saying-thanks.html). Amit Kumar, Nicholas Epley (2018). Writers underestimated how surprised and pleased recipients would be, and overestimated how awkward they would feel. Worry about wording was a main barrier.
 - [Co-Rumination in the Friendships of Girls and Boys](https://pubmed.ncbi.nlm.nih.gov/12487497/). Rose, A. J. (2002). Girls did this more than boys. It went with closer friendships and also with more anxious and low mood.
+- [Emotion Naming Impedes Both Cognitive Reappraisal and Mindful Acceptance Strategies of Emotion Regulation](https://link.springer.com/article/10.1007/s42761-021-00036-y). Erik C. Nook, Ajay B. Satpute, Kevin N. Ochsner (2021). Naming the emotion first made it harder to ease through rethinking or acceptance. The authors suggest that a name can fix the feeling in place.
+- [Social support and psychological adjustment: A quantitative synthesis of 60 meta-analyses](https://pubmed.ncbi.nlm.nih.gov/38695783/). Ethan Zell, Christy A. Stockus (2025). Support had a steady, modest link with well-being. Feeling supported mattered more than support actually received.
+- [Too Reluctant to Reach Out: Receiving Social Support Is More Positive Than Expressers Expect](https://www.psychologicalscience.org/journals/psychological-science/09567976221082942/). Dungan, J. A., Munguia Gomez, D. M., Epley, N. (2022). People offering support expected it to be more awkward and less welcome than it was. They focused on finding the right words, while recipients noticed warmth.
 
 ### Studies: Social intelligence and groups
 
 - [Who Gossips and How in Everyday Life?](https://journals.sagepub.com/doi/10.1177/1948550619837000). Megan L. Robbins, Alexander Karan (2019). Nearly everyone talked about people who were not there. Most of it was neutral social information, not attack.
 - [The liking gap in groups and teams](https://ideas.repec.org/a/eee/jobhdp/v162y2021icp109-122.html). Adam M. Mastroianni and others (2021). People in groups and teams also underestimated how much others liked them. A larger gap went with poorer signs of team functioning and was biggest among peers.
+- [An Interactional Model of Children's Entry into Peer Groups](https://doi.org/10.1111/j.1467-8624.1981.tb03140.x). Martha Putallaz, John M. Gottman (1981). Unpopular children were more likely to disagree, talk about themselves or try to redirect the group, and were more often ignored or turned away.
+- [Children's Naturalistic Entry Behavior and Sociometric Status: A Developmental Perspective](https://scholars.duke.edu/individual/pub657937). Martha Putallaz, Aviva Wasserman (1989). Low-status children made more passive bids, kept interaction going for less time, and were accepted less and ignored more.
+- [Quantifying collective intelligence in human groups](https://pmc.ncbi.nlm.nih.gov/articles/PMC8166150). Christoph Riedl and others (2021). The authors found support for a general group factor. How the group worked together predicted it best, ahead of individual skill and group make-up.
+- [Smart groups of smart people: Evidence for IQ as the origin of collective intelligence in the performance of human groups](https://www.Gwern.net/doc/iq/2016-bates.pdf). Timothy C. Bates, Shivani Gupta (2017). The predictions that groups do better with more women and more even turn-taking were not supported. Individual ability explained most of the differences.
+- [g versus c: comparing individual and collective intelligence across two meta-analyses](https://link.springer.com/10.1186/s41235-021-00285-2). Luke I. Rowe, John Hattie, Robert Hester (2021). The group factor had a moderate link with group task performance, but most studies did not account for members' own ability. The authors advise against adopting the group factor until more evidence exists.
+- [Evidence for a Collective Intelligence Factor in the Performance of Human Groups](https://pubmed.ncbi.nlm.nih.gov/20929725/). Anita Williams Woolley and others (2010). A general group factor emerged that was only weakly tied to members' own ability. Groups dominated by one speaker did worse.
+
+### Studies: First impressions
+
+- [Excessive Reassurance Seeking, Depression, and Interpersonal Rejection: A Meta-Analytic Review](https://pubmed.ncbi.nlm.nih.gov/19025224/). Lisa R. Starr, Joanne Davila (2008). Reassurance-seeking had a moderate link with depression and a small one with rejection by others.
+- [Forming Impressions of Personality: A Replication and Review of Asch's (1946) Evidence for a Primacy-of-Warmth Effect in Impression Formation](https://econtent.hogrefe.com/doi/full/10.1027/1864-9335/a000179). Sanne Nauts and others (2014). No general priority for warmth was found. Its weight depended on context, and competence mattered at least as much.
+- [Paying to Belong: When Does Rejection Trigger Ingratiation?](https://rascl.studentorg.berkeley.edu/assets/files/romero-canyas_etal_2010.pdf). Rainer Romero-Canyas, and colleagues (2010). Rejection led people who fear rejection to ingratiate themselves, when the situation mattered to their sense of self.
 
 ### Studies: Nonverbal communication
 
@@ -322,6 +549,34 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Voice pitch predicts electability, but does not signal leadership ability](https://scholarship.miami.edu/esploro/outputs/journalArticle/Voice-pitch-predicts-electability-but-does/991031577993902976). Klofstad, C. A., Anderson, R. C. (2018). Lower-pitched voices drew more support. Pitch had no relation to measured leadership ability.
 - [Does it hurt to say um?](https://link.springer.com/article/10.1007/BF02175503). Christenfeld, N. (1995). Listeners assumed that ums came from nerves or poor preparation, though ums did not track either. In edited tapes, ums made a better impression than silent gaps, and having no pauses did best.
 - [Using uh and um in spontaneous speaking](https://gwern.net/doc/psychology/linguistics/2002-clark-2.pdf). Clark, H. H., Fox Tree, J. E. (2002). The authors argue that both work like words. Uh announces a short delay and um a longer one.
+- [Instructor enthusiasm in online lectures: how vocal enthusiasm impacts student engagement, learning, and memory](https://frontiersin.org/articles/10.3389/feduc.2024.1339815/full). Jeremy Marty-Dugas and others (2024). Students were more engaged when the voice was enthusiastic, in both studies. Quiz scores did not differ.
+- [Listening to the sound of silence: disfluent silent pauses in speech have consequences for listeners](https://dspace.stir.ac.uk/handle/1893/7438?mode=full). Lucy J. MacGregor, Martin Corley, David I. Donaldson (2010). Silent pauses changed how the next words were processed, and words after a pause were more likely to be recognised later.
+- [The effect of pause location on perceived fluency](https://resolve.cambridge.org/core/journals/applied-psycholinguistics/article/abs/effect-of-pause-location-on-perceived-fluency/D8EF194FCD2C5FBF0D6BA49EF6F0624E). Jimin Kahng (2018). Where pauses fell affected how fluent speakers sounded. Pauses inside clauses were heard as less fluent.
+- [How the voice persuades](https://pubmed.ncbi.nlm.nih.gov/31192632/). Alex B. Van Zant, Jonah Berger (2020). Voice-based attempts worked because speakers sounded more confident without sounding less sincere. They were louder and varied their volume more.
+- [Interventions for preventing voice disorders in adults](https://www.cochrane.org/evidence/CD006372_interventions-preventing-voice-disorders-adults). Ruotsalainen et al. (2007). No evidence that direct training, indirect training, or both together improved self-reported vocal function compared with no intervention.
+- [A meta-analysis of outcomes of hydration intervention on phonation threshold pressure](https://pubmed.ncbi.nlm.nih.gov/20359862/). Ciara Leydon and others (2010). Hydration tended to reduce phonation threshold pressure, but the pooled effect was not significant and varied widely between studies.
+- [The Effect of Hydration on Voice Quality in Adults: A Systematic Review](https://pubmed.ncbi.nlm.nih.gov/29122414/). Alves et al. (2019). The authors judge systemic hydration an easy, low-cost way to support voice quality and favour including it in vocal hygiene advice.
+- [Effects of Vocal Function Exercises: A Systematic Review](https://apps.asha.org/EvidenceMaps/Articles/ArticleSummary/df36e7dd-daec-4771-87a8-d2ac31a98d72). Angadi et al. (2019). Most included studies showed medium to large effects on some voice measure. Better compliance went with larger improvement.
+- [The Maximum Phonation Time As Marker for Voice Treatment Efficacy: A Network Meta-Analysis](https://apps.asha.org/EvidenceMaps/Articles/ArticleSummary/9404def8-60c3-ed11-8145-005056834e2b). Barsties v. Latoszek et al. (2023). Vocal function exercises were the only intervention with a significant gain in maximum phonation time.
+- [Effects of warm-up exercises on self-assessed vocal effort](https://informahealthcare.com/doi/full/10.1080/14015439.2022.2075459). Whitling and others (2023). Rated vocal effort went up after warm-up in both groups, whether they read aloud or did semi-occluded exercises. It returned to baseline after five minutes of silence.
+- [Semioccluded Vocal Tract Exercises Improve Self-Perceived Voice Quality in Healthy Actors](https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_2444385000). Valentina Di Natale and others (2022). Actors felt more comfort, quality and power after the warm-up. Objective evidence of change was missing.
+- [Restoration Strategies Following Short-Term Vocal Exertion in Healthy Young Adults](https://pubs.asha.org/doi/10.1044/2021_JSLHR-20-00713). Fujiki, Huber, Sivasankar (2021). Exertion raised vocal effort and phonation pressure. Ten minutes of rest or of straw phonation both partly reversed this, and only straw phonation protected breathing patterns in the next exertion.
+- [Does forced whisper have an impact on voice parameters?](https://pmc.ncbi.nlm.nih.gov/articles/PMC11393054/). Echternach and others (2024). Forced whispering for ten minutes caused only small changes in vocal function.
+- [Laryngeal hyperfunction during whispering: reality or myth?](https://pubmed.ncbi.nlm.nih.gov/16503476/). Rubin et al. (2006). Whispering increased constriction above the vocal folds in 69%, made no difference in 18%, and reduced it in 13%.
+- [Voice amplification versus vocal hygiene instruction for teachers with voice disorders: a treatment outcomes study](https://pubs.asha.org/doi/10.1044/1092-4388(2002/050)). Nelson Roy and others (2002). Only the amplifier group improved on voice handicap, self-rated severity and two acoustic measures. Untreated teachers got worse.
+- [Preliminary Data on Prevention and Treatment of Voice Problems in Student Teachers](https://dc.etsu.edu/etsu-works/1763). Nanjundeswaran and others (2012). Tailored hygiene seemed enough to stop healthy trainees worsening over the first weeks of teaching. Those with existing problems may need voice training as well.
+- [The Risk Factors Related to Voice Disorder in Teachers: A Systematic Review and Meta-Analysis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6801660/). Byeon (2019). Linked factors included gender, upper airway problems, caffeine, speaking loudly, more classes per week and having considered or taken resignation over voice trouble.
+- [Voice pitch: a window into the communication of social power](https://doi.org/10.1016/j.copsyc.2019.07.028). Toe Aung, David Puts (2020). Lower pitch affects judgements of dominance and leadership more than it reflects real traits. Links to strength and testosterone are modest.
+- [Effects of Voice Pitch on Social Perceptions Vary With Relational Mobility and Homicide Rate](https://strathprints.strath.ac.uk/88872). Toe Aung, David Puts, et al. (2024). Lower male pitch raised men's ratings of formidability and prestige and women's ratings of attractiveness. Strength of the effects differed with local homicide rate and relational mobility.
+- [How Do You Say 'Hello'? Personality Impressions from Brief Novel Voices](https://ideas.repec.org/a/plo/pone00/0090779.html). McAleer, Todorov, Belin (2014). Listeners largely agreed about a speaker from a single hello. Ratings fell mainly along two dimensions.
+- [Listeners' perceptions of the certainty and honesty of a speaker are associated with a common prosodic signature](https://www.nature.com/articles/s41467-020-20649-4). Goupil and others (2021). Falling pitch at the end, a loudness emphasis and faster speech made words sound both more certain and more honest. Judgements were similar across French, English and Spanish listeners.
+- [Vocal speed and processing of persuasive messages: Curvilinear processing effects](https://link.springer.com/article/10.1007/s10919-024-00477-6). Joshua J. Guyer and others (2025). Going from slow to moderate speed raised perceived confidence and message processing. The gain then levelled off or reversed as speech became faster.
+- [Speed of Speech and Persuasion: Evidence for Multiple Effects](https://cir.nii.ac.jp/crid/1363670321183928320). Stephen M. Smith, David R. Shaffer (1995). Fast speech (220 words per minute, against 180) made listeners less sensitive to whether arguments were strong or weak. It raised persuasion through credibility only for moderately involved listeners.
+- [The Perception of Fluency in Native and Nonnative Speech](https://hrbosker.github.io/publication/bosker-etal-2014-ll). Bosker and others (2014). Changing pauses or speed altered fluency ratings in a comparable way for native and non-native speakers.
+- [Vocal Fry May Undermine the Success of Young Women in the Labor Market](https://pmc.ncbi.nlm.nih.gov/articles/PMC4037169). Rindy C. Anderson and others (2014). Voices with fry were rated less competent, educated, trustworthy and hireable. The penalty was larger for women.
+- [Uptalk interpretation as a function of listening experience](https://mpi.nl/publications/item_3231622). Asano et al. (2020). Only native Australian English listeners used pitch contrasts reliably to separate rising statements from questions.
+- [Behavioral Expression of Job Interview Anxiety](https://link.springer.com/doi/10.1007/s10869-015-9403-z). Feiler, Powell (2016). Slower speech was the one coded cue that matched both candidates' and interviewers' ratings of anxiety. Low assertiveness mattered more than small nervous habits.
+- [Cross-Cultural Emotion Recognition and In-Group Advantage in Vocal Expression: A Meta-Analysis](https://profiles.wustl.edu/en/publications/cross-cultural-emotion-recognition-and-in-group-advantage-in-voca/). Laukka, Elfenbein (2021). Accuracy was better within cultures than across them. It fell as cultural distance grew.
 
 ### Studies: Storytelling
 
@@ -329,11 +584,65 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [The Extended Transportation-Imagery Model: A Meta-Analysis of the Antecedents and Consequences of Consumers' Narrative Transportation](https://openaccess.city.ac.uk/id/eprint/6755/). Tom van Laer and others (2014). Absorption depended on features of the story, such as characters and plot, and of the listener, such as familiarity. More absorption went with stronger feelings and more story-consistent attitudes.
 - [A good story: Men's storytelling ability affects their attractiveness and perceived status](https://bps.org.uk/research-digest/men-who-can-tell-good-story-are-seen-more-attractive-and-higher-status). John K. Donahue, Melanie C. Green (2016). Women rated men described or shown as good storytellers as better long-term partners, partly because they seemed higher in status. There was no effect for short-term interest or for men rating women.
 - [The Novelty Penalty: Why Do People Like Talking About New Experiences but Hearing About Old Ones?](https://www.psychologicalscience.org/journals/psychological-science/0956797616685870/). Gus Cooney, Daniel T. Gilbert, Timothy D. Wilson (2017). Speakers and listeners both expected new stories to go down better. Listeners in fact enjoyed stories about things they already knew more, because unfamiliar ones left gaps.
+- [Narrative reversals and story success](https://phys.org/news/2024-08-story-successful-figured.pdf). Samsun Knight, Matthew D. Rocklage, Yakov Bart (2024). Films, television, novels and fundraising pitches with more and larger reversals did better on ratings, downloads or funding.
+- [States of Curiosity Modulate Hippocampus-Dependent Learning via the Dopaminergic Circuit](https://pmc.ncbi.nlm.nih.gov/articles/PMC4252494). Matthias J. Gruber, Bernard D. Gelman, Charan Ranganath (2014). People remembered more when they were curious, including unrelated material shown while they waited for an answer. The gain tracked activity in reward and memory areas.
+- [Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects](https://www.kog.psy.unibe.ch/e48276/e1785865/s41599-025-05000-w1_ger.pdf). Romain Ghibellini, Beat Meier (2025). The memory advantage for unfinished tasks was not reliable across studies. The pull to resume an interrupted task was a general tendency.
+- [When curiosity gaps backfire: effects of headline concreteness on information selection decisions](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11704130/). Marianne Aubin Le Quéré, J. Nathan Matias (2025). The effect depended on where the headline started. Very vague ones gained from more detail, and very concrete ones lost clicks when made more concrete.
+- [Keep it Coherent: A Meta-Analysis of the Seductive Details Effect](https://news.wsu.edu/2020/03/19/seductive-details-inhibit-learning/). NarayanKripa Sundararajan, Olusola Adesope (2020). Learners given interesting but irrelevant details scored lower than those who did not get them.
+- [How Concrete Language Shapes Customer Satisfaction](https://knowledge.wharton.upenn.edu/article/how-language-boosts-customer-satisfaction/). Grant Packard, Jonah Berger (2021). Customers were more satisfied, and in one company bought more, when staff used more concrete words. The proposed reason is that concrete words signal listening.
+- [Training Mothers in Elaborative Reminiscing Enhances Children's Autobiographical Memory and Narrative](https://narrativestudies.lib.unb.ca/bibcite/reference/30774). Elaine Reese, Rhiannon Newcombe (2007). Trained mothers were still more elaborative than untrained mothers 15 months after the training.
+- [Maternal Elaborative Reminiscing Increases Low-Income Children's Narrative Skills Relative to Dialogic Reading](https://eric.ed.gov/?id=EJ886235). Elaine Reese and others (2010). Children whose parents were trained to reminisce showed better narrative quality than children in the shared reading group.
+- [The Effects of Mother Training in Emotion-Rich, Elaborative Reminiscing on Children's Shared Recall and Emotion Knowledge](https://informahealthcare.com/doi/full/10.1080/15248370903155825). Penny Van Bergen and others (2009). Trained mothers and their children gave richer shared accounts. What the children recalled on their own to someone else did not differ.
+- [Exploring Links between Well-Being and Interactional Sense-Making in Married Couples' Jointly Told Stories of Stress](https://informahealthcare.com/doi/full/10.1080/15267431.2010.489217). Jody Koenig Kellas and others (2010). Storytelling behaviour was related to husbands' mental health but in general did not predict wives' mental health.
+- [Long-term Persuasive Effects in Narrative Communication Research: A Meta-Analysis](https://www.mcm.uni-wuerzburg.de/fileadmin/06110000/2026/OschatzMarker.pdf). Corinna Oschatz, Caroline Marker (2020). The analysis compared stories with other messages right away and after a delay. Transportation explained part of the immediate effect.
 
 ### Studies: Humour
 
 - [Humor in romantic relationships: A meta-analysis](https://news.ku.edu/news/article/2017/02/08/relationship-success-tied-not-joking-shared-sense-humor). Jeffrey A. Hall (2017). Humour shared between partners had the strongest link with satisfaction. Rating yourself as funny had only a small link, and most negative styles went with lower satisfaction.
 - [A meta-analysis of positive humor in the workplace](https://www.emerald.com/jmp/article-abstract/27/2/155/233050/A-meta-analysis-of-positive-humor-in-the-workplace). Jessica Mesmer-Magnus, David J. Glew, Chockalingam Viswesvaran (2012). Positive humour by employees went with coping, team cohesion, health and performance, and with less burnout. Humour by supervisors went with subordinate satisfaction and with being seen as effective.
+- [Putting Laughter in Context: Shared Laughter as Behavioral Indicator of Relationship Well-Being](https://pubmed.ncbi.nlm.nih.gov/26957946/). Laura E. Kurtz, Sara B. Algoe (2015). The share of a conversation that couples spent laughing at the same time went with better ratings of the relationship.
+- [Improv experience promotes divergent thinking, uncertainty tolerance, and affective well-being](https://news.umich.edu/?p=58508). Peter Felsman, Sanuri Gunawardena, Colleen M. Seifert (2020). Against scripted tasks, improvisation raised mood and comfort with uncertainty. Against ordinary social activity, only divergent thinking improved more.
+- [The use of applied improvisation at university: a mini-review](https://pubmed.ncbi.nlm.nih.gov/41574082/). Marine Jouin, and colleagues (2026). Results across 54 studies looked promising, but most relied on satisfaction surveys or home-made questionnaires. Only 27.8 percent used standardised tools.
+- [Intentions in Teasing: When "Just Kidding" Just Isn't Good Enough](https://www.ffri.hr/~ibrdar/komunikacija/seminari/Kruger,%202006%20-%20Teasing.pdf). Justin Kruger, Cameron L. Gordon, Jeff Kuban (2006). Targets were often unaware of the teaser's softening intentions and unmoved by them. They saw the tease as more negative than the teaser did.
+- [Just teasing: A conceptual analysis and empirical review](https://esilab.berkeley.edu/wp-content/uploads/2017/12/Teasing-Review.pdf). Dacher Keltner and others (2001). Teasing is defined as playful provocation. It tends to be prompted by broken norms and conflict, and its form varies with the person, the relationship and the culture.
+- [A Priest, a Rabbi, and a Minister Walk into a Bar: A Meta-Analysis of Humor Effects on Persuasion](https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_2350440720). Nathan Walter and others (2018). Humour had a weak positive effect. Moderate humour did best, and humour tied to the message worked better for involved audiences.
+- [Risky Business: When Humor Increases and Decreases Status](https://faculty.wharton.upenn.edu/wp-content/uploads/2017/03/2016-54537-001.pdf). T. Bradford Bitterly, Alison Wood Brooks, Maurice E. Schweitzer (2017). Jokes that landed raised status through perceived confidence and competence. Inappropriate jokes lowered it.
+- [Gender and the Evaluation of Humor at Work](https://management.eller.arizona.edu/sites/default/files/leader_humor_jap_in_press.pdf). Jonathan B. Evans and others (2019). Humour raised ratings of status for a male presenter and lowered them for a female one. The gap carried into performance and leadership ratings.
+- [Sex differences in humor production ability: A meta-analysis](https://research.aber.ac.uk/en/publications/sex-differences-in-humor-production-ability-a-meta-analysis/). Gil Greengross, Paul Silvia, Emily Nusbaum (2020). Men scored slightly higher on average on written humour tasks. Overlap between groups was large.
+- [Does the Relation Between Humor Styles and Subjective Well-Being Vary Across Culture and Age? A Meta-Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC7536505). Feng Jiang, et al. (2020). Friendly and self-supporting humour went with higher well-being, and hostile and self-defeating humour with lower. Culture and age did not change the pattern.
+- [To Be or Not To Be Humorous? Cross Cultural Perspectives on Humor](https://pmc.ncbi.nlm.nih.gov/articles/PMC5048456). Xiaodong Yue and others (2016). Chinese participants tended to name professional comedians as humorous, while Canadians named friends and family. Canadians treated humour as an everyday good trait.
+- [When Sharing a Laugh Means Sharing More: Testing the Role of Shared Laughter on Short-Term Interpersonal Consequences](https://www.springerprofessional.de/en/when-sharing-a-laugh-means-sharing-more-testing-the-role-of-shar/11733488). Laura E. Kurtz, Sara B. Algoe (2017). People who shared more laughter with a partner felt more similar to them, had better mood and were more satisfied with the interaction.
+- [Laughter indicates perceived similarity among friends and strangers](https://par.nsf.gov/biblio/10677230-laughter-indicates-perceived-similarity-among-friends-strangers). Adrienne Wood, et al. (2022). Laughter went with feeling similar to the partner. Friends laughed even more than strangers when discussing their differences, and laughter seemed to do some of the work of saying that you agree.
+- [Efficacy and feasibility of a humor training for people suffering from depression, anxiety, and adjustment disorder: a randomized controlled trial](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6425626/). Nektaria Tagalidou and others (2019). Humour scores rose with training, but the gain shrank against the wait-list group. Mental health outcomes did not change.
+- [The effects of three positive psychology interventions using online diaries: A randomized-placebo controlled trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC6423485). Tagalidou, Baier, Laireiter (2019). Only the exercise in using humour to cope beat placebo on main outcomes. Writing down three funny things or three good things showed no effect.
+- [Benign Violations: Making Immoral Behavior Funny](https://leeds-faculty.colorado.edu/mcgrawp/pdf/mcgraw.warren.2010.pdf). A. Peter McGraw, Caleb Warren (2010). People laughed when they saw something as both wrong and harmless at once. Weak commitment to the norm or distance from it made this more likely.
+- [Are Positive and Negative Leader Humor Two Different Coins? A Meta-Analysis](https://core.ac.uk/outputs/639366392). Xu and others (2025). Positive and negative humour were almost unrelated. A leader who jokes warmly may also use hostile humour.
+
+### Studies: Rhetoric
+
+- [Birds of a Feather Flock Conjointly (?): Rhyme as Reason in Aphorisms](https://coglode.com/nuggets/rhyme-as-reason-effect). Matthew S. McGlone, Jessica Tofighbakhsh (2000). People rated rhyming sayings as more accurate than reworded versions that did not rhyme.
+- [The Truth About the Truth: A Meta-Analytic Review of the Truth Effect](https://edoc.unibas.ch/10139). Alice Dechêne and others (2010). Repeated statements were judged truer than new ones, with a medium effect overall.
+- [A cornerstone of adaptivity – A meta-analysis of the expertise reversal effect](https://www.learningandthebrain.com/blog/one-size-doesnt-fit-all-teaching-experts-and-novices/). Leonard Tetzlaff, and colleagues (2025). Extra guidance raised learning for novices and lowered it for people who already knew the subject. The effect was weaker in languages and humanities.
+- [Do Adults Show a Curse of Knowledge in False-Belief Reasoning? A Robust Estimate of the True Effect Size](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3965426/). Rachel A. Ryskin, Sarah Brown-Schmidt (2014). Across seven large experiments the bias ran in the expected direction but was less than half the original size.
+- [Learning Through Case Comparisons: A Meta-Analytic Review](https://www.lrdc.pitt.edu/Schunn/papers/ContrastingCasesMeta-AlfieriEtAl2013.pdf). Louis Alfieri, Timothy J. Nokes-Malach, Christian D. Schunn (2013). Comparing cases beat other methods by a moderate amount. Looking only for similarities did better than looking for similarities and differences together.
+- [Conversational receptiveness: Improving engagement with opposing views](https://spiral.imperial.ac.uk/handle/10044/1/85402). Michael Yeomans and others (2020). Language that signalled engagement with the other view made writers seem more reasonable and more pleasant to deal with, and could be taught with a short guide.
+- [The Ideological Turing Test: A Behavioral Measure of Open-Mindedness and Perspective-Taking](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12519043/). Charlotte O. Brand, Daniel Brady, Tom Stafford (2025). The study turns this ability into a behavioural test: arguments written for the other side are judged by people who hold that view.
+- [The Ideological Turing Test for moderation of issue-based affective animosity](https://arxiv.org/abs/2512.12187). David Gamba, Daniel M. Romero, Grant Schoenebeck (2025). Writing from the opposing side gave the largest immediate drop in animosity, but this was gone four to six weeks later. Shifts in opinion lasted.
+- [The differential impact of statistical and narrative evidence on beliefs, attitude, and intention: a meta-analysis](https://pubmed.ncbi.nlm.nih.gov/24836931/). Simon Zebregs and others (2015). Statistics did more to change beliefs and attitudes. Stories did more to change intentions.
+- [When poignant stories outweigh cold hard facts: A meta-analysis of the anecdotal bias](https://ideas.repec.org/a/eee/jobhdp/v160y2020icp51-67.html). Traci H. Freling and others (2020). Anecdotes won when emotions ran high, as with severe threats or personal health. Statistics won when emotional involvement was low.
+- [When Three Charms but Four Alarms: Identifying the Optimal Number of Claims in Persuasion Settings](https://www.econbiz.de/Record/when-three-charms-but-four-alarms-identifying-the-optimal-number-of-claims-in-persuasion-settings-shu-suzanne/10010250058). Suzanne B. Shu, Kurt A. Carlson (2014). Three positive claims gave the best impression. A fourth raised suspicion when people sensed a sales motive.
+- [Using Similarities and Differences: A Meta-Analysis of Its Effects and Emergent Patterns](https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_1002673442). Helen S. Apthorp, Charles Igel, Ceri Dean (2012). Teaching that had learners work with similarities and differences did better on average, above all when compared with textbook-led lessons.
+- [The Persuasive Effects of Metaphor: A Meta-Analysis](https://pure.psu.edu/en/publications/the-persuasive-effects-of-metaphor-a-meta-analysis/). Pradeep Sopory, James Price Dillard (2002). Metaphors had a small advantage over literal wording. A secondary source reports that fewer metaphors worked better than many.
+- [How to Handle Opposing Arguments in Persuasive Messages: A Meta-Analytic Review of the Effects of One-Sided and Two-Sided Messages](https://typeset.io/papers/how-to-handle-opposing-arguments-in-persuasive-messages-a-2bcmhajwgo). Daniel J. O'Keefe (1999). Raising and answering the other side was more credible and more persuasive than ignoring it. Raising it without an answer was less persuasive.
+- [Message Design Choices Don't Make Much Difference to Persuasiveness and Can't Be Counted On: Not Even When Moderating Conditions Are Specified](https://doaj.org/article/2fcc19025cbe40f1ac7bb34fe2896d3c). Daniel J. O'Keefe, Hans Hoeken (2021). Average effects of message design choices were small and varied a lot from one message to the next, even under favourable conditions.
+- [Asking People to Explain Complex Policies Does Not Increase Political Moderation: Three Preregistered Failures to Closely Replicate Fernbach, Rogers, Fox, and Sloman's (2013) Findings](https://www.psychologicalscience.org/journals/psychological-science/0956797620972367/). Jarret T. Crawford, John Ruscio (2021). None of the key effects were significant. Asking for an explanation did not make views less extreme.
+- [Broad effects of shallow understanding: Explaining an unrelated phenomenon exposes the illusion of explanatory depth](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9B9B8927C3E530EBCF0453504730E3F3/S1930297523000244a.pdf/broad_effects_of_shallow_understanding_explaining_an_unrelated_phenomenon_exposes_the_illusion_of_explanatory_depth.pdf). Meyers, et al. (2023). Explaining one topic, such as how a zipper works, lowered people's rated knowledge of an unrelated one, such as how snow forms.
+- [Inducing Self-Explanation: A Meta-Analysis](https://www.clearinghouse.edu.tum.de/wp-content/uploads/2023/09/CHU-KR-25_ENG_Bisra_2018_Selbsterklaerungen.pdf). Kiran Bisra and others (2018). Prompting learners to explain to themselves improved learning.
+- [Learning by Preparing-to-Teach and Teaching: A Meta-Analysis](https://zendy.io/title/10.1111/jpr.12221). Keiichi Kobayashi (2019). Preparing to teach helped learning, and actually teaching helped more. Interactive teaching gave the largest benefit.
+- [Jargon as a barrier to effective science communication: Evidence from metacognition](https://pubmed.ncbi.nlm.nih.gov/31354058/). Olivia M. Bullock, et al. (2019). Jargon made text harder to process. That difficulty raised resistance to persuasion and perceived risk and lowered support for the technology.
+- [How laypeople evaluate scientific explanations containing jargon](https://collaborate.princeton.edu/en/publications/how-laypeople-evaluate-scientific-explanations-containing-jargon/). Francisco Cruz, Tania Lombrozo (2025). Jargon made incomplete explanations feel more satisfying while making them harder to understand. Asking people to give the explanation themselves reduced this.
+- [Strategies for Teaching Students to Think Critically: A Meta-Analysis](https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_1685874200). Philip C. Abrami, et al. (2015). Teaching had a small positive effect. Combining discussion, realistic problems and mentoring gave the best results.
+- [The Trajectory of Truth: A Longitudinal Study of the Illusory Truth Effect](https://doi.org/10.5334/joc.161). Emma L. Henderson, Daniel J. Simons, Dale J. Barr (2021). Repeated statements seemed truer immediately, after a day, a week and a month. The effect faded with time.
 
 ### Studies: Public speaking and stage
 
@@ -352,6 +661,8 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Social Relationships and Mortality Risk: A Meta-analytic Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC2910600). Julianne Holt-Lunstad, Timothy B. Smith, J. Bradley Layton (2010). People with stronger social relationships were more likely to be alive at follow-up. Measures of broad involvement in social life showed the strongest link, and simply living with someone showed little.
 - [If you need help, just ask: Underestimating compliance with direct requests for help](https://pubmed.ncbi.nlm.nih.gov/18605856/). Flynn, F. J., Lake, V. K. B. (2008). Help seekers consistently expected more refusals than they got. Those asked felt social pressure to be kind, which the askers did not take into account.
 - [Saying no: The negative ramifications from invitation declines are less severe than we think](https://www.apa.org/news/press/releases/2023/12/say-no-invitation). Givi, J., Kirk, C. P. (2023). People invited to something expected more anger, disappointment and lost invitations than inviters reported. Inviters gave more thought to the reasons for a refusal than to the refusal itself.
+- [Gratitude Interventions: Effective Self-help? A Meta-analysis of the Impact on Symptoms of Depression and Anxiety](https://link.springer.com/article/10.1007/s10902-020-00236-6). David R. Cregg, Jennifer S. Cheavens (2021). Effects were small, and gratitude did little better than unrelated activities.
+- [The Effect of Expressed Gratitude Interventions on Psychological Wellbeing: A Meta-Analysis of Randomised Controlled Studies](https://link.springer.com/10.1007/s41042-023-00086-6). Ana Kirca, John M. Malouff, Jai Meynadier (2023). Across randomised trials, expressing gratitude to someone improved well-being.
 
 ### Studies: Dating and romantic relationships
 
@@ -363,6 +674,45 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Is actual similarity necessary for attraction? A meta-analysis of actual and perceived similarity](https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/Is-actual-similarity-necessary-for-attraction/991005635870107891). Montoya, R. M., Horton, R. S., Kirchner, J. (2008). Both real and perceived similarity went with attraction at first. In existing relationships only perceived similarity still did.
 - [Popular Psychology Through a Scientific Lens: Evaluating Love Languages From a Relationship Science Perspective](https://journals.sagepub.com/doi/10.1177/09637214231217663). Impett, E. A., Park, H. G., Muise, A. (2024). The review found little support for any of the three core claims: one primary language, exactly five languages, and happier couples when languages match.
 - [How anxious and avoidant attachment affect romantic relationship quality differently: A meta-analytic review](https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_1221406612). Li, T., Chan, D. K.-S. (2012). Both anxious and avoidant attachment went with poorer relationships. Avoidance was tied more strongly to low satisfaction, connection and support.
+- [Just Say No? The Use of Conversation Analysis in Developing a Feminist Perspective on Sexual Refusal](https://is.muni.cz/el/fss/podzim2011/GEN144/um/KITZINGER_FRITH_Just_Say_No.pdf). Celia Kitzinger, Hannah Frith (1999). Ordinary refusals are built from delays, softeners and reasons, and are understood without the word no. The authors conclude that nobody should have to say it for a refusal to count.
+- [Accurately Detecting Flirting: Error Management Theory, the Traditional Sexual Script, and Flirting Base Rate](https://news.ku.edu/news/article/2014/06/03/flirting-hard-detect-study-finds). Jeffrey A. Hall, Chong Xing, Seth Brooks (2014). People were right about 38 percent of the time when flirting occurred and 66 percent when it did not. Women's flirting was read more accurately than men's.
+- [Dimensions of couples' sexual communication, relationship satisfaction, and sexual satisfaction: A meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9153093/). Mallory, A. B. (2022). Couples who talk well about sex are more satisfied with sex and with the relationship. Quality of talk mattered more than how often it happens.
+- [When Tonight Is Not the Night: Sexual Rejection Behaviors and Satisfaction in Romantic Relationships](https://journals.sagepub.com/doi/abs/10.1177/0146167220907469). Kim, J. J. and others (2020). Four styles of saying no emerged: reassuring, assertive, hostile and deflecting. Reassuring refusals went with higher satisfaction and hostile ones with lower.
+- [Preventing Sexual Violence: A Behavioral Problem Without a Behaviorally Informed Solution](https://pmc.ncbi.nlm.nih.gov/articles/PMC11151714). Porat, R. and others (2024). Programmes often shift knowledge and attitudes. They show little or no effect on violence itself, and changes in ideas barely track changes in behaviour.
+- [A systematic review of primary prevention strategies for sexual violence perpetration](https://ojp.gov/ncjrs/virtual-library/abstracts/systematic-review-primary-prevention-strategies-sexual-violence). DeGue, S., and colleagues (2014). Most programmes were short awareness sessions with no proven effect on behaviour. Only three approaches, two of them longer school programmes, had solid evidence.
+- [Teaching sexual consent to young people in education settings: a narrative systematic review](https://researchnow.flinders.edu.au/en/publications/teaching-sexual-consent-to-young-people-in-education-settings-a-n/). Burton, O. and others (2021). Most programmes were one or two hours long and run in US universities. Many framed consent as risk avoidance, and few involved young people in the design.
+- [Do 'sexual consent workshops' work? A randomised control investigation](https://ehps.net/ehp/index.php/contents/article/view/3120). Dawson, K. and others (2017). Students in the consent workshop became more positive in attitude and intention, compared with a workshop on other sexual health topics.
+- [Efficacy of a Sexual Assault Resistance Program for University Women](https://scholar.uwindsor.ca/psychologypub/42). Senn, C. Y., and colleagues (2015). Rape over one year was about half as common in the programme group. The course taught risk recognition, getting past emotional barriers to acting, and verbal and physical resistance.
+- [Effects of bystander programs on the prevention of sexual assault among adolescents and college students: A systematic review](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8356505/). Kettrey, H. H., Marx, R. A., Tanner-Smith, E. E. (2019). They raise how often people step in. No evidence that they reduce perpetration by those who attend.
+- [A Web-Based Sexual Violence Bystander Intervention for Male College Students: Randomized Controlled Trial](https://www.jmir.org/2014/9/e203/). Salazar, L. F. and others (2014). After six months, men given the programme reported stepping in more and committing less sexual violence than men given a health programme.
+- ['You couldn't say "No", could you?': Young men's understandings of sexual refusal](https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/You-couldnt-say-No-Could-you/991005542928907891). O'Byrne, R., Rapley, M., Hansen, S. (2006). The men showed a clear grasp of indirect verbal and nonverbal refusals. This weakens the claim that assault is mainly caused by misread signals.
+
+### Studies: Family communication
+
+- [Validation therapy for dementia](https://pubmed.ncbi.nlm.nih.gov/12917907/). Martin Neal, Philip Barton Wright (2003). There was too little evidence from randomised trials to say whether it works. It did no better than social contact or usual care. A later update found no new evidence.
+- [Communication skills training in dementia care: a systematic review of effectiveness, training content, and didactic methods in different care settings](https://www.cambridge.org/core/product/identifier/S1041610212001664/type/journal_article). Eva Eggenberger, Katharina Heimerl, Michael I. Bennett (2013). Training raised quality of life and well-being for people with dementia and increased positive contact.
+- [Communication training and its effects on carer and care-receiver outcomes in dementia settings: A systematic review](https://figshare.utas.edu.au/articles/journal_contribution/Communication_training_and_its_effects_on_carer_and_care-receiver_outcomes_in_dementia_settings_A_systematic_review/22973870). Hoang Nguyen, and colleagues (2019). Evidence was solid for carers' skills and knowledge. It was thinner for carers' own well-being and for symptoms in the people they care for.
+- [Parent–adult child estrangement in the United States by gender, race/ethnicity, and sexuality](https://pmc.ncbi.nlm.nih.gov/articles/PMC10254574). Rin Reczek, Lawrence Stacey, Mieke Beth Thomeer (2022). Six percent reported estrangement from a mother and 26% from a father. Most estrangements ended in later waves.
+- [Adult children's estrangement from parents in Germany](https://kups.ub.uni-koeln.de/64553). Oliver Arránz Becker, Karsten Hank (2022). About 20% had some period of estrangement from a father and 9% from a mother over a decade. Parental separation was linked to estrangement.
+- [Estrangement Between Mothers and Adult Children: The Role of Norms and Values](https://pmc.ncbi.nlm.nih.gov/articles/PMC4507819). Megan Gilligan, J. Jill Suitor, Karl Pillemer (2015). Differing values strongly predicted estrangement. Breaking serious social norms did not.
+- [Sibling Relationships in Older Adulthood: Links with Loneliness and Well-being](https://pmc.ncbi.nlm.nih.gov/articles/PMC7012710). Clare M. Stocker and others (2020). Warm sibling ties went with less loneliness. Sibling conflict and parental favouritism went with more depression, anxiety, hostility and loneliness.
+- [Early Family Ties and Marital Stability Over 16 Years: The Context of Race and Gender](https://pmc.ncbi.nlm.nih.gov/articles/PMC5006754). Terri L. Orbuch and others (2013). Early closeness to in-laws was linked to later divorce odds, but the direction depended on gender and race. Press accounts report lower risk when husbands felt close to in-laws and higher risk when wives did.
+- [A review of 50 years of research on naturally occurring family routines and rituals: cause for celebration?](https://pubmed.ncbi.nlm.nih.gov/12561283/). Barbara H. Fiese and others (2002). Routines and rituals were related to parenting competence, child adjustment and marital satisfaction. The authors separate routines, which are practical, from rituals, which carry meaning.
+- [Family Rituals Improve the Holidays](https://www.journals.uchicago.edu/doi/10.1086/688495). Ovul Sezer and others (2016). People who reported family rituals felt closer and enjoyed holidays more.
+- [Assessing Causality and Persistence in Associations Between Family Dinners and Adolescent Well-Being](https://experts.umn.edu/en/publications/assessing-causality-and-persistence-in-associations-between-famil/). Kelly Musick, Ann Meier (2012). Links between dinners and well-being shrank under stricter tests, though some remained. They did not last into adulthood beyond earlier well-being.
+- [Family Meals and Child Academic and Behavioral Outcomes](https://pmc.ncbi.nlm.nih.gov/articles/PMC3498594). Daniel P. Miller, Jane Waldfogel, Wen-Jui Han (2012). When each child was compared with themselves over time, meal frequency had no significant relation to academic or behaviour outcomes.
+- [A Meta-Analytic Review of Family Communication Patterns with Information Processing, Behavioral, and Psychosocial Outcomes](https://informahealthcare.com/doi/full/10.1080/03637750802256318). Paul Schrodt, Paul L. Witt, Amber S. Messersmith (2008). Families that talk openly showed better psychosocial outcomes. Across all outcomes the links for conversation and conformity were small to moderate.
+- [Do Parenting Practices and Child Disclosure Predict Parental Knowledge? A Meta-Analysis](https://prsg.wiscweb.wisc.edu/wp-content/uploads/sites/1209/2021/07/Liu-Chen-Brown-2020-Do-Parenting-Practices-1.pdf). Dong Liu, Dongzhen Chen, B. Bradford Brown (2020). What teenagers chose to tell was among the best predictors of what parents knew. A later paper reports it ranked second only to parental warmth.
+- [Reconsidering Changes in Parent-Child Conflict across Adolescence: A Meta-Analysis](https://pubmed.ncbi.nlm.nih.gov/9680687). Brett Laursen, Katherine C. Coy, W. Andrew Collins (1998). Conflict became less frequent across adolescence, but its emotional intensity rose from early to middle adolescence. The popular rise-and-fall pattern had little support.
+- [Parent-Adolescent Sexual Communication and Adolescent Safer Sex Behavior: A Meta-Analysis](https://pubmed.ncbi.nlm.nih.gov/26524189/). Laura Widman, et al. (2016). Talk with parents had a small positive link to safer sex behaviour. It was stronger for girls and for talk with mothers.
+- [Assessment of Parent-Based Interventions for Adolescent Sexual Health: A Systematic Review and Meta-analysis](https://pubmed.ncbi.nlm.nih.gov/31355860/). Laura Widman, et al. (2019). Programmes improved condom use and parent-child sexual communication. They made no difference to delaying sexual activity.
+- [Perceived Stepparent-Child Relationship Quality: A Systematic Review of Stepchildren's Perspectives](https://cpc.unc.edu/resources/publications/bib/16865). Jensen, Todd M., Howard, Matthew O. (2015). Affection, support, family cohesion and flexible limits went with better relationships. Verbal aggression and authoritarian stepparenting went with worse ones.
+- ['Feeling caught' in stepfamilies: Managing boundary turbulence through appropriate communication privacy rules](https://journals.sagepub.com/doi/pdf/10.1177/0265407503206002). Tamara D. Afifi (2003). Loose privacy limits left children caught between parents, and parents caught between children and partners. Tension centred on loyalty and on what to reveal.
+- [Adult Children's Daily Experiences With Parental Advice: The Importance of Life Problems and Relationship Quality](https://pmc.ncbi.nlm.nih.gov/articles/PMC8557851). Haowei Wang and others (2021). Unwanted advice from either parent went with worse mood. Advice from mothers in general went with better mood, and relationship quality changed the pattern.
+- [Overparenting and offspring depression, anxiety, and internalizing symptoms: A meta-analysis](https://cambridge.org/core/journals/development-and-psychopathology/article/abs/overparenting-and-offspring-depression-anxiety-and-internalizing-symptoms-a-metaanalysis/B082A2A6FCB065BC9B5168B1EE8E5163). Qi Zhang, Wongeun Ji (2024). Overparenting had small positive links with offspring depression and anxiety.
+- [A Systematic Review of "Helicopter Parenting" and Its Relationship With Anxiety and Depression](https://pmc.ncbi.nlm.nih.gov/articles/PMC9176408). Julia Schønning Vigdal, Kolbjørn Kallesten Brønnick (2022). Most studies found a direct link. None were longitudinal and strong enough to show that the parenting came first.
+- [Filial belief and parent-child conflict](https://typeset.io/pdf/filial-belief-and-parent-child-conflict-30tx0b8ovk.pdf). Kuang-Hui Yeh, Olwen Bedford (2004). Parental demands that clashed with the child's wishes were the main source of conflict for every belief type. People high in affection-based filial piety leaned toward compromise.
+- [Psychosocial risk factors associated with depressive symptoms among adolescents in secondary schools in mainland China: A systematic review and meta-analysis](https://scholars.hkbu.edu.hk/en/publications/psychosocial-risk-factors-associated-with-depressive-symptoms-amo/). Tang and others (2020). Family and school factors were linked to symptoms. A later paper reports that poor parent-adolescent communication was the strongest of fifteen factors.
 
 ### Studies: Workplace and career communication
 
@@ -372,12 +722,30 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Eliciting Advice Instead of Feedback Improves Developmental Input](https://pubsonline.informs.org/doi/suppl/10.1287/mnsc.2022.03207). Blunden, H. and others (2025). People asked for advice gave more critical and more usable input. The word feedback led them to judge the past, while advice turned them to the future.
 - [Looking Forward to Performance Improvement: A Field Test of the Feedforward Interview for Performance Management](https://www.econbiz.de/Record/looking-forward-to-performance-improvement-a-field-test-of-the-feedforward-interview-for-performance-management/10010496784). Budworth, M.-H., Latham, G. P., Manroop, L. (2015). Employees whose managers used a feedforward interview, built around past successes and future goals, performed better four months later than those given a standard appraisal.
 - [Cautionary Comments Regarding the Myers-Briggs Type Indicator](https://doi.org/10.1037/1065-9293.57.3.210). Pittenger, D. J. (2005). The review warns that evidence for sorting people into types is weak and that many people get a different type when they retake the test within weeks.
+- [Wise feedback and trust in higher education: A quantitative and qualitative exploration of undergraduate students' experiences with critical feedback](https://experts.umn.edu/en/publications/wise-feedback-and-trust-in-higher-education-a-quantitative-and-qu/). Alexandra Troy, Hnubci Moua, Martin Van Boekel (2024). Undergraduates who got the high-standards message did not report more trust than the control group. Trust was already high.
 
 ### Studies: Leadership communication
 
 - [Psychological Safety: A Meta-Analytic Review and Extension](https://digitalcommons.odu.edu/management_fac_pubs/13/). Frazier, M. L. and others (2017). Psychological safety was linked strongly to information sharing and learning. The review also tested whether it predicts performance and helping beyond good leader relations and engagement.
 - [Psychological Safety and Learning Behavior in Work Teams](https://doi.org/10.2307/2666999). Edmondson, A. (1999). Teams that felt safer asked for help, admitted errors and discussed problems more. That learning behaviour in turn went with better team performance.
 - [Can Charisma Be Taught? Tests of Two Interventions](https://serval.unil.ch/notice/serval:BIB_FDC9DF7BA052). Antonakis, J., Fenley, M., Liechti, S. (2011). Training in a set of verbal and nonverbal tactics raised charisma ratings from co-workers and from people who watched speeches. Higher charisma also raised ratings of leadership.
+- [Leader autonomy support in the workplace: a meta-analytic review](https://link.springer.com/article/10.1007/s11031-018-9698-y). Gavin R. Slemp and others (2018). Leader support for autonomy went with stronger self-driven motivation, better well-being and better work behaviour, and with less distress.
+- [Empowering leadership: A meta-analytic examination of incremental contribution, mediation, and moderation](https://ore.exeter.ac.uk/repository/handle/10871/29001?show=full). Allan Lee, Sara Willis, Amy Wei Tian (2018). Empowering leadership went with more creative and more helpful staff. Effects varied by culture and were weaker in Western samples.
+- [The effects of communicating uncertainty on public trust in facts and numbers](https://pmc.ncbi.nlm.nih.gov/articles/PMC7149229). Anne Marthe van der Bles and others (2020). Trust in the number and its source fell only slightly, and mostly when uncertainty was put in words and not as a range.
+- [The limits of psychological safety: Nonlinear relationships with performance](https://cris.tau.ac.il/en/publications/the-limits-of-psychological-safety-nonlinear-relationships-with-p/). Liat Eldor, Michal Hodor, Peter Cappelli (2023). Performance on routine tasks rose with safety up to a point and then fell. Shared accountability softened the fall.
+- [Effects of attributed responsibility and response strategies on organizational reputation: A meta-analysis of situational crisis communication theory research](https://vufind-test.katalog.k.utb.cz/SummonRecord/FETCH-LOGICAL-c338t-d89325f71cc37c66deedd30d59192935b3be48c5020276c8ec6435fa41941e1d3). Liang Ma, Mengqi Zhan (2016). Being held responsible hurt reputation strongly. Choosing a matching response helped only weakly.
+- [An Athletic Coach-Delivered Middle School Gender Violence Prevention Program: A Cluster Randomized Clinical Trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC6990799). Miller, E., and colleagues (2020). Boys whose coaches led short talks reported more positive bystander acts. Boys who had dated also reported less abuse of partners after a year.
+- [Impact of transformational leadership on follower development and performance: A field experiment](https://cris.tau.ac.il/en/publications/impact-of-transformational-leadership-on-follower-development-and/). Dvir, T. and others (2002). Leaders given this training had more effect on the growth of direct followers and on the performance of indirect followers than leaders given mixed training.
+- [Autonomy support in sport and exercise settings: a systematic review and meta-analysis](https://selfdeterminationtheory.org/wp-content/uploads/2022/02/InPress_MossmanSlempEtAl_Autonomy.pdf). Mossman, L. H., Slemp, G. R., and colleagues (2022). Coaches who gave choice and explained their reasons had athletes with more self-driven motivation and less apathy.
+- [Leadership in the locker room: How the intensity of leaders' unpleasant affective displays shapes team performance](https://newsroom.haas.berkeley.edu/winning-coaches-locker-room-secret/). Staw, B. M., DeCelles, K. A., de Goey, P. (2019). Some displeasure went with better second halves. Past a point, more anger went with worse results.
+- [Do team and individual debriefs enhance performance? A meta-analysis](https://pubmed.ncbi.nlm.nih.gov/23516804/). Tannenbaum, S. I., Cerasoli, C. P. (2013). Debriefs improved performance by roughly a quarter over no debrief. Effects were similar for teams and individuals, and for medical and other groups.
+- [The Impact of Rudeness on Medical Team Performance: A Randomized Trial](https://pubmed.ncbi.nlm.nih.gov/26260718/). Riskin, A., Erez, A., and colleagues (2015). Teams exposed to mild rudeness diagnosed and performed procedures worse. They shared less information and asked for less help.
+- [Changes in medical errors after implementation of a handoff program](https://psnet.ahrq.gov/issue/changes-medical-errors-after-implementation-handoff-program). Starmer, A. J., and colleagues (2014). Medical errors and preventable harm both fell after hospitals adopted a standard handover method with training.
+- [Introduction of surgical safety checklists in Ontario, Canada](https://pubmed.ncbi.nlm.nih.gov/24620866/). Urbach, D. R., and colleagues (2014). Null. Deaths and complications did not fall significantly after checklists were introduced.
+- [Saving lives: A meta-analysis of team training in healthcare](https://psnet.ahrq.gov/issue/saving-lives-meta-analysis-team-training-healthcare). Hughes, A. M. and others (2016). Training improved learning, use on the job and results such as length of stay and deaths. The data fit a chain from learning to use to results.
+- [The Minimal Persuasive Effects of Campaign Contact in General Elections: Evidence from 49 Field Experiments](https://papers.ssrn.com/abstract=3042867). Kalla, J. L., Broockman, D. E. (2018). Null. The best estimate of the effect on candidate choice in general elections is zero. Early effects fade before election day.
+- [Listen for a change? A longitudinal field experiment on listening's potential to enhance persuasion](https://isps.yale.edu/research/publications/isps25-16). Santoro, E. and others (2025). Listening made the canvasser more liked and lowered defensiveness. It added no persuasion. A personal story did change attitudes, with or without good listening.
+- [The Organizational Roots of Political Activism: Field Experiments on Creating a Relational Context](https://www.cambridge.org/core/product/46EDE94DFF1B659CA1DB2D29C078B8C3). Han, H. (2016). Messages and calls that built a personal link led more people to sign petitions, recruit others and attend meetings.
 
 ### Studies: Persuasion and ethical influence
 
@@ -395,6 +763,7 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [The Nature of Psychological Reactance Revisited: A Meta-Analytic Review](https://academic.oup.com/hcr/article-abstract/39/1/47/4093682). Rains, S. A. (2013). The best-fitting model treats reactance as anger and counter-arguing mixed together. Pushy messages can trigger both and then work against the speaker.
 - [A Meta-Analysis of the Effectiveness of the "But You Are Free" Compliance-Gaining Technique](https://doi.org/10.1080/10510974.2012.727941). Carpenter, C. J. (2013). Pooled studies showed a clear rise in agreement when the asker reminded people that they could refuse. Press coverage described it as about double the chance of a yes.
 - [The Effectiveness of the "But-you-are-free" technique: Meta-analysis and re-examination of the technique](https://open.lnu.se/index.php/metapsychology/article/view/2640). Fillon, A. A. and others (2023). Across all studies the effect was medium in size. In the seven studies with low risk of bias there was no reliable effect.
+- [Motivational interviewing for substance use reduction](https://www.cochrane.org/evidence/CD008063_does-motivational-interviewing-help-people-reduce-their-use-alcohol-drugs-or-both). Dorit Schwenker, and colleagues (2023). It may help for a short time compared with nothing. Compared with usual or other active treatment it may make little or no difference. Confidence in the evidence was moderate to none.
 
 ### Studies: Negotiation
 
@@ -413,6 +782,30 @@ Every item with its source, grouped by type and then by main domain. Items marke
 ### Studies: High-stakes and difficult conversations
 
 - [Does De-Escalation Training Work? A Systematic Review and Call for Evidence in Police Use-of-Force Reform](https://digitalscholarship.unlv.edu/cj_fac_articles/185). Engel, R. S., McManus, H. D., Herold, T. D. (2020). Most evaluations came from nursing and psychiatry. They showed few harms and slight to moderate gains, but nearly all had weak designs, so firm conclusions were not possible.
+- [Assertiveness Training: A Forgotten Evidence-Based Treatment](https://ehs.stonybrook.edu/commcms/psychology/_pdfs/faculty/Speed_et_al-2017-Clinical_Psychology__Science_and_Practice.pdf). Brittany C. Speed, Brandon L. Goldstein, Marvin R. Goldfried (2018). The authors argue that it helps across several clinical problems and has been neglected as a treatment of its own.
+- [The subtle suspension of backlash: A meta-analysis of penalties for women's implicit and explicit dominance behavior](https://pubmed.ncbi.nlm.nih.gov/26689089/). Melissa J. Williams, Larissa Z. Tiedens (2016). Dominant behaviour cost women more liking and hiring interest than it cost men. The penalty came from explicit demands, not from subtle cues such as eye contact. Rated competence did not differ.
+- [Interventions to Improve the Breaking of Bad or Difficult News by Physicians, Medical Students, and Interns/Residents: A Systematic Review and Meta-Analysis](https://eprints.whiterose.ac.uk/131932/1/Interventions_to_Improve_the_Breaking_of_Bad_or.97887.pdf). Judith Johnson, Maria Panagioti (2018). Training improved observed performance in giving bad news and clinicians' confidence.
+- [Men's responses to being confronted for sexism with and without humor](https://scholars.luc.edu/en/publications/mens-responses-to-being-confronted-for-sexism-with-and-without-hu/). Kala J. Melchiori, and colleagues (2024). Compared with earlier scenario studies, men replied in a friendlier way but were more resistant to the feedback.
+- [Confronting Perpetrators of Prejudice: The Inhibitory Effects of Social Costs](https://collaborate.princeton.edu/en/publications/confronting-perpetrators-of-prejudice-the-inhibitory-effects-of-s/). J. Nicole Shelton, Rebecca E. Stewart (2004). Women said they would confront whatever the cost, but did so less often when the social cost was high.
+- [How Important Is an Apology to You? Forecasting Errors in Evaluating the Value of Apologies](https://repub.eur.nl/pub/22270). David De Cremer, Chris Reinders Folmer, Madan M. Pillutla (2011). People valued an apology more, and trusted more, when they imagined getting one than when they really got one.
+- [When Saying Sorry May Not Help: The Impact of Apologies on Social Rejections](https://pmc.ncbi.nlm.nih.gov/articles/PMC5554531/). Gili Freedman and others (2017). Rejections that came with an apology hurt more. People felt pushed to say they forgave without feeling more forgiving.
+- [Kognito's Avatar-Based Suicide Prevention Training for College Students: Results of a Randomized Controlled Trial and a Naturalistic Evaluation](https://pubmed.ncbi.nlm.nih.gov/30957909). Coleman, D. and others (2019). Attitudes rose sharply after training and faded somewhat by two months. Trained students reported referring more peers, and records showed they sought help for themselves more often than untrained students.
+- [Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence?](https://www.cambridge.org/core/product/FCAEE9E5BC840D76CF10AEBECD921AC9). Dazzi, T. and others (2014). No study found a significant rise in suicidal thoughts after asking. Some work with people seeking treatment pointed to a small improvement.
+- [On the Iatrogenic Risk of Assessing Suicidality: A Meta-Analysis](https://pubmed.ncbi.nlm.nih.gov/28678380/). DeCou, C. R., Schumann, M. E. (2018). No significant harm from asking on the outcomes studied.
+- [The benefits and risks of asking research participants about suicide: A meta-analysis of the impact of exposure to suicide-related content](https://pubmed.ncbi.nlm.nih.gov/30014862/). Blades, C. A. and others (2018). Taking part went with small drops in suicidal thoughts and a lower chance of suicidal behaviour.
+- [Evaluating iatrogenic risk of youth suicide screening programs: a randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/15811983/). Gould, M. S. and others (2005). Students asked about suicide were no more distressed or suicidal afterwards than those not asked. This also held for students at higher risk.
+- [How do healthcare professionals interview patients to assess suicide risk?](https://pmc.ncbi.nlm.nih.gov/articles/PMC5379679). McCabe, R., and colleagues (2017). Three quarters of questions were phrased to expect a no, and patients then denied suicidal thoughts more often. A quarter of patients gave a story rather than yes or no, which often signalled mixed feelings.
+- [The Effects of Suicide Prevention Gatekeeper Training on Behavioral Intention and Intervention Behavior: A Systematic Review and Meta-Analysis](https://researchdiscovery.drexel.edu/esploro/outputs/journalArticle/The-Effects-of-Suicide-Prevention-Gatekeeper/991021894114204721). Spafford, S. G. and others (2024). Large effect on intentions, much smaller on actual helping, and smaller still over time.
+- [Randomized trial of a gatekeeper program for suicide prevention: 1-year impact on secondary school staff](https://pmc.ncbi.nlm.nih.gov/articles/PMC2771576). Wyman, P. A., and colleagues (2008). Knowledge and confidence rose after a year. Asking students about suicide rose mainly among staff who already did so before training.
+- [Gatekeeper training for suicide prevention in First Nations community members: A randomized controlled trial](https://ro.uow.edu.au/sspapers/752). Sareen, J., and colleagues (2013). Null for skills. There was also a worrying trend towards more suicidal thoughts among trained people, compared with a resilience retreat.
+- [Impact of Applied Suicide Intervention Skills Training on the National Suicide Prevention Lifeline](https://pmc.ncbi.nlm.nih.gov/articles/PMC3838495). Gould, M. S. and others (2013). Callers to trained counsellors ended calls less depressed, less overwhelmed and more hopeful. Trained counsellors explored reasons for living and support people more. Risk assessments did not become more complete.
+- [School-based suicide prevention programmes: the SEYLE cluster-randomised, controlled trial](https://research.ucc.ie/en/publications/school-based-suicide-prevention-programmes-the-seyle-cluster-rand/). Wasserman, D., and colleagues (2015). No approach differed from control at three months. At twelve months, a pupil programme built on discussion and role-play cut new attempts and severe suicidal thoughts.
+- [Caring contacts for suicide prevention: A systematic review and meta-analysis](https://www.suicideinfo.ca/?p=175142). Skopp, N. A. and others (2023). Mixed. Fewer suicide attempts after one year, but no clear effect on deaths or hospital visits.
+- [Association between suicide reporting in the media and suicide: systematic review and meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC7190013). Niederkrotenthaler, T., and colleagues (2020). Suicides rose after coverage of celebrity deaths by suicide. Naming the method was tied to a larger rise in that method.
+- [Effects of media stories of hope and recovery on suicidal ideation and help-seeking attitudes and intentions: systematic review and meta-analysis](https://doaj.org/article/94c51b288e354a328c6bc169db5b7d1b). Niederkrotenthaler, T., and colleagues (2022). Stories of hope slightly lowered suicidal thoughts, mainly in more vulnerable people. No clear effect on attitudes to seeking help.
+- [Social support for the bereaved: Recipients' and providers' perspectives on what is helpful](https://www.suicideinfo.ca/?p=18913). Lehman, D. R., Ellard, J. H., Wortman, C. B. (1986). Contact with someone who had a similar loss and room to express feelings helped most. Advice and pushing recovery helped least. People who were not bereaved mostly knew the helpful answers.
+- [Does Disclosure of Emotions Facilitate Recovery From Bereavement? Evidence From Two Prospective Studies](https://research.dial.uclouvain.be/bitstreams/02352003-3d9e-4c31-8ff9-f7e7e24f35f7/download). Stroebe, M. and others (2002). Null. Neither sharing feelings nor a writing task improved adjustment, even for people with sudden losses or a strong wish to talk.
+- [The Effectiveness of Psychotherapeutic Interventions for Bereaved Persons: A Comprehensive Quantitative Review](https://digitalcommons.memphis.edu/facpubs/8714). Currier, J. M., Neimeyer, R. A., Berman, J. S. (2008). A small effect right after support ended and no significant benefit later. People with marked distress gained more.
 
 ### Studies: Digital and AI-mediated communication
 
@@ -425,6 +818,39 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [It's surprisingly nice to hear you: Misunderstanding the impact of communication media can lead to suboptimal choices of how to connect with others](https://static1.squarespace.com/static/5394dfa6e4b0d7fc44700a04/t/5f5a8bd2bec7a45b9db0d41c/1599769555766/Kumar%20Epley%20(in%20press)%20Its%20surprisingly%20nice%20to%20hear%20you%20JEPG.pdf). Kumar, A., Epley, N. (2021). Talking by voice created a stronger bond than typing, and was no more awkward. People expected more awkwardness than they felt. Seeing the other person added little beyond hearing them.
 - [A meta-analytic study of partner phubbing and its antecedents and consequences](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12106345/). Ni, N., and colleagues (2025). More partner phubbing went with lower relationship satisfaction and with more conflict and jealousy. Media addiction was its strongest correlate.
 - [The Fatiguing Effects of Camera Use in Virtual Meetings: A Within-Person Field Experiment](https://experts.arizona.edu/en/publications/the-fatiguing-effects-of-camera-use-in-virtual-meetings-a-within-/). Shockley, K. M. and others (2021). Having the camera on raised daily fatigue, beyond the number and length of meetings. That fatigue then went with less speaking up and engagement. Women and newer staff were hit harder.
+- [Practicing with Language Models Cultivates Human Empathic Communication](https://arxiv.org/abs/2603.15245). Kumar, A. and others (2026). Brief personalised AI coaching moved replies closer to expert norms for empathic communication. The authors also describe people who feel empathy but do not put it into words.
+- [Can LLM-Simulated Practice and Feedback Upskill Human Counselors? A Randomized Study with 90+ Novice Counselors](https://arxiv.org/abs/2505.02428). Louie, R., Yang, D., and colleagues (2025). Practice plus AI feedback improved use of reflections and questions. Practice without feedback did not bring the same gains and may have reinforced weak empathy habits.
+- [IMBUE: Improving Interpersonal Effectiveness through Simulation and Just-in-time Feedback with Human-Language Model Interaction](https://aclanthology.org/2024.acl-long.47). Lin, I. W. and others (2024). Simulation alone raised confidence and eased negative feelings. Adding feedback based on a therapy skills framework also improved skill mastery.
+- [Prelude: AI Scaffolding for High-Stakes Workplace Conversations](https://arxiv.org/abs/2612.31931). Li, Y., Li, X., Jiang, H. (2026). People guided through preparation did better on a new scenario than people who used a worksheet with the same content. Transcripts showed they often asked about the other person but left out their own difficulties.
+- [Does AI Coaching Prepare us for Workplace Negotiations?](https://arxiv.org/abs/2509.22545). Duddu, V. and others (2025). Mixed. The purpose-built coach lowered fear most, but a static handbook won on usability and sense of empowerment. General ChatGPT slightly raised fear.
+- [Conversation Coach: A Voice-enabled AI System that Helps Practice Difficult Workplace Conversations](https://arxiv.org/pdf/2609.00441). Wu, F. and others (2026). Use was selective. Managers tended to turn to the tool just before a specific hard conversation.
+- [LISSA: Live Interactive Social Skill Assistance](https://roc-hci.com/wp-content/uploads/acii15_lissa.pdf). Ali, M. R., Hoque, E., and colleagues (2015). Students who practised with the virtual agent improved more in speed-dating conversations with human partners than students given self-help material.
+- [MACH: My Automated Conversation coacH](https://dspace.mit.edu/handle/1721.1/92442). Hoque, M. E. and others (2013). After a week, human experts rated students who used the coach with feedback as improved. The control groups were not rated as improved.
+- [Virtual interview training for autistic transition age youth: A randomized controlled feasibility and effectiveness trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC8324503). Smith, M. J., and colleagues (2021). Adding virtual interview practice to school services improved interview skill, lowered interview anxiety and was followed by higher employment within six months.
+- [An RCT of Virtual Reality Job Interview Training for Individuals With Serious Mental Illness in IPS Supported Employment](https://psychiatryonline.org/doi/10.1176/appi.ps.202100516). Smith, M. J., and colleagues (2022). No clear employment benefit for recent enrolees in job support. A benefit appeared among people who had not found work through that support.
+- [A pragmatic randomized controlled trial of virtual reality job interview training in prison employment services](https://link.springer.com/article/10.1007/s11292-025-09684-7). Smith, M. J., and colleagues (2025). People given the simulator on top of trades training were more likely to be employed six months after release and found work sooner. Reoffending did not differ.
+- [Virtual Standardized Patients vs Academic Training for Learning Motivational Interviewing Skills in the US Department of Veterans Affairs and the US Military: A Randomized Trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC7563071/). Reger, G. M., and colleagues (2020). Practice with a virtual patient improved three of four skill scores more than reading did. Skill was coded from recorded talks with human actors, and gains held at three months.
+- [Using a computer simulation for teaching communication skills: A blinded multisite mixed methods randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/27939846/). Kron, F. W., and colleagues (2017). The simulation group scored higher on a later practical communication exam. They also improved between repeat runs of the same scenario.
+- [Human-AI collaboration enables more empathic conversations in text-based peer-to-peer mental health support](https://www.nature.com/articles/s42256-022-00593-2). Sharma, A. and others (2023). Supporters who saw AI suggestions wrote replies with more empathy. The gain was largest for people who found empathic writing hard.
+- [Artificial Intelligence Coaches for Sales Agents: Caveats and Solutions](https://www.ama.org/2020/11/19/coaching-sales-agents-use-ai-and-human-coaches-jointly/). Luo, X. and others (2021). Middle performers gained most. Weak performers were swamped by feedback and top performers resisted it. Cutting the feedback down and pairing AI with a human coach both helped.
+- [Can Automated Feedback Improve Teachers' Uptake of Student Ideas? Evidence From a Randomized Controlled Trial in a Large-Scale Online Course](https://edsi.umd.edu/publications/can-automated-feedback-improve-teachers-uptake-student-ideas-evidence-randomized). Demszky, D. and others (2023). Instructors who got automated feedback took up student contributions more often in live teaching. Signs of better student satisfaction were only suggestive.
+- [M-Powering Teachers: Natural Language Processing Powered Feedback Improves 1:1 Instruction and Student Outcomes](https://edworkingpapers.com/sites/default/files/ai23-759.pdf). Demszky, D., Liu, J. (2023). Mentors who received feedback built on student ideas more and talked less. Students reported a better experience.
+- [Is a Random Human Peer Better than a Highly Supportive Chatbot In Reducing Loneliness Over Time?](https://sciety.org/articles/activity/10.31234/osf.io/hfcn7_v3). Li, R. and others (2026). Only students paired with another student ended up less lonely. The chatbot did no better than a one-line daily journal for loneliness, though it eased negative mood.
+- [A Longitudinal Randomized Control Study of Companion Chatbot Use: Anthropomorphism and Its Mediating Role on Social Impacts](https://arxiv.org/abs/2509.19515). Guingrich, R. E., Graziano, M. S. A. (2025). Null overall. Social health, loneliness and relationships did not change more than in a word-game group. People who saw the bot as more human reported more effect on their relationships.
+- [How AI and Human Behaviors Shape Psychosocial Effects of Chatbot Use: A Longitudinal Randomized Controlled Study](https://arxiv.org/abs/2503.17473). Fang, C. M., and colleagues (2025). Assigned voice or topic made no significant difference to loneliness or socialising in the revised analysis. People who chose to use the bot more had worse outcomes.
+- [AI Companions Reduce Loneliness](https://arxiv.org/abs/2407.19096). De Freitas, J. and others (2024). Short sessions lowered momentary loneliness about as much as talking with another person, and more than people expected. Feeling heard explained much of the effect.
+- [AI can help people feel heard, but an AI label diminishes this impact](https://pmc.ncbi.nlm.nih.gov/articles/PMC10998586/). Yin, Y., Jia, N., Wakslak, C. J. (2024). AI-written replies made people feel more heard than human ones. Believing a reply came from AI cut the effect. The AI held back on practical advice.
+- [Comparing the value of perceived human versus AI-generated empathy](https://cris.huji.ac.il/en/publications/comparing-the-value-of-perceived-human-versus-ai-generated-empath/). Rubin, M. and others (2025). Identical AI-made replies felt more empathic and supportive when labelled human. Suspecting that a person had used AI also lowered the value of the reply.
+- [Artificial intelligence and perceived effort in relationship maintenance: Effects on relationship satisfaction and uncertainty](https://news.osu.edu/ai-can-help-write-a-message-to-a-friend--but-dont-do-it/). Liu, B., Kang, J., Wei, L. (2023). Friends who used AI help were seen as making less effort, and satisfaction fell. Help from another person was judged much the same way.
+- [Artificial intelligence in communication impacts language and social relationships](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073210). Hohenstein, J., Jung, M., and colleagues (2023). Suggested replies made chats faster and more positive, and partners felt closer. But people suspected of using them were judged more harshly, whether or not they had.
+- [Human heuristics for AI-generated language are flawed](https://pmc.ncbi.nlm.nih.gov/articles/PMC10089155). Jakesch, M., Hancock, J. T., Naaman, M. (2023). Accuracy was close to guessing for job, dating and host profiles. People trusted cues such as first-person words and family topics, which AI can use just as well.
+- [Leveraging AI for democratic discourse: Chat interventions can improve online political conversations at scale](https://pmc.ncbi.nlm.nih.gov/articles/PMC10576030). Argyle, L. P. and others (2023). When one person got rephrasing suggestions, the partner rated the talk as better and both sides became more willing to respect opponents' rights. Policy views did not move.
+- [Sycophantic AI decreases prosocial intentions and promotes dependence](https://arxiv.org/abs/2510.01395). Cheng, M., and colleagues (2026). Agreeable AI replies left people surer they were right and less willing to repair the conflict. People still rated those replies as better and wanted to come back.
+- [Shortcuts to Insincerity: Texting Abbreviations Seem Insincere and Not Worth Answering](https://www.apa.org/news/press/releases/2024/11/texting-abbreviations-insincere). Fang, D., Zhang, Y. E., Maglio, S. J. (2025). Heavy abbreviators seemed less sincere and got fewer and shorter replies, because the messages looked low effort. Dating-app data showed the same pattern.
+- [Texting insincerely: The role of the period in text messaging](https://researchconnect.suny.edu/en/publications/texting-insincerely-the-role-of-the-period-in-text-messaging/). Gunraj, D. N. and others (2016). Short text replies that ended in a full stop were rated as less sincere than the same replies without one.
+- [Zoom disrupts the rhythm of conversation](https://news.umich.edu/zoom-disrupts-the-rhythm-of-conversation). Boland, J. E. and others (2022). The same pairs took far longer to switch speakers on Zoom than in person. People also held the floor longer.
+- [Virtual communication curbs creative idea generation](https://ideas.repec.org/a/nat/nature/v605y2022i7908d10.1038_s41586-022-04643-y.html). Brucks, M. S., Levav, J. (2022). Video pairs came up with fewer creative ideas, apparently because screens narrow attention. They were no worse at picking the best idea.
+- [Reflecting on Connecting: Meta-Analysis of Differences Between Computer-Mediated and Face-to-Face Self-Disclosure](https://zendy.io/pdf-viewer/10.1111/jcc4.12179). Ruppel, E. K. and others (2017). Overall, people disclosed more face to face. The gap depended on how disclosure was measured, the study design and the type of online channel.
 
 ### Studies: Cross-cultural and multilingual communication
 
@@ -433,6 +859,21 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Hofstede's model of national cultural differences and their consequences: A triumph of faith - a failure of analysis](https://doi.org/10.1177/0018726702551004). McSweeney, B. (2002). The author argues that the model rests on assumptions that do not hold, such as one uniform culture per country shown by staff of one company. National scores should not be read as causes of behaviour.
 - [Judgments concerning the valence of inter-turn silence across speakers of American English, Italian, and Japanese](https://grammis.ids-mannheim.de/call/public/leser.bibeintrag?v_id=90908). Roberts, F., Margutti, P., Takano, S. (2011). In all three language groups, longer pauses made the speaker seem less willing or less in agreement. The groups differed in their average ratings.
 - [Reexamination of the universality of face: Politeness phenomena in Japanese](https://benjamins.com/online/ebop/publications/39065). Matsumoto, Y. (1988). The paper argues that Japanese politeness is less about guarding personal freedom and more about showing one's place in relation to others. This questions the basis of the theory, not only its details.
+- [Do Professional Interpreters Improve Clinical Care for Patients with Limited English Proficiency? A Systematic Review of the Literature](https://pmc.ncbi.nlm.nih.gov/articles/PMC1955368). Leah S. Karliner and others (2007). Professional interpreters were linked with better communication, use of services, clinical outcomes and satisfaction than untrained ones.
+- [A systematic review of whether the number of linguistic errors in medical interpretation is associated with the use of professional vs ad hoc interpreters](https://pubmed.ncbi.nlm.nih.gov/39696623/). Josefine Lauridsen, and colleagues (2024). There were signs that professionals working in person made fewer errors than family members. Differences between studies and risk of bias limit the conclusion.
+- [Dialogue-based computer-assisted language learning systems for second language speaking development: A three-level meta-analysis](https://www.cambridge.org/core/product/31847710516602398819C5E594038E7B). Hou, Z., Min, S. (2025). Dialogue systems gave a moderate gain in second-language speaking.
+- [Errors of medical interpretation and their potential clinical consequences: a comparison of professional versus ad hoc versus no interpreters](https://psnet.ahrq.gov/issue/errors-medical-interpretation-and-their-potential-clinical-consequences-comparison). Flores, G., and colleagues (2012). Hours of training, but not years on the job, went with fewer and less serious errors.
+- [A Pragmatic Assessment of Google Translate for Emergency Department Instructions](https://pmc.ncbi.nlm.nih.gov/articles/PMC8606479). Taira, B. R. and others (2021). Most came through correctly, but accuracy swung widely by language. The authors advise against relying on it for patients.
+- [Is Your Accent Right for the Job? A Meta-Analysis on Accent Bias in Hiring Decisions](https://journals.sagepub.com/doi/10.1177/01461672221130595). Spence, J. L. and others (2022). Candidates with standard accents were favoured. How easy they were to understand did not explain the gap, which points to bias. It was larger for women and for foreign accents.
+- [A Meta-Analysis of Accent Bias in Employee Interviews: The Effects of Gender and Accent Stereotypes, Interview Modality, and Other Moderating Features](https://pdxscholar.library.pdx.edu/psy_fac/411). Maindidze, H. and others (2025). Standard accents were favoured, more so when the candidate was a woman. Stereotypes about competence predicted the bias. Clarity of speech and the speaking demands of the job did not.
+- [Accent Bias and Perceptions of Professional Competence in England](https://boris-portal.unibe.ch/handle/20.500.12422/57267). Levon, E. and others (2021). The public marked down some regional and ethnic accents. Trained recruiters could set accent aside and judge the answer. Warning people about accent bias worked best of five fixes tested.
+- [Why don't we believe non-native speakers? The influence of accent on credibility](https://pure.mpg.de/pubman/item/item_1837436_6/component/file_1837698/LevAriKeysar.pdf). Lev-Ari, S., Keysar, B. (2010). Trivia said with a foreign accent was rated as less true. The authors blamed the extra effort of listening and not prejudice.
+- [Foreign Accent Does Not Influence Cognitive Judgments](https://escholarship.org/content/qt8hd9v4ff/qt8hd9v4ff.pdf). Souza, A. L., Markman, A. B. (2013). Null. The team could not reproduce lower truth ratings for foreign-accented speech. Noise did not have the effect either.
+- [Cross-talker generalization in the perception of nonnative speech: A large-scale replication](https://pmc.ncbi.nlm.nih.gov/articles/PMC8724328). Xie, X., Liu, L., Jaeger, T. F. (2021). Yes. Listening to accented speech helped people understand new speakers with the same accent. Unlike the first study, hearing just one speaker could also be enough.
+- [Signaling and preventing misunderstanding in English as lingua franca communication](https://www.degruyterbrill.com/document/doi/10.1515/IJSL.2006.008/html). Mauranen, A. (2006). Speakers headed off trouble early by checking, rephrasing and being more explicit.
+- [Language Matters: Status Loss and Achieved Status Distinctions in Global Organizations](https://econpapers.repec.org/RePEc:inm:ororsc:v:24:y:2013:i:2:p:476-497). Neeley, T. B. (2013). Non-native speakers felt a loss of standing whatever their fluency. Many held back, resented native speakers or worried about their jobs.
+- [Building social cohesion between Christians and Muslims through soccer in post-ISIS Iraq](https://es.poverty-action.org/sites/default/files/publications/Building-social-cohesion-between-Christians-and-Muslims-through-soccer-in-post-ISIS-Iraq.pdf). Mousa, S. (2020). Mixed teams led to friendlier behaviour towards Muslim teammates and players. It did not spread to Muslim strangers or life outside football.
+- [Does foreign language alter moral judgments? Inconsistent results from two pre-registered studies with the CNI model](https://madoc.bib.uni-mannheim.de/61030/1/10.1515_psych-2020-0112.pdf). Nadarevic, L., Klein, L. C., Dierolf, J. (2021). Null. Neither study found the effect that has been widely reported.
 
 ### Studies: Learning
 
@@ -452,6 +893,9 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Meta-Analysis of the Efficacy of Virtual Reality Exposure Therapy for Social Anxiety](https://www.cambridge.org/core/product/523AE3EAF14DD82FB614431421656FC5). Chesham, R. K., Malouff, J. M., Schutte, N. S. (2018). The second of two analyses found essentially no difference between virtual exposure and real or imagined exposure.
 - [Distributed practice in verbal recall tasks: A review and quantitative synthesis](https://pubmed.ncbi.nlm.nih.gov/16719566/). Cepeda, N. J. and others (2006). Spaced sessions led to better recall than massed ones. The best gap between sessions grew with the length of time the material had to be remembered.
 - [Rethinking the Use of Tests: A Meta-Analysis of Practice Testing](https://education.wsu.edu/documents/2018/01/rethinking-use-tests.pdf/). Adesope, O. O., Trevisan, D. A., Sundararajan, N. (2017). Practice tests led to clearly better learning than restudy and other comparison activities.
+- [Improving Social Knowledge and Skills among Adolescents with Autism: Systematic Review and Meta-Analysis of UCLA PEERS for Adolescents](https://www.pubmed.gov/33512626/). Shuting Zheng and others (2021). Pooled effects favoured PEERS and were moderate to large. Gains were largest for social knowledge and smallest for how often teenagers got together with others.
+- [Anticipatory Completions in Conversations Between People Who Stutter and People Who Do Not Stutter](https://pubs.asha.org/doi/10.1044/2021_PERSP-21-00058). Sergey M. Kondrashov, John A. Tetnowski (2021). Five of six participants had their words finished during stuttering, and five of six expected to be allowed to finish. The idea that this always feels bad was not supported.
+- [Effectiveness of Digital Education on Communication Skills Among Medical Students: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration](https://jmir.org/2019/8/e12967). Kyaw, B. M. and others (2019). No significant difference in skill between digital and traditional teaching. More interactive digital formats were not clearly better than less interactive ones.
 
 ## Videos
 
@@ -459,14 +903,40 @@ Every item with its source, grouped by type and then by main domain. Items marke
 
 - [Language (Human Behavioral Biology lecture)](https://www.youtube.com/watch?v=SIOQgY1tqrU). Robert Sapolsky (2010). Places human talk beside animal signalling. Some details predate recent work.
 - [How Do We Communicate?: Language in the Brain, Mouth and the Hands](https://oyc.yale.edu/psychology/psyc-110/lecture-6). Paul Bloom (2007). Free, structured and accurate at an introductory level, with sign language included.
+- [I + Thou = Dialogue](https://www.gresham.ac.uk/watch-now/i-thou-dialogue). Gwen Griffith-Dickson. Comes at dialogue from philosophy and theology, not skills training.
+- [Robin Dunbar, Time budgets and the evolution of language](https://www.youtube.com/watch?v=w7ctTNcIk1M). Robin Dunbar (2013). Dunbar presents the idea to language evolution specialists. A 2021 reanalysis found the group-size estimate too uncertain to fix a number; he disputes its method.
+- [人際關係與溝通：人際關係的意義、功能與特性｜國立空中大學課程精選](https://www.youtube.com/watch?v=3C2Ek1HvKd4). National Open University, Taiwan. Formal university teaching in Mandarin.
+- [人際關係與溝通技巧（學院） 第1講](https://www.youtube.com/watch?v=Apy5HypGXKo). CTS (Taiwan) educational broadcast. Opens a full-length Mandarin course.
 
 ### Videos: Language
 
 - [How language shapes the way we think](https://ed.ted.com/lessons/WzWvOfAY). Lera Boroditsky (2018). Vivid examples, but effects are often modest and some findings in this field have been hard to repeat.
+- [The language of life: The word (2017)](https://www.rigb.org/explore-science/explore/video/language-life-word-2017). Sophie Scott (2017). Joins words and voice in one lecture.
+- [François Recanati - Cours au Collège de France : Philosophie du langage et de l'esprit](https://www.youtube.com/watch?v=pb8eNqk-1NM). François Recanati (2020). Course teaching by a leading contextualist, in French.
+- [Philosophie du langage et de l'esprit - François Recanati (2019)](https://www.youtube.com/watch?v=I7sZJdhWxTM). François Recanati (2019). A single-lecture entry to the field, in French.
+- [Approche pragmatique et dialogique du fonctionnement langagier](https://www.youtube.com/watch?v=QqVtKmYG6t8). Anne Salazar-Orvig. Looks at language difficulty through dialogue, not through isolated tests.
+- [A Linguist’s Intellectual Journey with Deborah Tannen - Conversations with History](https://www.youtube.com/watch?v=M75h9_0KavY). Deborah Tannen. Career-length interview, not a book talk.
+- ['Words Matter: How We Talk about the Pandemic' with Professor Deborah Tannen](https://www.youtube.com/watch?v=vqA_qo669G4). Deborah Tannen (2020). A linguist responding to a live public event.
+- [What We Say, What They Hear with Deborah Tannen](https://www.youtube.com/watch?v=_kLswKsGiu4). Deborah Tannen (Aspen Institute keynote). Appears to be her most recent overview talk.
+- [APS Convention - Indirect Speech, Steven Pinker](https://www.youtube.com/watch?v=EeE64gxYmjg). Steven Pinker. A conference talk on one topic: why people do not say what they mean.
+- [RSA ANIMATE: Language as a Window into Human Nature](https://www.youtube.com/watch?v=3-son3EJTrU). Steven Pinker. The animated version of his indirect speech argument.
+- [4 Seiten einer Nachricht. Kommunikation nach F. Schulz von Thun + Beispiel einfach erklärt!](https://www.youtube.com/watch?v=FHoso4h3kCY). Uploader not shown in results. Uses a worked example. The model is a teaching device, not a tested theory.
+- [Clément Viktorovitch : l'art de faire entendre ce que l'on ne peut pas dire](https://www.youtube.com/watch?v=cyoU8FVxGfA). Clément Viktorovitch. A live political example of indirect speech.
+- [PD. Clase 7 - ¿Qué es la cortesía?](https://www.youtube.com/watch?v=L6EGlahRlh4). Universidad Austral de Chile, Instituto de Lingüística y Literatura (2021). Full university class on politeness in Spanish.
+- [PD. Clase 8 - La cortesía y el cuidado de la imagen](https://www.youtube.com/watch?v=b4ILKHZrmaQ). Universidad Austral de Chile, Instituto de Lingüística y Literatura (2021). Takes up face, the core of politeness theory.
+- [Aldert Vrij - How researchers can make verbal lie detection more attractive for practitioners](https://www.youtube.com/watch?v=t0wfUqHuAiM). Aldert Vrij (2022). Asks why better methods are not adopted.
+
+### Videos: Social cognition and perception
+
+- [Mindwise by Nicholas Epley](https://www.youtube.com/watch?v=I-Tna8p36j0). Nicholas Epley. Promotes a book, but the author is the researcher.
+- [Searching for Autism in our Social Brain](https://www.uctv.tv/shows/Searching-for-Autism-in-our-Social-Brain-34330). Katerina Semendeferi (2020). A short anthropological view.
 
 ### Videos: Listening
 
 - [5 ways to listen better](https://www.ted.com/talks/julian_treasure_5_ways_to_listen_better). Julian Treasure (2011). Treats listening as training of hearing and attention, not as nodding and paraphrasing. Check the retention percentage he cites against a primary source before teaching it.
+- [The Gloria Films (1977) - Client-Centered Therapy with Carl Rogers, Ph.D. (PREVIEW)](https://www.youtube.com/watch?v=bsqhGhEH218). Carl Rogers (1977). Rogers explains his own method. A preview only.
+- [Building Linguistic Knowledge: The Surprising Amount You Can Pick Up by Listening](https://www.uctv.tv/shows/Building-Linguistic-Knowledge-The-Surprising-Amount-You-Can-Pick-Up-by-Listening-37872). Simon Todd (2022). Listening as language learning, not as a social skill.
+- [Gladys Wilson and Naomi Feil](https://youtube.com/watch?noredirect=1&v=CrZXz10FcVM). Naomi Feil (2009). One of few real encounters on film with someone near the end of speech. Evidence for the method is limited.
 
 ### Videos: Conversation craft
 
@@ -475,6 +945,33 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [There are no mistakes on the bandstand](https://www.ted.com/talks/stefon_harris_there_are_no_mistakes_on_the_bandstand). Stefon Harris. The band proves the point by playing it, which makes responsiveness audible.
 - [How to Talk Gooder: The Science (and Serendipity) of Conversation](https://www.youtube.com/watch?v=LTrrd94QEdU). Alison Wood Brooks (2021). An academic seminar for researchers, so it says more about method than her book interviews do.
 - [Why you should talk to strangers](https://www.ted.com/talks/kio_stark_why_you_should_talk_to_strangers?view=transcript). Kio Stark (2016). Treats a short exchange as worthwhile in itself, not as a step toward friendship.
+- [Clinical communication skills - verbal communication - full version](https://www.youtube.com/watch?v=klfoD4cVkDY). Uploader not shown in results. Skills are labelled on a running consultation, which makes them easy to spot.
+- [Calgary Cambridge consultation model](https://www.youtube.com/watch?v=AruvQ65CcTI). RCSI Perdana University of Medicine (teaching context). Explains the model rather than demonstrating it.
+- [Prediction is understanding : a neuro-cognitive model of language based on prediction](https://www.college-de-france.fr/en/agenda/seminar/teaching-languages-to-machines/prediction-is-understanding-neuro-cognitive-model-of-language-based-on-prediction). Seminar speaker not shown in results (2024). Links conversation speed to prediction in the brain.
+- [Why Talking to Strangers Will Make You Happier With Nicholas Epley](https://www.youtube.com/watch?v=odAAw3NpV4s). Nicholas Epley. The researcher behind the field studies speaks for himself.
+- [Emanuel Schegloff's Opening Sequence to Phone Conversations in less than 6 minutes](https://www.youtube.com/watch?v=YMDb-xQBbM8). Uploader not shown in results. Compact account of a classic finding. Third-party study aid, not the author.
+- [What is a Repair in Conversation Analysis?](https://www.youtube.com/watch?v=t-cZx0QAppw). Uploader not shown in results. One of few short videos on repair that names its source.
+- [【アーカイブ動画】平田オリザのコミュニケーション講座「対話のススメ」](https://www.youtube.com/watch?v=yrTo-EdXW9s). Oriza Hirata (2024). A playwright’s view of dialogue, linked to crisis line work.
+- [We Need to Talk: How To Have Conversations That Matter](https://www.youtube.com/watch?v=ydQd7KxrFDM). Celeste Headlee. Gives her more room than the short talk we list. Expect overlap.
+- [Supercommunicators with journalist Charles Duhigg](https://www.youtube.com/watch?v=qVotsZswPo0). Charles Duhigg. Representative of a crowded set of book-tour videos. One is enough.
+- [Pragmática e interacción - Análisis de la conversación](https://www.youtube.com/watch?v=exMDxNh5Qu4). UNSAM (Universidad Nacional de San Martín). Rare Spanish teaching on conversation analysis.
+
+### Videos: Questions and curiosity
+
+- [Humble Inquiry - The Gentle Art of Asking Instead of Telling](https://www.youtube.com/watch?v=tMzEmSZ_2fw). Edgar Schein (2014). The author introduces his idea to a professional audience.
+- [Happier at Work Episode 68: Embracing the art of Humble Inquiry with Peter and Edgar Schein (video)](https://www.youtube.com/watch?v=yNkFfWV5ZY4). Peter and Edgar Schein. Both authors together, at podcast length.
+
+### Videos: Self-disclosure
+
+- [Think Better with Nick Epley: The Surprising Power of Social Connection](https://www.youtube.com/watch?v=1fqL-6am0bg). Nicholas Epley. A research centre webinar tied to a period of enforced distance.
+- [36 Questions that lead to love: a Q&A with Arthur Aron](https://www.youtube.com/watch?v=8mGXD2eL1sw&pp=0gcJCf8Ao7VqN5tD). Arthur Aron (2015). Direct word from the study’s author, which helps correct the falling in love headline.
+- [How to feel more loved, with Harry Reis, PhD](https://www.youtube.com/watch?v=CbYwYcJ15eI). Harry Reis. Focuses on feeling loved, not on being loved. Tied to a book.
+
+### Videos: Emotional intelligence and support
+
+- [The NURSE strategy for responding to emotional concerns](https://www.youtube.com/watch?v=c5l4LFy1OSo). Uploader not shown in results. Turns empathy into five separate moves.
+- [Lisa Feldman Barrett: Emotion inside out](https://www.youtube.com/watch?v=h7Mtwds0wW4). Lisa Feldman Barrett. Lecture format, where most of her videos are interviews. Her view is influential and contested.
+- [How Emotions are Made: Lisa Feldman Barrett, PhD, at the Sharon Adult Center](https://www.youtube.com/watch?v=QJGOAoPzUlY). Lisa Feldman Barrett. Spoken to a local audience, so likely more accessible.
 
 ### Videos: Social intelligence and groups
 
@@ -491,6 +988,14 @@ Every item with its source, grouped by type and then by main domain. Items marke
 ### Videos: Nonverbal communication
 
 - [Your body language shapes who you are](https://ed.ted.com/lessons/your-body-language-shapes-who-you-are-amy-cuddy). Amy Cuddy (2012). The research behind it has been contested, and TED has added corrections and updates. Larger replications did not support the hormone claims; an effect on felt power has more support.
+- [The language of life: Silent messages (2017)](https://www.rigb.org/explore-science/explore/video/language-life-silent-messages-2017). Sophie Scott (2017). Nonverbal signals presented by a neuroscientist, not a body language coach.
+- [Prof. Susan Goldin-Meadow of the University of Chicago on gestures](https://www.youtube.com/watch?v=0u5lWtqqK7E). Susan Goldin-Meadow. Brief version of a long research programme.
+- [Susan Goldin-Meadow, “Gesture as a Mechanism of Change”](https://www.youtube.com/watch?v=lBoVwxA7Uqc). Susan Goldin-Meadow. Focuses on gesture as a cause of learning, not only a sign of it.
+- [Harper Lecture with Susan Goldin-Meadow: Hearing Gesture: How Our Hands Help Us Think](https://www.youtube.com/watch?v=LXaQAtGybFc). Susan Goldin-Meadow. Alumni lecture pitched at non-specialists.
+- [The Resilience of Language and Gesture, Susan Goldin-Meadow: The 2017 Ryerson Lecture](https://www.youtube.com/watch?v=bRuI89DnBys). Susan Goldin-Meadow (2017). Joins gesture with how language emerges.
+- [Psychology of Language Series - Dr. Susan Goldin-Meadow presents on "How our Hands Help us Learn"](https://www.youtube.com/watch?v=zuwycIe41yo). Susan Goldin-Meadow. The learning-focused version of her work.
+- [How Spontaneous Gestures Connect to Thinking - Geoffrey Beattie](https://www.youtube.com/watch?v=2nyxuiua-JM). Geoffrey Beattie. A second researcher on gesture, with the theory spelled out.
+- [Aldert Vrij - Future Directions in Deception Research](https://www.youtube.com/watch?v=10XAmHKGKPs). Aldert Vrij (2015). A leading researcher looks at the state of his own field.
 
 ### Videos: Voice
 
@@ -498,6 +1003,12 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Synthetic voices, as unique as fingerprints](https://www.ted.com/talks/rupal_patel_synthetic_voices_as_unique_as_fingerprints). Rupal Patel (2013). Shows how much identity a voice carries when it is missing or borrowed.
 - [How our voices reveal anxiety](https://www.ted.com/talks/jackie_gartner_schmidt_how_our_voices_reveal_anxiety). Jackie Gartner-Schmidt. Explains the body mechanics of a shaky voice instead of telling speakers to relax.
 - [Vocal Warm-Up](https://www.nationaltheatre.org.uk/learn-explore/resources/vocal-warm-up-voice-training-acting-resource/). Jeannette Nelson (National Theatre). Professional training in four small steps, shown with working actors.
+- [The language of life: Say it with sound (2017)](https://www.rigb.org/explore-science/explore/video/language-life-say-it-sound-2017). Sophie Scott (2017). A public science lecture on sound itself, before words.
+- [Vocal Warm-Up #3: Opening Up the Voice](https://www.youtube.com/watch?v=7_MvlGKwLh0). Jeannette Nelson (National Theatre). Covers the opening step on its own. Our library already lists the series page.
+- [Preview: DVD #2 Working Shakespeare - UNDER THE TEXT: Subtext and the World of the Play](https://www.youtube.com/watch?v=BqNhBFsJ_p0). Cicely Berry. Looks for subtext in the wording rather than in the actor’s feelings. A preview only.
+- [Kristin Linklater | Freeing the Natural Voice](https://vimeo.com/376893713). Kristin Linklater (2015). The originator teaching, where most online versions are by followers.
+- [Freeing the voice: a discussion of Kristin Linklater voice work for actors](https://www.youtube.com/watch?v=Txt4XdaJGeY). Speaker not shown in results (2023). Discusses the method instead of running exercises.
+- [VSI](https://www.youtube.com/watch?v=BQBV46umAR8). Nadine George (2011). Shows a less widely known voice tradition in a conservatoire.
 
 ### Videos: Storytelling
 
@@ -505,6 +1016,12 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Homework for Life TEDx Talk: Capturing small, relatable moments in storytelling](https://www.youtube.com/watch?v=IGlaE-J-ljc). Matthew Dicks. Solves the problem of having nothing to say by training noticing, not performance.
 - [Kurt Vonnegut on the Shapes of Stories](https://www.youtube.com/watch?v=oP3c1h8v2ZQ). Kurt Vonnegut. A comic lecture that is also a model of teaching with one simple graph.
 - [Writing Advice from Matt Stone & Trey Parker @ NYU](https://www.youtube.com/watch?v=vGUNqq3jVLg). Matt Stone and Trey Parker. A one-line test that works on spoken anecdotes as well as scripts.
+- [Uri Hasson (Princeton) 1: How we communicate information across brains](https://www.youtube.com/watch?v=pEfBuZT5MBU). Uri Hasson. A scientist’s lecture with more method than his TED talk.
+- [The Science of Storytelling](https://youtube.com/watch?pp=0gcJCfwAo7VqN5tD&v=P2CVIGuRg4E). Will Storr. A journalist’s reading of the science, so not primary evidence.
+- [The Neuroscience of Connection and Persuasion](https://www.youtube.com/watch?v=nWQzRmIZl-s). Paul Zak. Useful as a critique case. A 2015 review found no robust evidence that oxytocin reliably raises human trust.
+- [The Deaf Way II: Presentation Series Literature Signing the Body Poetic: Implications and Challenges of Sign Literacy Criticism.](http://videocatalog.gallaudet.edu/?video=15529). Editors and contributors including Ben Bahan and Carol Padden. Treats signed works as literature with their own criticism.
+- [Classic ASL Storytelling Produced by Ben Bahan: "Getting A Name Sign 1"](https://www.youtube.com/watch?v=GM3IhGUnKJU). Ben Bahan. A story told in ASL, not a talk about ASL.
+- [Classic ASL Storytelling Produced by Ben Bahan: "Sports"](https://www.youtube.com/watch?v=CCAM6r0JZJM). Ben Bahan. Shows a story passed between generations in sign.
 
 ### Videos: Humour
 
@@ -513,6 +1030,13 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Yes, And: The Power of Improv in Everyday Life](https://www.ted.com/talks/rebecca_wahls_yes_and_the_power_of_improv_in_everyday_life). Rebecca Wahls. Corrects a common misuse of the rule: it does not mean never saying no.
 - [Your brain on improv](https://www.ted.com/talks/charles_limb_your_brain_on_improv). Charles Limb. Offers a possible reason that self-monitoring blocks fluency. Samples are very small and transfer to conversation is untested.
 - [Improv: A play by play](https://www.ted.com/talks/improv_on_the_verge_improv_a_play_by_play). Improv on the Verge. Live commentary makes normally invisible listening choices visible.
+- [“What am I doing when I laugh at others?” - Professor Lucy O’Brien, UCL](https://www.youtube.com/watch?v=aYXbp1VSze0). Lucy O'Brien. Analyses laughing at people as an act with moral weight.
+- [Impro: A Retrospective w/ Keith Johnstone](https://www.youtube.com/watch?v=8O4PMAjFWeU). Keith Johnstone (2020). Looks back over his whole career.
+- [Into the Unknown with Viola Spolin](https://www.youtube.com/watch?v=HavVR2SC_bg). Viola Spolin (documentary). Footage of the originator teaching.
+- [Conferencia. La ironía (2009). Leonor Ruiz Gurillo](https://www.youtube.com/watch?v=Q_uyDERdbHA). Leonor Ruiz Gurillo (2009). Uses everyday talk as data on irony.
+- [Improvisation for Scientists: Workshops by Alan Alda and the Center for Communicating Science](https://www.youtube.com/watch?v=JtdyA7SibG8). Alan Alda. Shows the exercises, not only talk about them.
+- [The Alda Method® : Alan Alda's improv workshop with medical students](https://www.youtube.com/watch?v=5WqdpUaBpzI). Alan Alda. Same method with future doctors. The method is a branded training product.
+- [Talk - Peter McGraw](https://www.youtube.com/watch?v=-gpYIDDpHNM). Peter McGraw. A humour researcher outside the TED format.
 
 ### Videos: Rhetoric
 
@@ -520,6 +1044,13 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [The Art of Rhetoric](https://gresham.ac.uk/lectures-and-events/the-art-of-rhetoric). Simon Lancaster (2012). Uses pop songs to teach classical devices, which makes them easy to hear.
 - [Orature, Oratory and Getting the Message Heard](https://gresham.ac.uk/lectures-and-events/orature-oratory-and-getting-the-message-heard). Lynette Hunter (1997). Covers oral cultures, which most rhetoric teaching ignores.
 - [Talk nerdy to me](https://ted.com/talks/melissa_marshall_talk_nerdy_to_me/transcript?share=15ff2ec838). Melissa Marshall (2012). Separates simplifying from dumbing down, aimed at experts instead of novices.
+- [1993 Oxford World Universities Debating Championship (WUDC) Grand Final](https://www.youtube.com/watch?v=PaXQroATG38). World Universities Debating Championship (1993). An older final, useful to compare with recent style.
+- [Belgrade WUDC 2022 Open Grand Final](https://www.youtube.com/watch?v=j0Y4Yi6YQsk). World Universities Debating Championship (2022). Recent elite student debate on a technical motion.
+- [2010 World Universities Debating Championship Final](https://www.youtube.com/watch?v=J-N92Prkv7M). World Universities Debating Championship (2010). Recommended by its lister as a model round.
+- [What is a Good Argument? Validity and Truth](https://staged.podcasts.ox.ac.uk/what-good-argument-validity-and-truth). Marianne Talbot. Teaches logic to adult beginners.
+- [平田オリザ 劇作家 2013.12.24](https://www.youtube.com/watch?v=fsxk79EbsDc). Oriza Hirata (2013). A playwright on political speech, from outside the English-speaking world.
+- [Clément Viktorovitch - Le pouvoir rhétorique](https://www.youtube.com/watch?v=wkedNyf5oYA). Clément Viktorovitch. Teaches defence against rhetoric as well as its use.
+- [Alan Alda on Improvisation for Communication of Science](https://www.youtube.com/watch?v=j4XgjkXDxss). Alan Alda. An actor explains why improv helps scientists.
 
 ### Videos: Public speaking and stage
 
@@ -527,33 +1058,65 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [How to Speak](https://ocw.mit.edu/courses/res-tll-005-how-to-speak-january-iap-2018/). Patrick Winston (2018). Rare advice for technical speakers on boards, props and job talks, with reasons for each choice.
 - [Whither the Public Lecture?](https://www.gresham.ac.uk/watch-now/provost-24). Martin Elliott (2024). Questions the format itself, which speaking courses take for granted.
 - [Public Speaking Without Fear](https://www.gresham.ac.uk/lectures-and-events/speak-without-fear). Alex Edmans. Comes with a free transcript, so learners can compare the text with the delivery.
+- [Writing the Inaugural Address](https://www.c-span.org/program/public-affairs-event/writing-the-inaugural-address/190935). Panel of former White House speechwriters. People who wrote for three presidents compare methods.
+- [Presidential Speechwriters](https://www.c-span.org/program/the-presidency/presidential-speechwriters/531447). Panel of former White House speechwriters. Explains process, not only finished texts.
+- [Conférence-dédicace de Bertrand Périer : "L'art de L'éloquence"](https://www.youtube.com/watch?v=tdDchX_hmFg). Bertrand Périer. A courtroom lawyer’s view, in French. Partly book promotion.
+- [Bertrand Périer - Conférence de l'escalier #1](https://www.youtube.com/watch?v=u_xMLfJlu2g). Bertrand Périer. Covers the French contest tradition, which English sources rarely mention.
 
 ### Videos: Friendship and community
 
 - [Frientimacy: the 3 requirements of all healthy friendships](https://www.ted.com/talks/shasta_nelson_frientimacy_the_3_requirements_of_all_healthy_friendships). Shasta Nelson. Gives a simple diagnosis for friendships that stay shallow. The model is the speaker's own synthesis.
 - [How "Happy to Chat" benches are tackling loneliness](https://www.ted.com/talks/allison_owen_jones_how_happy_to_chat_benches_are_tackling_loneliness_jan_2020). Allison Owen Jones (2020). Changes the setting instead of the person, which few communication courses consider.
+- [The Science Behind Social Connection in Older Age](https://www.uctv.tv/shows/The-Science-Behind-Social-Connection-in-Older-Age-33747). Carla Perissinotto (2018). A geriatrics view that separates loneliness from isolation.
+- [The Modern Epidemic of Loneliness: Using Wisdom as Behavioral Vaccine with Dilip Jeste - Research on Aging](https://www.uctv.tv/shows/The-Modern-Epidemic-of-Loneliness-Using-Wisdom-as-Behavioral-Vaccine-with-Dilip-Jeste-Research-on-Aging-35226). Dilip Jeste (2019). Proposes wisdom as a buffer against loneliness, an unusual angle that needs more testing.
+- [Embrace Solitude and Connect with Other People](https://www.uctv.tv/shows/Embrace-Solitude-and-Connect-with-Other-People-34650). Sherry Turkle. Makes the case for solitude in a library that mostly praises contact.
+- [Robin Dunbar - Friends: Understanding the Power of our Most Important Relationships](https://www.youtube.com/watch?v=89VcEcqodpc). Robin Dunbar (2022). Summarises his friendship work in one session.
+- [The nature of friendship](https://www.youtube.com/watch?v=Ku_aRgWg6-w). Robin Dunbar. Leans on health evidence, most of it correlational.
+- [Friendship and health — Robin Dunbar](https://www.youtube.com/watch?v=uDff0ZJjcC8). Robin Dunbar (2024). Aimed at clinicians and researchers.
 
 ### Videos: Dating and romantic relationships
 
 - [The secret to desire in a long-term relationship](https://www.ted.com/talks/esther_perel_the_secret_to_desire_in_a_long_term_relationship). Esther Perel (2013). Challenges the view that more closeness always helps. Rests on clinical observation, not trials.
 - [Rethinking infidelity ... a talk for anyone who has ever loved](https://ted.com/talks/esther_perel_rethinking_infidelity_a_talk_for_anyone_who_has_ever_loved?amp=&amp=). Esther Perel (2015). Distinguishes detective questions from meaning questions.
 - [Falling in love is the easy part](https://www.ted.com/talks/mandy_len_catron_falling_in_love_is_the_easy_part). Mandy Len Catron (2015). Corrects the popular story: the original study aimed at closeness between students, not romance.
+- [Making Marriage Work](https://www.youtube.com/watch?v=AKTyPgwfPgg). John Gottman. The researcher himself, where most videos on his work are third-party. Critics say his divorce prediction rates lacked cross-validation; his institute defends them.
+- [An Introduction to EFT from EFT Founder Dr. Sue Johnson](https://www.youtube.com/watch?v=CBJmQUTcp2A). Sue Johnson. Attachment-based view, a contrast with skills-based couple advice. Promotes her own model.
+- [Sue Johnson Emotionally Focused Couples Therapy (EFT) in Action Video](https://www.youtube.com/watch/xaHms5z-yuM). Sue Johnson. Shows the method in use, not only described. Probably a clip from a training title.
 
 ### Videos: Family communication
 
 - [The single most important parenting strategy](https://www.ted.com/talks/becky_kennedy_the_single_most_important_parenting_strategy). Becky Kennedy (2023). Separates repair from apology: an apology can end a talk, a repair opens one.
+- [Deborah Tannen on I Only Say This Because I Love You - The John Adams Institute](https://www.youtube.com/watch?v=k5k69V-D040). Deborah Tannen (2001). Family talk treated by a linguist.
+- [Collaborative & Proactive Solutions Workshop - Dr. Ross Greene](https://www.youtube.com/watch?v=mzQ-Byb_b4M). Ross Greene. Aimed at doctors, where most versions target parents.
+- [The Explosive Child: Collaborative and Proactive Solutions for Parents (with Ross Greene, Ph.D.)](https://www.youtube.com/watch?v=shoghBxhFZg). Ross Greene. The parent-facing overview.
 
 ### Videos: Workplace and career communication
 
 - [4 tips to kickstart honest conversations at work](https://www.ted.com/talks/betsy_kauffman_4_tips_to_kickstart_honest_conversations_at_work). Betsy Kauffman. Focuses on the moment a group stays silent, not on one-to-one feedback. The tips themselves are familiar.
 - [The secret to giving great feedback](https://ted.com/talks/leeann_renninger_the_secret_to_giving_great_feedback?amp=&amp=). LeeAnn Renninger (2020). Short enough to practise the same day. The formula itself has not been tested as a package.
 - [The four steps to hearing hard feedback gracefully](https://www.ted.com/talks/chris_wheatley_the_four_steps_to_hearing_hard_feedback_gracefully). Chris Wheatley (2026). Most feedback material trains the giver; this one trains the receiver.
+- [Deborah Tannen on Talking from 9 to 5 - The John Adams Institute](https://www.youtube.com/watch?v=UCMmTmD-OJI). Deborah Tannen (1995). Tannen’s own lecture on her workplace book. The gender claims are debated and dated.
+- [京都大学 E.FORUM スクールリーダー育成研修 ワークショップ 平田オリザ教授「同僚・生徒とのコミュニケーションの取り方」2015年8月23日](https://www.youtube.com/watch?v=4PQFqgucq-s). Oriza Hirata (2015). University training aimed at school leaders.
+
+### Videos: Leadership communication
+
+- [The importance of psychological safety: Amy Edmondson](https://www.youtube.com/watch?v=eP6guvRt0U0). Amy Edmondson. Short statement from the person whose studies made the term known.
+- [Amy Edmondson - What is Psychological safety and what NOT](https://www.youtube.com/watch?v=w9lKnnZ3coQ). Amy Edmondson. Focuses on the limits of the term.
 
 ### Videos: Persuasion and ethical influence
 
 - [How to have better political conversations](https://www.ted.com/talks/robb_willer_how_to_have_better_political_conversations). Robb Willer (2016). Tested in experiments. Effects are usually modest and mostly measured straight after reading.
 - [How to fight prejudice through policy conversations](https://www.ted.com/talks/david_fleischer_how_to_fight_prejudice_through_policy_conversations). David Fleischer (2016). A practitioner account of a method later tested in field experiments, after an earlier study of it was found to be fraudulent.
 - [The counterintuitive way to be more persuasive](https://www.ted.com/talks/niro_sivanathan_the_counterintuitive_way_to_be_more_persuasive/transcript?language=en). Niro Sivanathan. Gives a tested reason for leaving things out, against the habit of listing every benefit.
+- [Motivational Interviewing Role-Play - Precontemplation Stage - Smoking Cessation](https://www.youtube.com/watch?v=yNqaUMiU0Dk). Todd Grande. Shows a talk with someone who does not see a problem yet, and a shift to a topic they care about.
+- [Motivational Interviewing Role-Play - "Double Approach-Avoidance" - Opioid Use](https://www.youtube.com/watch?v=Qwbm0s5970M). Uploader not shown in results. Demonstrates one named type of ambivalence.
+- [The Effective School Counselor With a High Risk Teen: Motivational Interviewing Demonstration](https://www.youtube.com/watch?v=_TwVa4utpII). University of Florida Institute for Child Health Policy. Made by a university health policy institute, with a matched lower-risk version for comparison.
+- [The Effective School Counselor With a Lower-Risk Teen: Motivational Interviewing Demonstration](https://www.youtube.com/watch?v=v21ZLg8n8do). University of Florida Institute for Child Health Policy. The pair lets a viewer see how the approach shifts with risk.
+- [Nutrition Counseling Role Play: Motivational Interviewing & Avoiding the Premature Focus Trap](https://www.youtube.com/watch?v=1dFz6YKDqbE). Uploader not shown in results. Isolates one common error: choosing the topic before the other person has.
+- [Motivational Interviewing (MI) with William Miller Video](https://www.youtube.com/watch?v=cj1BDPBE6Wk). William R. Miller. The method described by its originator.
+- [Dr. William Miller, "Motivational Interviewing: Facilitating Change Across Boundaries"](https://www.youtube.com/watch?v=6EeCirPyq2w). William R. Miller. A full talk rather than a clip or a role-play.
+- [Motivational Interviewing: A Dialogue with the Practice's Co-founder William R. Miller](https://www.youtube.com/watch?v=DSHh6V9yNzg). Allen Zweben and William R. Miller. Origin story told in conversation with a fellow researcher.
+- [The Power of Pre-Suasion](https://www.youtube.com/watch?v=_hem3-8XbEI). Robert Cialdini (2016). Includes a section on ethics, which most influence talks leave out.
 
 ### Videos: Negotiation
 
@@ -563,6 +1126,14 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [The walk from "no" to "yes"](https://go.ted.com/C7VE7). William Ury (2010). Shifts focus from the two parties to the people around them.
 - [Never Split the Difference | Talks at Google](https://m.youtube.com/watch?v=guZa7mQV1l0&pp=ygULI3N1bnNldGFsa3M%3D). Chris Voss. Clear source for popular techniques. They rest on field experience, and labelling can feel manipulative when it is not sincere.
 - [NVC Marshall Rosenberg - San Francisco Workshop](https://www.youtube.com/watch?v=l7TONauJGfc). Marshall Rosenberg. Shows the founder improvising, which is far less scripted than the method's textbook version. Outcome research is limited.
+- [Dominic Barter Curso Básico Comunicação Não-Violenta (CNV) Curitiba maio/2013](https://www.youtube.com/watch?v=ljgJ8w07S_U). Dominic Barter (2013). Shows a course in progress, in Portuguese.
+- [Dominic Barter: Mutual Aid Networks to Dialogical Social Systems](https://www.youtube.com/watch?v=MDGTlGjEc1s). Dominic Barter. Treats dialogue as a system a community builds.
+- [Marshall Rosenberg - NonViolent Communication Training - Introduction with Dominic Barter - S01EP1](https://youtube.com/watch?pp=0gcJCa0JAYcqIYzv&v=pKB9VDcIEeM). Marshall Rosenberg. Recorded at a residential training, with an introduction by a senior practitioner.
+- [Complete Demonstration of a Mediation Session](https://m.youtube.com/watch?pp=ygUJI2FkcmNvdXJ0&v=xgQZbJijXF4). IFIM Law School, Centre for ADR. Shows a full process, where most clips show only the opening.
+- [MWI Opening Statement - Harvard Mediation Pedagogy Conference](https://www.youtube.com/watch?v=xmZyztC9PCU). Chuck Doran. Made for people who teach mediation.
+- [Sample Opening Statement for Mediation of an Internal Workplace Conflict](https://www.youtube.com/watch?v=IDRssWkB_cY). Golden Gate University (student demonstration). Workplace case, not a commercial dispute.
+- [Margaret Neale: Negotiation: Getting What You Want](https://www.youtube.com/watch?v=MXFpOWDAhvM). Margaret Neale. A researcher’s calm alternative to hostage-style advice.
+- [How to Negotiate Your Compensation in a Tight Economy](https://www.youtube.com/watch?v=C6wh_Kzy9ow). Margaret Neale. Narrow focus on pay when the employer says there is no money.
 
 ### Videos: High-stakes and difficult conversations
 
@@ -570,6 +1141,13 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Why Don't We Talk About Dying?](https://ted.com/talks/kathryn_mannix_why_don_t_we_talk_about_dying/transcript). Kathryn Mannix. Gives the listener's part of a deathbed conversation, which is rarely taught.
 - [What makes life worth living in the face of death](https://www.ted.com/talks/lucy_kalanithi_what_makes_life_worth_living_in_the_face_of_death?quote=1725). Lucy Kalanithi. Shows a serious-illness conversation from inside a marriage as well as from the doctor's side.
 - [The bridge between suicide and life](https://www.ted.com/talks/kevin_briggs_the_bridge_between_suicide_and_life). Kevin Briggs (2014). Advice to ask directly matches professional suicide-prevention guidance. It does not replace crisis training.
+- [Breaking Bad News Demonstration - OSCE Guide](https://youtube.com/watch?pp=0gcJCf0Ao7VqN5tD&v=MKnWkrPLGOs). Uploader not shown in results. A complete scripted example of one very hard conversation. It is exam preparation, so expect a tidy version.
+- [PON Live! Difficult Conversations: How to Discuss What Matters Most](https://www.youtube.com/watch?v=ICiuyW-qoVI). Sheila Heen and Doug Stone (2023). Two of the authors reflect on what changed for the new edition.
+- [Elizabeth Anderson, "Can We Talk?" November 11, 2019](https://www.youtube.com/watch?v=NGVgvFERgqA). Elizabeth Anderson (2019). Asks how to raise a moral issue without shaming the listener.
+- [2019 Annual Uehiro Lectures in Practical Ethics (2/3): Improving Political Discourse (1): Re-learning how to talk about facts across group identities](https://www.podcasts.ox.ac.uk/index.php/2019-annual-uehiro-lectures-practical-ethics-23-improving-political-discourse-1-re-learning-how). Elizabeth Anderson (2019). Puts the problem in group norms, not in individual skill.
+- [2019 Annual Uehiro Lectures in Practical Ethics (3/3): Improving Political Discourse (2): Communicating moral concern beyond blaming and shaming](https://podcasts.ox.ac.uk/2019-annual-uehiro-lectures-practical-ethics-33-improving-political-discourse-2-communicating-moral). Elizabeth Anderson (2019). The Oxford version of her argument, part of a set of three. It overlaps with her other talk from the same autumn.
+- [La diferencia entre “Hablar” y “Comunicar” LA COMUNICACIÓN ASERTIVA Mario Alonso Puig](https://www.youtube.com/watch?v=ql-cDA0pOBs). Mario Alonso Puig. Popular Spanish speaker on assertiveness. Motivational in style, so not evidence.
+- [Hard To Ask, Hard To Hear: What Gets in the Way of Suicide Assessment](https://www.youtube.com/watch?v=PaV6d5ISLsg). Doreen Marshall and Roger Pottanat. Looks at the asker’s own reluctance.
 
 ### Videos: Digital and AI-mediated communication
 
@@ -577,12 +1155,31 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Txtng is killing language. JK!!!](https://ted.com/talks/john_mcwhorter_txtng_is_killing_language_jk/transcript). John McWhorter (2013). Explains why a text marker can lose its literal meaning and start to manage empathy.
 - [Connected, but alone?](https://www.ted.com/talks/sherry_turkle_connected_but_alone). Sherry Turkle (2012). Early and influential. Based mainly on interviews and observation, and later evidence on technology and loneliness is mixed.
 - [You are not alone in your loneliness](https://www.ted.com/talks/jonny_sun_you_are_not_alone_in_your_loneliness). Jonny Sun (2019). Pairs well with Turkle, since it argues that online contact can produce close friendship.
+- [Artificial Intimacy: What Happens When We Turn to AI for Connection? With Sherry Turkle, PhD](https://www.youtube.com/watch?v=EpdbMdrlu3A). Sherry Turkle. A psychologist known for work on technology applies it to chatbots. Argument more than data.
+- [Artificial Intimacy: Who We Become When We Talk to Machines](https://www.youtube.com/watch?v=PihbBN1sma4). Sherry Turkle. Asks what talking to machines does to the person.
+- [Jeff Hancock(Stanford University) - 'AI-Mediated Communication'](https://www.youtube.com/watch?v=N8_IQFuIisM). Jeff Hancock. Research-led talk by a scholar of the field, where most videos on AI and talk are opinion.
+- [2021 UCSB Lambda Pi Eta Choice Scholar Lecture](https://www.youtube.com/watch?v=XGE4oV8W0u0). Jeff Hancock (2021). Given before chatbots became common, so it shows the earlier questions.
+- [Generative AI and the End of Trust](https://www.youtube.com/watch?v=XUCUNvu8QUg). Jeff Hancock and Nate Persily. Moves from chatbots as partners to trust between people.
 
 ### Videos: Cross-cultural and multilingual communication
 
 - [Why I keep speaking up, even when people mock my accent](https://www.ted.com/talks/safwat_saleem_why_i_keep_speaking_up_even_when_people_mock_my_accent). Safwat Saleem (2016). Joins accent and stuttering in one account of who is allowed to sound normal.
 - [3 ways to speak English](https://www.ted.com/talks/jamila_lyiscott_3_ways_to_speak_english). Jamila Lyiscott (2014). Performs code-switching instead of describing it, and questions the word articulate.
 - [Erin Meyer: Working Across Cultures - Global Matters](https://www.youtube.com/watch?v=jUwFN3lzRFo). Erin Meyer. Clear source for a popular framework. Country averages describe groups and can turn into stereotypes when applied to one person.
+- [Why learn a language?](https://www.gresham.ac.uk/watch-now/why-learn-language). Tim Connell. A languages professor makes the case to a general audience.
+- [An Introduction to Rare and Endangered Languages](https://www.gresham.ac.uk/watch-now/introduction-rare-and-endangered-languages). Tim Connell (2011). Treats languages as things communities keep or lose, a topic absent from most communication courses.
+- [Shakespearean England and Views of the Irish Language](https://www.gresham.ac.uk/watch-now/shakespeare-irish). Mícheál Ó Mainnín. Shows language prejudice in a historical setting.
+- [Different Lives, Different Languages with Carol Padden -- The Good Life](https://www.uctv.tv/shows/Different-Lives-Different-Languages-with-Carol-Padden-The-Good-Life-25952). Carol Padden. Led by a Deaf scholar and linguist.
+- [ASLTA 2021 - Interview with Paddy Ladd](https://www.youtube.com/watch?v=7mSdMnNdiU0). Paddy Ladd (2021). From the scholar who developed the idea of Deafhood.
+- [Paddy's Deafhood Pedagogies](https://vimeo.com/81022038). Paddy Ladd. Deaf teaching practice described from inside the culture.
+- [The Deaf Way II: Presentation Series Language and Culture Philosophy of Deaf Culture](http://videocatalog.gallaudet.edu/?video=15770). Paddy Ladd. Held in a university archive, which makes it more stable than a video site.
+- [Deaf History Month: Ben Bahan Interview](https://www.youtube.com/watch?v=glTXcUy_g-g). Ben Bahan (2015). A scholar and storyteller in one.
+- [Developing Intercultural Consciousness for Multicultural Survival](https://www.youtube.com/watch?v=pie3BO8i7HY). Milton J. Bennett. Developmental view, unlike lists of national traits.
+- [How can leaders reconcile cultural differences? (CLIP)](https://www.youtube.com/watch?v=eQD0uXhxJU4). Fons Trompenaars (2018). Seeks to combine opposing values. From a consultant with a commercial framework.
+- [講演「なぜ，演劇で日本語教育？」（平田オリザ）／第14回NINJALフォーラム](https://www.youtube.com/watch?v=9bxzRHgE_pQ). Oriza Hirata. Links theatre with second-language speech.
+- [The Significance of Linguistic Profiling](https://www.youtube.com/watch?v=GjFtIg-nLAA). John Baugh. The researcher whose work brought the term into use.
+- [April 13, 2022–Lillian Cruz Orengo, "You Speak with An Accent…Linguistic Profiling in Academia"](https://www.youtube.com/watch?v=pPVk8mP4KU8). Lillian Cruz-Orengo (2022). Applies the idea to academic life.
+- [Kelly Wright: Raciolinguistic profiling: Passing for American means speaking without an accent](https://www.youtube.com/watch?v=2YiSTziPt5o). Kelly Wright. Adds the historical side of accent prejudice.
 
 ### Videos: Learning
 
@@ -593,6 +1190,14 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [I'm deaf, but we can still talk](https://www.ted.com/talks/rebekah_afari_i_m_deaf_but_we_can_still_talk?view=transcript). Rebekah Afari. Delivered in sign, so the audience experiences reliance on an interpreter.
 - [Bridging the deaf and hearing world](https://www.ted.com/talks/jerick_hartono_bridging_the_deaf_and_hearing_world). Jerick Hartono. One of few accessible talks on a non-Western sign language community.
 - [Studio III Atlass - Damian Milton on 'Double Empathy'](https://www.youtube.com/watch?v=3-zq8r-igAo). Damian Milton (2017). From the originator, who is autistic. It moves the fault from one person to the pairing.
+- [If You Stutter: Advice for Adults](https://m.youtube.com/watch?v=QBrRnNtTiT0). Stuttering Foundation. Mixes lived experience with clinical demonstration.
+- [Adult Stuttering](https://www.youtube.com/watch?v=pYX1yUVJe2Q). Sharon Ron. Clinician’s plain answer to common questions.
+- [Clinical Implications of Sensory-Movement Differences in Autism](https://www.uctv.tv/shows/Clinical-Implications-of-Sensory-Movement-Differences-in-Autism-39751). Ian Nordling and others (2024). Includes a nonspeaking autistic man’s account. ASHA advises against prompted spelling methods because authorship is not established; that position does not cover independent typing.
+- [My Experience with Autism - Temple Grandin](https://www.uctv.tv/shows/My-Experience-with-Autism-Temple-Grandin-12868). Temple Grandin (2007). An autistic scientist describes learning social life. One person’s account, not a general rule.
+- [Responding with Validation in Early Dementia](https://www.youtube.com/watch?v=u3byw9P3uew). Teepa Snow. Early-stage focus, where most clips show later stages.
+- [Demonstration of Responding to Paranoia](https://www.youtube.com/watch?v=2e3WRXY118A). Teepa Snow. Handles one very specific and painful situation.
+- [Communicating with Someone Who Has Alzheimers or Dementia](https://www.youtube.com/watch?v=VWZmGAUS4VQ). Teepa Snow. General overview before the narrower demonstrations.
+- [平田オリザ先生「セラピストのコミュニケーション能力を養うためのワークショップ Vol.10」](https://www.youtube.com/watch?v=6LKzRfNQAbQ). Oriza Hirata (2024). Theatre methods used with therapists.
 
 ## Podcast episodes
 
@@ -601,6 +1206,7 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Why Conversations Go Wrong](https://www.hiddenbrain.org/podcast/why-conversations-go-wrong/). Hidden Brain. Shows that overlapping speech and rapid questions can signal warmth in one style and rudeness in another.
 - [The rise of 'therapy speak'](https://www.apa.org/news/podcasts/speaking-of-psychology/therapy-speak). Speaking of Psychology. Examines a current habit in which psychological words can end a conversation instead of opening it.
 - [855: That's a Weird Thing to Lie About](https://www.thisamericanlife.org/855/transcript). This American Life. Includes an autistic guest who describes small talk as a cultural script, useful for the neurodiversity unit.
+- [36: Villages, gifs, and children: Researching signed languages in real-world contexts with Lynn Hou](https://metacast.app/podcast/lingthusiasm---a-podcast-that-s-enthusiastic-about/9bgHew1A/36-villages-gifs-and-children-researching-signed-languages-in-real-world-contexts-with-lynn-hou/YxGOCufL). Lingthusiasm (2019). Moves past national sign languages such as ASL to show how signing grows in small communities.
 
 ### Podcast episodes: Social cognition and perception
 
@@ -620,6 +1226,12 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [The Commuter's Paradox: Why We Misjudge Social Connection (With Nick Epley)](https://www.schwab.com/learn/story/commuters-paradox-why-we-misjudge-social-connection-with-nick-epley). Choiceology. Prediction-then-test is a ready-made exercise. Note that a brokerage firm produces the show.
 - [How to have great conversations](https://www.apa.org/news/podcasts/speaking-of-psychology/conversation-chemistry). Speaking of Psychology. Lets a scientist check a popular author in real time.
 - [Podcast #742: The Power of Strangers](https://www.artofmanliness.com/social/social-skills/podcast-742-the-power-of-strangers/). The Art of Manliness. Brings in history and greeting customs beside the psychology.
+- [207. How to have better conversations](https://omny.fm/shows/the-psychology-of-your-20-s/207-how-to-have-better-conversations). The Psychology of Your 20s. Popular and accessible. Check any study it cites, since the host summarises quickly.
+
+### Podcast episodes: Questions and curiosity
+
+- [Episode 226: Terry Gross](https://longform.org/player/longform-podcast-226-terry-gross). Longform Podcast (2017-01-04). Preparation and spontaneity are treated as partners. The setting is edited radio, not private talk.
+- [Behind the Mic: The Art of the Interview with Jessi Hempel (bonus)](https://omny.fm/shows/how-i-work/bonus-behind-the-mic-the-art-of-the-interview-with-jessi-hempel). How I Work. Speaks to work settings as well as journalism.
 
 ### Podcast episodes: Topics and being interesting
 
@@ -636,6 +1248,7 @@ Every item with its source, grouped by type and then by main domain. Items marke
 ### Podcast episodes: Social intelligence and groups
 
 - [How to fix meetings (w/ Master Fixer Priya Parker)](https://www.ted.com/podcasts/ted.com/podcasts/how-to-fix-meetings-w-master-fixer-priya-parker-transcript). Fixable. Uses real problems brought by listeners.
+- [Hearing Loss LIVE! Talks Hearing Loss Teamwork](https://uk.player.fm/series/hearing-loss-live-podcast/hearing-loss-live-talks-hearing-loss-teamwork). Hearing Loss LIVE! Podcast. Explains why cross talk is so hard: the listener cannot tell where sound comes from.
 
 ### Podcast episodes: First impressions
 
@@ -649,26 +1262,95 @@ Every item with its source, grouped by type and then by main domain. Items marke
 ### Podcast episodes: Voice
 
 - [How to Find Your Voice (with Greta Morgan)](https://www.ted.com/podcasts/how-to-be-a-better-human/how-to-find-your-voice-transcript). How to Be a Better Human. Covers voice as something that can change or fail, from someone whose work depends on it.
+- [262. Own the Room: How Voice, Breath, and Body Work Together](https://metacast.app/podcast/think-fast-talk-smart-communication-techniques/0mEaU4ij/262-own-the-room-how-voice-breath-and-body-work-together/xrtHYdik). Think Fast, Talk Smart (2026-02-09). Theatre training knowledge brought to everyday speakers. Not tested in trials in the episode.
+- [Voice and Speech (Episode 16)](https://paulmeier.com/2019/05/01/episode-16-voice-and-speech). In a Manner of Speaking (2019-05-01). A primary source, since Linklater died in 2020. The method rests on teaching tradition.
+- [The Woman's Voice (Episode 54)](https://paulmeier.com/2022/07/06/july-podcast-welcomes-patsy-rodenburg). In a Manner of Speaking (2022-07). Frames quiet or restricted voices as learned habits. Read next to research on listener bias.
+- [The Music in Speech](https://www.20k.org/episodes/themusicinspeech). Twenty Thousand Hertz. Sound design makes prosody easy to hear, which text cannot do.
+- [I Speak Easy: How to find your voice (Ep. 75)](https://www.20k.org/episodes/speakeasy). Twenty Thousand Hertz. Shows a professional voice as something worked on, with its flaws audible.
+- [Vocal Discords](https://www.20k.org/episodes/vocaldiscords). Twenty Thousand Hertz. Voice health is missing from most speaking advice.
+- [Mind the Gap](https://www.20k.org/episodes/mindthegap). Twenty Thousand Hertz. Good prompt for asking what is lost when a familiar voice goes.
+- [Change your pitch, change your meaning](https://metacast.app/podcast/this-is-a-voice/vM3RRXRx/change-your-pitch-change-your-meaning-vocal-exercises-from-this-is-a-voice-book/6TuiiUQQ). This Is A Voice. Directly practisable. The show also promotes the hosts' books and coaching.
+- [Golden Nuggets: Pitch, Pace & Power in Speaking Voice](https://metacast.app/podcast/this-is-a-voice/vM3RRXRx/golden-nuggets-4th-april---pitch-pace-and-power-in-speaking-voice/60ckrndV). This Is A Voice. The demonstration covers nearly two octaves, far more range than most people use.
+- [From Upspeak To Vocal Fry: Are We 'Policing' Young Women's Voices?](https://www.npr.org/2015/07/23/425608745/from-upspeak-to-vocal-fry-are-we-policing-young-womens-voices). Fresh Air (NPR) (2015-07-23). Holds a real disagreement. The linguist questions the listener and the pathologist trains the speaker.
+- [Fiat Vox: The history of why some say women sound shrill, immature](https://news.berkeley.edu/?p=69819). Fiat Vox (UC Berkeley). Places today's complaints in a longer history of judging women's speech.
+- [How I Learned to Stop Worrying and Love My Voice](https://wnycstudios.org/story/how-i-learned-stop-worrying-and-love-my-voice). Werk It (WNYC Studios). Told by a radio host who received the complaints, so the bias is concrete.
+- [Dr. Reena Gupta](https://www.iheart.com/podcast/1119-permission-to-speak-57847257/episode/dr-reena-gupta-60440332). Permission to Speak. A throat doctor's view is a check on coaching claims about voice damage.
+- [Prosody & Lipreading Go Hand in Hand](https://feeds.buzzsprout.com/1841111/episodes/17677126-prosody-lipreading-go-hand-in-hand). Hearing Loss LIVE! Podcast. Clear phrasing may help a lipreader more than exaggerated mouth shapes.
+- [Prise de parole naturelle et incarnée : sortir du formatage et de la performance](https://podcast.ausha.co/eclatsdevoix/prise-de-parole-naturelle-et-incarnee-sortir-du-formatage-et-de-la-performance). Éclats de voix. Pushes back on the standard polished speaker.
 
 ### Podcast episodes: Storytelling
 
 - [How to tell a good story](https://www.npr.org/2022/04/30/1095781493/life-kit-how-to-tell-a-good-story). Life Kit (NPR) (2022-04). Adds a rare point: a good story invites one back.
 - [How to tell better stories | Matthew Dicks](https://lennysnewsletter.com/p/how-to-tell-better-stories-matthew). Lenny's Podcast (2023-12). The dinner test filters out performance: if you would not say it at dinner, cut it.
 - [Podcast #462: How to Tell Better Stories](https://www.artofmanliness.com/social/social-skills/how-to-tell-better-stories/). The Art of Manliness (2018-11). Says plainly that the moment can be small, which helps people who think nothing happens to them. Overlaps with the Lenny's Podcast interview; use one.
+- [78: Bringing stories to life in Auslan: Interview with Gabrielle Hodge](https://chartable.com/podcasts/lingthusiasm-a-podcast-thats-enthusiastic-about-linguistics/episodes/136996868-78-bringing-stories-to-life-in-auslan-interview-with-gabrielle-hodge). Lingthusiasm (2023). Links storytelling craft to language structure. Speakers can borrow the idea of enacting, not only describing.
+- [The Moth Shares Its Craft in 'How to Tell a Story'](https://kqed.org/forum/2010101888922/the-moth-shares-its-craft-in-how-to-tell-a-story). KQED Forum. Applies stage storytelling to job interviews and introductions.
+- [Just be human: How The Moth works with its community to tell true stories live](https://journalism.co.uk/podcast/just-be-human-how-the-moth-works-with-its-community-to-tell-true-stories-live-/s399/a702168). Journalism.co.uk podcast. Shows the coaching behind stories that sound effortless.
+- [Scriptnotes, Episode 403: How to Write a Movie](https://johnaugust.com/2023/how-to-write-a-movie-encore). Scriptnotes (2019-06). Rejects fill-in-the-blank story templates. This is one writer's method.
+- [Scriptnotes, Episode 673: Structure, and How to Enjoy a Movie](https://audible.ca/podcast/673-Structure-and-How-to-Enjoy-a-Movie/B0DV9Z475J). Scriptnotes (2025-01-28). Adds the view from the audience's seat.
 
 ### Podcast episodes: Humour
 
 - [223. Laughing Matters: Levity, Leadership, and Lasting Connection](https://metacast.app/podcast/think-fast-talk-smart-communication-techniques/0mEaU4ij/223-laughing-matters-levity-leadership-and-lasting-connection/QILvI34R). Think Fast, Talk Smart (2025-08). Separates levity from joke-telling, which helps people who do not think of themselves as funny.
 - [What makes things funny? With Peter McGraw, PhD](https://www.apa.org/news/podcasts/speaking-of-psychology/humor-theory). Speaking of Psychology. Gives learners a way to diagnose why a joke failed: too harmless or too harmful.
+- [How to Write a Joke (Ep. 646)](https://99percentinvisible.org/episode/646-how-to-write-a-joke/transcript/). 99% Invisible. Treats a joke as a designed object, which suits learners who think humour is only a gift.
+- [Sinbad Doesn't Write Jokes](https://globalplayer.com/podcasts/episodes/7DrZPad). Good One: A Podcast About Jokes. A useful counterexample to joke-formula teaching.
+- [Laughter: The Best Medicine](https://hiddenbrain.org/podcast/laughter-the-best-medicine/). Hidden Brain (2019-01-10). You can bring warmth to talk without being funny.
+- [Episode 12: How to be funnier](https://bps.org.uk/research-digest/episode-12-how-be-funnier). PsychCrunch (British Psychological Society Research Digest). One of few shows to ask whether humour can be trained at all.
+- [Podcast #137: The Humor Code with Peter McGraw](https://www.artofmanliness.com/character/self-improvement/podcast-137-the-humor-code-with-peter-mcgraw/). The Art of Manliness. Benign violation is a helpful lens, but it explains jokes better than it produces them.
+- [AoC Toolbox: Banter (Episode 409)](https://theartofcharm.com/podcast-episodes/aoc-toolbox-banter-episode-409). The Art of Charm. Aimed at practice, but the show also promotes paid coaching. Treat it as opinion.
+- [Exploring the game of the scene](https://chartable.com/podcasts/the-improv-chronicle-podcast/episodes/82434193-exploring-the-game-of-the-scene). The Improv Chronicle. The same skill supports callbacks in ordinary talk.
+- [Yes, Also: Heather Anne Campbell](https://creators.spotify.com/pod/profile/yes-also/episodes/Yes--Also---Heather-Anne-Campbell-e2nlk5b). Yes, Also. Tests improv rules such as agreement instead of repeating them.
+- [Shannon O'Neill and Brandon Scott Jones](https://arts.gov/stories/podcast/shannon-oneill-and-brandon-scott-jones). Art Works (National Endowment for the Arts). From a public arts agency, so there is less self-promotion.
+- [Connected Comedy Podcast Episode 46: If This Unusual Thing Is True](https://blubrry.com/connectedcomedy/1863784/connected-comedy-podcast-episode-46-if-this-unusual-thing-is-true/). Connected Comedy. One question can extend a single funny remark into a run.
+
+### Podcast episodes: Rhetoric
+
+- [Podcast #639: Why You Should Learn the Lost Art of Rhetoric](https://www.artofmanliness.com/character/advice/podcast-639-why-you-should-learn-the-lost-art-of-rhetoric/). The Art of Manliness. A lively start. It is less careful than an academic source.
+- [Ep. 247: Aristotle on Rhetoric and Emotions (Part One)](https://globalplayer.com/podcasts/episodes/7Drbdr8). The Partially Examined Life. Goes to the original text, not the usual ethos, pathos, logos slide.
+- [Rhetoric](https://pocketcasts.com/podcast/comm-theory-unraveled/bd8be230-fae0-013c-30d2-0affccc8fded/rhetoric/04520188-8f77-411f-82db-1e71771579eb). Comm Theory Unraveled. The film example makes a good classroom exercise.
+- [Why Every Day Should be Science Friday](https://www.everand.com/podcast/505490071/Why-Everyday-Should-be-Science-Friday). Clear+Vivid with Alan Alda. Both are interviewers, so it doubles as a lesson in asking for clarity.
+- [The Science Guy on Science and Uncertainty](https://www.globalplayer.com/podcasts/episodes/7DrruaC). Clear+Vivid with Alan Alda. Uncertainty is hard to voice, and few speaking guides cover it.
+
+### Podcast episodes: Public speaking and stage
+
+- [Dylan Cooper - Excelling in Public Speaking and Webinars](https://creators.spotify.com/pod/profile/tim-mackesey/episodes/Dylan-Cooper---Excelling-in-Public-Speaking-and-Webinars-e2dn95r). Stuttering Solutions Atlanta. An encouraging single case chosen by the host, so it says nothing about typical results.
+- [Speaking Without Freaking Out: How to Tackle Communication Anxiety](https://gsb.stanford.edu/insights/speaking-without-freaking-out-how-tackle-communication-anxiety). Think Fast, Talk Smart (2022-01-05). The widely quoted 85 percent figure has a weak source, so do not repeat it as fact.
+- [Stage Fright: The Devil That Haunts Us All (S4E136)](https://www.buzzsprout.com/2133353/episodes/18453345-stage-fright-the-devil-that-haunts-us-all). How To Talk To Humans. Stage experience, not clinical advice.
+- [Comment parler en public sans paniquer ?](https://www.slate.fr/podcasts/questions-genantes/comment-parler-en-public-sans-paniquer-28). Questions gênantes (Slate.fr). Frames fear of speaking as an ordinary awkward question, which lowers shame.
+- [Stéphane André : l'art oratoire pour se connecter aux autres (12)](https://podcast.ausha.co/objectif-mental/12-stephane-andre-l-art-oratoire-pour-se-connecter-aux-autres). Objectif Mental. Comes from the French theatre-based tradition, which differs from US slide advice.
 
 ### Podcast episodes: Friendship and community
 
 - [Relationships 2.0: The Power of Tiny Interactions](https://www.hiddenbrain.org/podcast/relationships-2-0-the-power-of-tiny-interactions/). Hidden Brain. Makes the case for minor contacts, which friendship advice tends to ignore.
 - [Do all my friends secretly hate me?](https://www.ted.com/podcasts/do-all-my-friends-secretly-hate-me). Corner Piece (TED) (2026). Addresses the listener's inner worry, not only social technique.
+- [How Long Does It Take to Make Friends (And How Does That Process Work, Anyway)? (#772)](https://www.artofmanliness.com/people/relationships/how-long-does-it-take-to-make-friends-podcast/). The Art of Manliness. Hours are correlated with closeness. They are not a guaranteed dose.
+- [Making friends in adulthood](https://whyy.org/episodes/making-and-keeping-friends/). WHYY. Reports about 50 hours to casual friend and 200 to close friend. Both come from self-report studies.
+- [Dr. Marisa G. Franco (Part 1)](https://www.hhs.gov/surgeongeneral/priorities/house-calls/dr-marisa-g-franco-part-1/index.html). House Calls with Dr. Vivek Murthy. Frames friendship as a public health subject.
+- [Just friends: rethinking the way we view platonic love](https://amp.cbc.ca/radio/tapestry/just-friends-this-author-wants-us-to-rethink-the-way-we-view-platonic-love-1.6689272). Tapestry (CBC). Brings in history, which most friendship advice skips.
+- [Conversation with Dr. Marisa G. Franco on friendship](https://therapyforblackgirls.com/?p=4513). Therapy for Black Girls. One of few episodes on ending a friendship well.
+- [Relationships 2.0: An Antidote to Loneliness](https://www.globalplayer.com/podcasts/episodes/7DreiBj). Hidden Brain (2022-11-14). Strong on the problem. Evidence for specific fixes is thinner.
+- [The Lonely American Man](https://www.hiddenbrain.org/?p=354). Hidden Brain (2018-03-20). Shows closeness between boys fading under social pressure, not by nature.
+- [You 2.0: The Gift of Other People](https://metacast.app/podcast/hidden-brain/u4xEzvnV/you-2-0-the-gift-of-other-people/8c8xpWCg). Hidden Brain (2024-08-19). Balances the case for company with respect for time alone.
 
 ### Podcast episodes: Dating and romantic relationships
 
 - [The science of healthy relationships with John and Julie Gottman](https://www.ted.com/podcasts/science-of-healthy-relationships-john-and-julie-gottman-transcript). ReThinking with Adam Grant (2022-12-13). Gives a structured exercise for problems that will not be solved, where most couples advice assumes a solution.
+- [Dating With A Stutter (Season 1, Episode 2)](https://proudstutter.org/proud-stutter-season-1-ep-2). Proud Stutter. Shows how a partner's early reaction can act as a filter.
+- [Accessibility with Hearing Partners](https://www.buzzsprout.com/1841111/episodes/16845085-accessibility-with-hearing-partners). Hearing Loss LIVE! Podcast. Moves the task from the person with hearing loss to both partners.
+- [Encore: How Hearing Loss Affects Intimacy, Marriage, and Relationships](https://buzzsprout.com/421432/episodes/19399389-encore-how-hearing-loss-affects-intimacy-marriage-and-relationships). The Hearing Matters Podcast. Covers what is lost when small remarks stop being repeated. The show comes from the hearing care trade.
+- [How hearing loss informs our intimate relationships](https://www.wunc.org/show/embodied-radio-show/2023-02-03/how-hearing-loss-informs-our-intimate-relationships-deaf-deafness-hard-of-hearing?_amp=true). Embodied (WUNC) (2023-02-03). Hears from people living with it, including a communication access advocate, and not only from clinicians.
+
+### Podcast episodes: Family communication
+
+- [Life on Delay: A Mother's Perspective with Ceil Hendrickson](https://music.amazon.co.uk/podcasts/58893688-90f4-4e5e-993f-7e1f46a09095/episodes/ba520fb7-babc-481f-97e7-d904d1f2700f/the-stuttering-springboard-life-on-delay-a-mothers-perspective-with-ceil-hendrickson). The Stuttering Springboard (2024-08). A parent's view is rare in this area. It is one family's account.
+- [Being Truly Family-Centered with Dr. David Luterman](https://www.buzzsprout.com/588661/episodes/18472320-being-truly-family-centered-with-dr-david-luterman). Stuttering Foundation Podcast (2026-01). Useful for any helper who tends to jump to advice.
+- [Hearing Loss LIVE! Talks Friends and Family](https://uk.player.fm/series/hearing-loss-live-podcast/hearing-loss-live-talks-friends-and-family). Hearing Loss LIVE! Podcast. Group meals are the hardest listening setting, and hosts can change them.
+- [How Do I Get My Teen Sons to Talk to Me? (Ep. 101)](https://drlisadamour.com/resource/how-do-i-get-my-teen-sons-to-talk-to-me/). Ask Lisa: The Psychology of Parenting. Reads withdrawal as normal development more often than as hostility.
+- [Lisa Damour: How to Talk to Teenagers](https://omny.fm/shows/everything-happens-with-kate-bowler/lisa-damour-how-to-talk-to-teenagers). Everything Happens with Kate Bowler. A warm general introduction. The Ask Lisa episodes are more specific.
+- [Midweek Reset: Connecting with teens](https://kcrw.com/culture/shows/life-examined/lisa-damour-psychology-communication-teenagers-parents). Life Examined (KCRW). Short enough to assign before a parent exercise.
+- [Family estrangement and reconciliation](https://whyy.org/episodes/family-estrangement-and-reconciliation/). WHYY. The expert has lived it from the parent's side, which shapes his view. Seek adult children's accounts too.
+- [The Family Estrangement Episode with Dr. Karl Pillemer](https://pocketcasts.com/podcast/sibling-revelry-with-kate-hudson-and-oliver-hudson/26e46730-e0cd-0137-b6cb-0acc26574db2/the-family-estrangement-episode-with-dr-karl-pillemer/367be637-ba14-4d68-b98b-35fcee2a88ab). Sibling Revelry with Kate Hudson and Oliver Hudson (2021). Research-based on both sides. Repair is not right where there is abuse.
 
 ### Podcast episodes: Workplace and career communication
 
@@ -701,6 +1383,12 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Chris Voss: How to Succeed at Hard Conversations](https://www.hubermanlab.com/episode/chris-voss-how-to-succeed-at-hard-conversations). Huberman Lab. Long format gives room for follow-up questions on hard talks outside bargaining.
 - [408. Connecting Like a Hostage Negotiator with Gary Noesner](https://blubrry.com/podcast___psychologists_off/145642897/408-connecting-like-a-hostage-negotiator-with-gary-noesner). Psychologists Off the Clock. Explains that most incidents involve people in crisis, not criminals with demands. Psychologists ask the questions.
 - [The secrets of a great apology](https://www.ted.com/podcasts/worklife/ted.com/podcasts/the-secrets-of-a-great-apology-transcript). WorkLife with Adam Grant. Argues that the word sorry is not the most important part.
+- [Conflict Tipping Podcast 36: Reframing Peace Mediation with Dr Owen Frazer](https://mediate.com/conflict-tipping-podcast-36-reframing-peace-mediation-with-dr-owen-frazer/). Conflict Tipping. About political peace processes. Lessons do not transfer directly to family or office disputes.
+- [Training Mediators: Skills, Challenges, and Building Resilience in Conflict Management](https://www.buzzsprout.com/2389104/episodes/18703155-training-mediators-skills-challenges-and-building-resilience-in-conflict-management). Conflict Skills. Rare focus on how the skill is taught, not only how it is used.
+- [456. High Conflict with Amanda Ripley](https://pocketcasts.com/podcast/psychologists-off-the-clock/1a77cb20-b352-0134-106e-25324e2a541d/456-high-conflict-with-amanda-ripley/f43f4e5e-3428-4a6d-8328-492d29b3dfd5). Psychologists Off the Clock. Includes a short self-check credited to mediator Gary Friedman, usable in the moment.
+- [The rewards of healthy conflict (w/ Master Fixer Amanda Ripley)](https://www.ted.com/podcasts/the-rewards-of-healthy-conflict-w-master-fixer-amanda-ripley-transcript). Fixable (TED). The work-focused version of Ripley's ideas. It overlaps with her other interviews.
+- [Conflict Tipping Podcast 33: Amanda Ripley's High Conflict with Ankur Delight](https://mediate.com/conflict-tipping-podcast-33-amanda-ripleys-high-conflict-with-ankur-delight/). Conflict Tipping. Discusses how a skilled mediator got trapped in his own local fight.
+- [Stories Mediators Tell: Episode 6, Lela Love](https://indisputably.simplecast.com/episodes/stories-mediators-tell-episode-6-lela-love). Stories Mediators Tell (Indisputably, Cardozo Law). Case stories show the choices that skill lists hide.
 
 ### Podcast episodes: High-stakes and difficult conversations
 
@@ -711,6 +1399,50 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Stump the VitalTalk Communication Experts: Gordon Wood, Holly Yang, Elise Carey](https://geripal.org/stump-the-vitaltalk-communication-experts-gordon-wood-holly-yang-elise-carey/). GeriPal. Hard cases show how experts adapt when the script does not fit.
 - [Serious Illness Conversation Guide: Podcast with Rachelle Bernacki and Jo Paladino](https://geripal.org/serious-illness-conversation-guide/). GeriPal (2019-03). A conversation guide with trial evidence, and frank talk about what the trial did and did not show.
 - [Miscommunication in Medicine: A podcast with Shunichi Nakagawa, Abby Rosenberg and Don Sullivan](https://geripal.org/miscommunication-in-medicine-a-podcast-with-shunichi-nakagawa-abby-rosenberg-and-don-sullivan/). GeriPal. Studies failures, which teach more than model conversations do.
+
+### Podcast episodes: Digital and AI-mediated communication
+
+- [Because Internet](https://languageonthemove.com/because-internet/). Language on the Move Podcast. Explains online habits as language change instead of decay.
+- [Because Internet (Science Friday segment)](https://www.sciencefriday.com/segments/because-internet/). Science Friday (2019-07). The same dots can seem neutral to one age group and tense to another.
+- [YANSS 194: How memes, text messaging, emojis, and internet culture are expanding the range of human expression, and ultimately, our minds](https://youarenotsosmart.com/2020/12/15/yanss-194-how-memes-text-messaging-emojis-and-internet-culture-are-expanding-the-range-of-human-expression-and-ultimately-our-minds). You Are Not So Smart (2020-12-15). The claim that this changes minds is broader than the language evidence.
+- [Because podcast](https://www.globalplayer.com/podcasts/episodes/7DraiuZ/). The Gray Area (Vox) (2019-11). The longest McCulloch interview here. Choose one of these, since the material overlaps.
+- [102. New Rules](https://pocketcasts.com/podcast/the-allusionist/4fe31850-7dc5-0132-e63c-5f4c86fd3263/102-new-rules/9d2e2e1a-094b-4f6c-a724-6d2645a2da22). The Allusionist (2019-07). Short and playful route into the same research.
+- [Deepfake Dallas](https://20k.org/episodes/deepfakedallas). Twenty Thousand Hertz. A few hours of recordings were enough for a copy. The technology has moved on since.
+- [Becoming the voice of Siri… by accident?](https://20k.org/episodes/siri). Twenty Thousand Hertz. A human story about who owns a voice.
+- [Using BIFF Responses](https://share.transistor.fm/e/66b4d4f3). It's All Your Fault: High Conflict People. Very practical for co-parents. The high conflict personality label is easy to misuse on anyone difficult.
+- [211. Small Screens, Strong Signals: Mastering Modern Communication](https://metacast.app/podcast/think-fast-talk-smart-communication-techniques/0mEaU4ij/211-small-screens-strong-signals-mastering-modern-communication/X8dSUibo). Think Fast, Talk Smart (2025-06-24). Phone calls get a clear role for rapport, which office advice often forgets.
+- [AI companions (Episode 361)](https://www.apa.org/news/podcasts/speaking-of-psychology/ai-companions). Speaking of Psychology (APA). Asks whether bots could be practice for isolated people. The long-term evidence is thin.
+- [Virtual communication](https://www.apa.org/news/podcasts/speaking-of-psychology/virtual-communication.html). Speaking of Psychology (APA). A research-led counterweight to webcam tips.
+- [When lonely hearts turn to AI](https://news.harvard.edu/gazette/story/2026/11/when-lonely-hearts-turn-to-ai/). Harvard Thinking (2026-11). Asks what is lost when a partner never pushes back.
+- [AI Chatbots and the Humans Who Love Them](https://www.scientificamerican.com/podcast/episode/ai-chatbots-and-the-humans-who-love-them/). Scientific American. Listens to users before judging them. Stories only, not prevalence data.
+- [Can A.I. Companions Replace Human Connection?](https://freakonomics.com/podcast/can-a-i-companions-replace-human-connection/). Freakonomics Radio network. Useful as a debate opener. Findings in this field change quickly.
+- [Episode 516: The Rise of AI Companionship](https://www.sexandpsychology.com/?p=91647). Sex and Psychology Podcast (2026-07). Points to steady agreement as the feature to worry about.
+
+### Podcast episodes: Cross-cultural and multilingual communication
+
+- [What Everyone Should Know About ASL and Deaf Culture](https://lrc.cornell.edu/corrine-occhino-what-everyone-should-know-about-asl-and-deaf-culture-podcast-transcription). Speaking of Language (Cornell Language Resource Center). Sets out that there is no universal sign language. Strong starting point for hearing learners.
+- [Moving Through Deaf Worlds](https://sapiens.org/language/deaf-migrants-jordan-japan). SAPIENS. The transcript notes that quotes were signed, translated and then voiced. That itself teaches about mediated speech.
+- [Between Deaf and hearing cultures](https://www.languageonthemove.com/between-deaf-and-hearing-cultures/). Language on the Move Podcast. Shows how hearing relatives carry meaning between two cultures inside one family.
+- [The power of sign language: history, culture, art](https://www.wunc.org/show/embodied-radio-show/2024-03-22/asl-power-of-sign-language-history-culture-art-deaf-hard-of-hearing?_amp=true). Embodied (WUNC) (2024-03-22). Presents ASL as culture, not as an aid for people who cannot hear.
+- [Nyle DiMarco on Deaf Utopia](https://judithheumann.com/?p=2365). The Heumann Perspective. Both speakers know access from the inside, so basics give way to politics and family.
+- [Melanie McKay-Cody](https://judithheumann.com/melaniemckaycody/). The Heumann Perspective. Shows that signing in North America did not begin with ASL.
+- [Libro.fm Podcast Episode 14: Interview with Sara Nović](https://blog.libro.fm/libro-fm-podcast-episode-14-interview-with-sara-novic/). Libro.fm Podcast. The recording is itself an example of an interpreted conversation done well.
+- [Sara Nović on TRUE BIZ](https://www.everand.com/podcast/591789221/Sara-Novi%C4%87-on-TRUE-BIZ-True-Biz-is-an-ASL-idiom-It-doesn-t-have-one-direct-translation-into-English-but-a-few-of-the-things-that-it-could-mean-se). Poured Over (Barnes & Noble) (2022-04-12). A neat case of meaning that does not map across languages.
+- [In 'Mother Tongue,' author Sara Nović examines deaf history, and writes her own](https://www.shortform.com/podcast/episode/npr-s-book-of-the-day-2026-06-02-episode-summary-in-mother-tongue-author-sara-novic-examines-deaf-history-and-writes-her-own). NPR's Book of the Day (2026-06-02). A recent entry point on why early access to language matters.
+
+### Podcast episodes: Learning
+
+- ['Life on Delay' chronicles what it means to live with and accept a stutter](https://www.npr.org/2023/01/19/1150142742/life-on-delay-chronicles-what-it-means-to-live-with-and-accept-a-stutter). NPR author interview (Weekend Edition) (2023-01-19). A short way in for listeners who do not stutter. Fluent partners shape how hard a conversation feels.
+- [How Writer John Hendrickson Learned to Embrace His Stutter](https://www.brainandlife.org/podcast/how-writer-john-hendrickson-learned-to-embrace-his-stutter). Brain & Life (2023-08-31). Pairs a personal account with a clinical frame, so fluency is not treated as the only goal.
+- [Ep. 79: Life on Delay with John Hendrickson](https://de.player.fm/series/transcendingx-raw-conversations-and-practical-tips-to-break-through-stuttering-communication-fears-and-become-who-you-truly-are/ep-79-life-on-delay-with-john-hendrickson). Transcending Stuttering. Longer and more detailed than the press interviews, with chapters on partners and takeaways.
+- [John Hendrickson on Embracing Disability with Stoicism](https://dailystoic.com/?p=14365). The Daily Stoic (2023-02-08). The philosophical angle is reflection, not treatment evidence.
+- [John Hendrickson and Making Peace with a Stutter](https://chartable.com/podcasts/proud-stutter/episodes/132228657-john-hendrickson-and-making-peace-with-a-stutter). Proud Stutter. Useful because the audience is people who stutter, so basics are skipped and dating is discussed.
+- [Part 1: Monster Study - The Stutterer's Perspective](https://creators.spotify.com/pod/profile/stutterology/episodes/Part-1-Monster-Study---The-Stutterers-Perspective-e2b96ju). Stutterology. Good for teaching research ethics. The study does not show that criticism causes stuttering.
+- [Making Peace with a Stutter (Ep. 716)](https://stuttertalk.com/?p=9973). StutterTalk (2022-12-07). StutterTalk has run since 2007, so it is a way into community debates on fluency and acceptance.
+- [Stuttering, Blackness, and Music with JJJJJerome Ellis, Part 1](https://proudstutter.org/proud-stutter-season-1-ep-8-part-1). Proud Stutter. Treats the pause as something with meaning, not an absence.
+- [Stuttering, Blackness, and Music with JJJJJerome Ellis, Part 2](https://www.podbean.com/ew/dir-d5rjp-12878f7f). Proud Stutter. A fresh way for listeners to learn patience with silence.
+- [Cherishing Stuttering with JJJJJerome Ellis (Ep. 723)](https://chartable.com/podcasts/stuttertalk-changing-how-you-think-about-stuttering/episodes/151431776-cherishing-stuttering-with-jjjjjerome-ellis-ep-723). StutterTalk (2023-09-24). Goes further than acceptance. Some people who stutter want therapy and will disagree.
+- [Stuttering and sign language](https://metacast.app/podcast/stuttering-is-cool/BDHG0D01/stuttering-and-sign-language/CaYHLS8x). Stuttering is Cool. An unusual meeting of two access topics. Opinion and experience, not data.
 
 ## Articles and newsletters
 
@@ -725,20 +1457,44 @@ Every item with its source, grouped by type and then by main domain. Items marke
 ### Articles and newsletters: Listening
 
 - [How I learned to listen](https://blog.ted.com/how-i-learned-to-listen/). Dave Isay (2015). The founder of StoryCorps on interviewing ordinary people. He suggests the listener should finish more tired than the speaker.
+- [5 ways that active listening can backfire](https://www.ian-leslie.com/p/5-ways-that-active-listening-can). Ian Leslie. Argues that a stock listening technique can feel controlling. Balances the usual advice.
+- [How to listen](https://technosapiens.substack.com/p/how-to-listen). Jacqueline Nesi. A psychologist who writes on families and technology gives listening advice for everyday life.
+- [Becoming great at listening](https://shreyasdoshi.substack.com/p/becoming-great-at-listening). Shreyas Doshi. A product leader's view of listening at work. Experience, not research.
+- [We've Raised a Generation of People Who Can't Wait for Their Turn to Speak](https://coffeeandjunk.substack.com/p/purposeful-listening). Author not recorded. Opinion on impatience in talk. The generational claim is not backed by data seen here.
 
 ### Articles and newsletters: Conversation craft
 
 - [How a great conversation is like a game of catch](https://www.ted.com/ideas/how-a-great-conversation-is-like-a-game-of-catch/). Author not recorded. Argues for balance between talking and listening. The advice is familiar, but the catch image is an easy way to teach turn balance.
+- [How to become a better conversationalist](https://every.to/p/how-to-become-a-better-conversationalist.md). Author not recorded. A personal practice account, useful for how someone set out to improve on purpose.
+- [Small Talk](https://thepointmag.com/examined-life/small-talk/). Author not recorded. A literary essay that takes small talk seriously as an art and not only as a skill.
+- [Small Talk, Big Ideas](https://commonreader.wustl.edu/?p=39427). Jeannette Cooperman. Argues that small talk lets people relax instead of trying to impress.
+- [David Sedaris on small talk](https://thefp.com/p/david-sedaris-small-talk). David Sedaris. A humorist's defence of small talk, with odd and playful openings as examples.
+- [The value of small talk](https://qz.com/1523605/the-value-of-small-talk). Author not recorded (2019). Uses Malinowski's anthropology to show that chat does social work beyond its content.
 
 ### Articles and newsletters: Questions and curiosity
 
 - [5 tips for conducting an interview with someone you care about](https://blog.ted.com/5-tips-for-conducting-an-interview-with-someone-you-care-about/). Author not recorded. Turns StoryCorps practice into a guide for interviewing a relative. It asks about love, influence and regret, not career facts.
 - [The Art of the Interview: Tips from BBC Veteran Kirsty Young](https://gijn.org/stories/interviewing-tips-bbc-veteran-kirsty-young/). Author not recorded. An experienced broadcaster explains why she sits through awkward pauses instead of filling them. People often fill the space with something worth hearing.
 - [The art of the interview](https://www.cjr.org/realtalk/the_art_of_the_interview.php). Author not recorded. Roundup of reporters' interviewing methods. It adds a limit: silence works less well on practised public speakers.
+- [Don't be the a**hole in the conversation](https://lindseykontovich.substack.com/p/dont-be-the-a-hole-in-the-conversation). Lindsey Kontovich. Uses a question-asking experiment to argue for more questions. Shows how one study travels into advice.
+- [Shut Up and Listen](https://www.poynter.org/reporting-editing/2002/shut-up-and-listen/). Author not recorded (2002). A classic reporter's lesson on talking less and letting silence work.
+- [NPR's Tonya Mosley on the art of the interview](https://niemanstoryboard.org/?p=16564). Author not recorded. Explains getting comfortable with silence so that the other person can reflect.
+- [The craft (and art) of the interview, from thoughtful homework to whatever happens](https://niemanstoryboard.org/?p=1764). Author not recorded. Follows interviewing from preparation to surprise.
+- [The why, who and how of interviews](https://niemanstoryboard.org/?p=11234). Author not recorded. Asks what an interview is for before asking how to do it.
+- [The Surprising Power of Questions](https://www.hbs.edu/faculty/Pages/item.aspx?num=54500). Alison Wood Brooks and Leslie K. John (2018-05). The most cited popular summary of question research, by two of the researchers. Much of the data comes from lab chats and dating.
 
 ### Articles and newsletters: Topics and being interesting
 
 - [Good conversations have lots of doorknobs](https://www.experimental-history.com/p/good-conversations-have-lots-of-doorknobs). Adam Mastroianni (2022-02-23). A psychologist argues that talk flows when people leave openings others can grab, whether they mostly ask or mostly tell. It questions the rule that asking always beats sharing.
+
+### Articles and newsletters: Self-disclosure
+
+- [Did I say too much?](https://news.harvard.edu/gazette/story/2026/02/did-i-say-too-much). Author not recorded (2026-02). Researcher-based talk on oversharing. Suggests pausing and regrouping when a disclosure feels off.
+- [Show People How Your Brain Works: Leslie John on Oversharing](https://www.library.hbs.edu/working-knowledge/show-people-how-your-brain-works-leslie-john-on-oversharing). Author not recorded. Makes a case that people often share too little, and that one reveal invites another. The researcher is also promoting a book.
+- [Self-Disclosure and Trust: Essential in Healthy Relationships](https://www.psychologytoday.com/ie/blog/lifetime-connections/201805/self-disclosure-trust-essential-in-healthy-relationships). Suzanne Degges-White (2018-05). A counselling professor treats opening up as a learnable skill that depends on reciprocity.
+- [5.5 Self-Disclosure](https://open.maricopa.edu/com110/chapter/6-4-self-disclosure-and-interpersonal-communication/). Author not recorded. Open teaching chapter that explains disclosure models in student language.
+- [Do those viral '36 questions' actually lead to finding love?](https://theconversation.com/amp/do-those-viral-36-questions-actually-lead-to-finding-love-176984). Author not recorded (2022). Separates what the original study found, short-term closeness, from the popular claim about love.
+- [The fallacy of film love: viral author unpicks the science of intimacy](https://stylist.co.uk/life/the-science-of-intimacy-how-to-fall-in-love-in-love-with-anyone-from-36-questions-author/71216). Author not recorded. The author who made the 36 questions famous questions the story built on them.
 
 ### Articles and newsletters: Emotional intelligence and support
 
@@ -755,6 +1511,22 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [My position on "Power Poses"](https://faculty.haas.berkeley.edu:443/dana_carney/pdf_my%20position%20on%20power%20poses.pdf). Dana R. Carney. A co-author of the original power posing study states that she does not believe the effect is real and that her lab has stopped studying it. A rare public example of a researcher changing her mind.
 - [This is why "93% of communication is nonverbal" is a myth](https://blog.donders.ru.nl/this-is-why-93-of-communication-is-nonverbal-is-a-myth/?lang=en). Author not recorded. A research institute's short, readable correction of the 7-38-55 claim. Easier for beginners than the ACM essay.
 
+### Articles and newsletters: Voice
+
+- [Taking Care of Your Voice](https://www.nidcd.nih.gov/health/taking-care-your-voice). Author not recorded (2021-03). Plain clinical advice on preventing voice problems, and a check on coaching folklore about the voice.
+- [Teachers, Take Care of Your Voice!](https://www.nidcd.nih.gov/health/teachers-take-care-your-voice). Author not recorded. Aimed at people who talk for a living. Many report voice problems and most can be treated or avoided.
+- [Keep Your Voice Sound](https://newsinhealth.nih.gov/issue/Apr2017/feature2). Author not recorded (2017-04). Short public explainer on how the voice works and when to seek help.
+- [Tips for Caring for Your Voice](https://www.mountsinai.org/locations/grabscheid-voice-swallowing-center/our-services/professional-performance-voice-care/tips). Author not recorded. Advice for performers and heavy voice users, including short planned rests of 15 to 30 minutes.
+- [10 Ways to Save Your Voice](https://health.clevelandclinic.org/10-ways-to-save-your-voice). Author not recorded. Points heavy voice users to a speech pathologist or singing teacher, which clarifies who to go to.
+- [Vocal Hygiene for Adults](https://www.hopkinsmedicine.org/-/media/entaa-care/documents/vocal-hygiene/vocal-hygiene-for-adults.pdf). Author not recorded. A clinic handout that can be used as a checklist. Hygiene advice alone has weaker support than voice therapy.
+- [Gender Affirming Voice and Communication](https://www.asha.org/practice-portal/professional-issues/gender-affirming-voice-and-communication/). Author not recorded. Professional guidance that starts from the client's own goals. A good model for any voice coaching.
+- [Trans voice](https://www.rcslt.org/speech-and-language-therapy/clinical-information/trans-voice/). Author not recorded. UK guidance that treats pitch, resonance and voice quality as separate things to work on.
+- [Why Naomi Wolf is, Like, Totally Wrong on Vocal Fry](https://kqed.org/pop/17359/why-naomi-wolf-is-like-totally-wrong-on-vocal-fry). Author not recorded (2015). Argues that voice advice puts the burden on women and not on biased listeners. Best read against the advice it answers.
+- [Lisa Davidson on Vocal Fry](https://nyu.edu/about/news-publications/news/2015/september/lisa-davidson-on-vocal-fry.html). Author not recorded (2015-09). A phonetics researcher corrects the belief that only young women use vocal fry.
+- [Why do we hate the sound of our own voices?](https://theconversation.com/why-do-we-hate-the-sound-of-our-own-voices-158376). Author not recorded. A voice surgeon explains bone conduction and self-image. Good to read before recording practice.
+- [Why so many of us hate the sound of our voice](https://www.npr.org/2025/02/21/g-s1-50027/why-so-many-of-us-hate-the-sound-of-our-voice). Author not recorded (2025-02-21). Voice researcher Rebecca Kleinberger explains why recordings feel wrong. Shows the reaction is widespread.
+- [Why the Sound of Your Voice Makes You Cringe](https://www.discovermagazine.com/why-the-sound-of-your-voice-makes-you-cringe-42563). Author not recorded. Adds an evolutionary psychologist's view of how people rate their own recorded voices. Overlaps with other explainers.
+
 ### Articles and newsletters: Storytelling
 
 - [Feel the emotion: Live storytelling tips from The Moth](https://www.journalism.co.uk/feel-the-emotion-live-storytelling-tips-from-the-moth/). Author not recorded. Moth directors explain why storytellers use no notes. A useful challenge to scripted speaking.
@@ -762,6 +1534,11 @@ Every item with its source, grouped by type and then by main domain. Items marke
 ### Articles and newsletters: Humour
 
 - [How scientists make people laugh to study humor](https://www.ted.com/ideas/how-scientists-make-people-laugh-to-study-humor/). Author not recorded. Describes how Sophie Scott's lab produces real laughter in order to study it. Shows why laboratory humour is hard to measure.
+- [The Science of Being Funny](https://www.vice.com/en/article/the-science-of-being-funny). Author not recorded. A humour researcher admits that evidence for people becoming funnier is mostly anecdotal. That is a needed caution.
+- [The Science Behind Being Funny (This Is No Joke)](https://www.inc.com/james-sudakow/the-science-behind-being-funny-this-is-no-joke.html). James Sudakow. Popular business summary. Light on research, so use it to compare claims with studies.
+- [Humor](https://www.psychologytoday.com/ca/basics/humor). Author not recorded. Separates humour that bonds from hostile teasing that divides.
+- [Funny Crutch](https://alumni.berkeley.edu/california-magazine/march-april-2009-soul-wit/funny-crutch). Author not recorded (2009-03). Looks at laughter as a way through grief, through Dacher Keltner's research.
+- [The Educative Value of Teasing](https://www.psychologytoday.com/us/blog/freedom-to-learn/201301/the-educative-value-of-teasing). Peter Gray (2013-01). Makes the case that some teasing teaches and bonds. Set it beside evidence on teasing that harms.
 
 ### Articles and newsletters: Rhetoric
 
@@ -782,10 +1559,18 @@ Every item with its source, grouped by type and then by main domain. Items marke
 ### Articles and newsletters: Workplace and career communication
 
 - [Hiring great people isn't enough: you need to graft them onto your team](https://www.ted.com/ideas/its-not-enough-to-hire-great-people-you-need-to-graft-them-onto-your-team/). Author not recorded. Uses Amy Edmondson's hospital research, where better teams reported more errors because they were willing to discuss them. A clear example of a misleading statistic about communication.
+- [One-to-ones](https://www.york.ac.uk/staff/hr/managers/key-responsibilities/one-to-ones/). Author not recorded. A working employer policy on regular two-way talks. Real practice beats a generic list.
+- [One to One Meetings: Guidance for Managers](https://gre.ac.uk/__data/assets/pdf_file/0027/132759/One-to-One-Meetings-Guidance-for-Managers.pdf). Author not recorded. Covers notes and agreed actions, and admits that notes may be used in formal processes later.
+- [Introduction to One-on-One Meetings](https://www.uwindsor.ca/learningtoolkits/321/introduction-and-benefits-one-one-meetings). Author not recorded. Teaches feedback that goes both ways. The engagement claims are mostly correlational.
+- [The Secrets Behind Great One-on-One Meetings](https://oreilly.com/content/the-secrets-behind-great-one-on-one-meetings). Author not recorded. A technology manager's playbook, useful for contrast with HR guidance.
+- [Challenging conversations and how to manage them](https://acas.org.uk/acas-guide-to-challenging-conversations-and-how-to-manage-them). Author not recorded. Official UK employment guidance with worked cases. Stresses acting early and recording what was agreed.
+- [Having challenging conversations](https://www.ncvo.org.uk/help-and-guidance/governance/managing-board-relationships/approaching-board-relationship-challenges/having-challenging-conversations/). Author not recorded. Written for charity boards, where volunteers must challenge each other without a manager's authority.
+- [Understand team effectiveness](https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness). Author not recorded. The primary source for the well-known psychological safety finding. It is internal and correlational.
 
 ### Articles and newsletters: Leadership communication
 
 - [Behavior Lessons for Leadership and Teamwork](https://www.gsb.stanford.edu/insights/behavior-lessons-leadership-teamwork). Author not recorded. Reports Deborah Gruenfeld's teaching on how status is read from physical and nonverbal cues, with a posture exercise. Teach with care, since posture claims are contested.
+- [All-Remote Management](https://handbook.gitlab.com/handbook/company/culture/all-remote/management). Author not recorded. Gives a simple switch rule: after three rounds of back and forth, move to a call.
 
 ### Articles and newsletters: Persuasion and ethical influence
 
@@ -808,6 +1593,9 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [John McWhorter at TED2013: The linguistic miracle of texts](https://blog.ted.com/the-linguistic-miracle-of-texting-john-mcwhorter-at-ted2013/). Author not recorded (2013). Summary of a linguist's case that texting is a form of written speech, with lol as an example of a marker that now signals empathy. Short reading before the talk.
 - [Texting as a "miraculous thing": 6 ways our generation is redefining communication](https://www.ted.com/blog/texting-as-a-miraculous-thing-6-ways-our-generation-is-redefining-communication/). Author not recorded. Collects views on how digital writing changes talk. A light counterweight to the claim that phones ruin conversation.
 - [Connected but alone? Highlights from our Live Conversation with Sherry Turkle](https://blog.ted.com/connected-but-alone-highlights-from-live-conversation-with-sherry-turkle/). Author not recorded. Follow-up exchange in which Turkle takes questions after her talk. It lets learners see the argument tested by readers.
+- [Real Talk](https://reallifemag.com/real-talk/). Author not recorded. A cultural essay on voice notes and hearing people online. Few pieces treat the voice as a digital medium.
+- [Sync vs. Async Culture](https://handbook.gitlab.com/handbook/communication/sync-vs-async-culture/). Author not recorded. Explains when to write and when to talk live, from an all-remote company.
+- [Communicating effectively and responsibly through text](https://handbook.gitlab.com/handbook/company/culture/all-remote/effective-communication). Author not recorded. Asks writers to assume the reader has little context. Helpful across cultures and time zones.
 
 ### Articles and newsletters: Cross-cultural and multilingual communication
 
@@ -822,15 +1610,49 @@ Every item with its source, grouped by type and then by main domain. Items marke
 
 ## Courses
 
+### Courses: Foundations
+
+- [Introduction to Communication Science](https://www.coursera.org/learn/communication). University of Amsterdam on Coursera. The best short survey of communication theory found here, and rated 4.7 by about 1,900 learners.
+
+### Courses: Language
+
+- [24.903 Language and Its Structure III: Semantics and Pragmatics](https://ocw.mit.edu/courses/24-903-language-and-its-structure-iii-semantics-and-pragmatics-spring-2005/download/). MIT OpenCourseWare. A serious route into how meaning is built and used.
+- [24.954 Pragmatics in Linguistic Theory](https://ocw.mit.edu/courses/24-954-pragmatics-in-linguistic-theory-spring-2010/resources/index.html). MIT OpenCourseWare. Covers how listeners get from words to intended meaning at research level.
+- [Pragmatics](https://www.udemy.com/course/pragmatics/). Udemy. Plain entry to implicature and the line between semantics and pragmatics.
+- [An Introduction to Sociolinguistics: Accents, Attitudes and Identity](https://www.york.ac.uk/study/moocs/accents-attitudes-identity/). University of York on FutureLearn. Covers accent bias at work, in court and in class. The best match for language and judgement.
+- [Introduction to Linguistics (free online course)](https://www.birmingham.ac.uk/news/2018/new-free-online-course-introduction-to-linguistics). University of Birmingham on FutureLearn. Short university route into language study.
+
 ### Courses: Social cognition and perception
 
 - [Social Psychology](https://coursera.org/learn/social-psychology). Wesleyan University on Coursera. Strong base for understanding perception, conformity and influence. About 738,000 enrolments listed
+- [Making sense of ourselves](https://www.open.edu/openlearn/health-sports-psychology/making-sense-ourselves). The Open University (OpenLearn). Lets learners try a famous task and then question it.
+- [Social cognition (MOOC)](https://www.unige.ch/fapse/esclab/en/teachings/cognition-sociale/cs-mooc). University of Geneva on Coursera. Covers the social brain, social perception and theory of mind in one course.
+- [9.00SC Introduction to Psychology](https://www.ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011). MIT OpenCourseWare. Broad base that includes social interaction.
+- [Introduction to Psychology](https://online.yale.edu/courses/introduction-psychology). Yale University (Open Yale). A clear lecturer, and a wide survey of mind and social life.
 
 ### Courses: Listening
 
 - [Introductory Motivational Interviewing workshops (trainer listings)](https://motivationalinterviewing.org/category/eventcategorytitle/introductory?page=7). Motivational Interviewing Network of Trainers (MINT). Teaches listening behaviours that can be coded and counted
 - [Motivational Interviewing Full Certificate Course](https://www.umassmed.edu/cipc/motivational-interviewing/full-certificate-course/). UMass Chan Medical School, Center for Integrated Primary Care. University-run route into motivational interviewing
 - [Active listening training for volunteer listeners](https://par.nsf.gov/servlets/purl/10408804). 7 Cups. Free, and leads straight to real listening
+- [Active Listening: How to Be an Effective Communicator](https://www.futurelearn.com/es/courses/active-listening-effective-communicator). FutureLearn. Short and focused on types of listening.
+- [Curso de escucha activa](https://edutin.com/curso-de-escucha-activa). Edutin Academy. Free listening course in Spanish with a unit on nonverbal cues.
+- [El arte y la práctica de la escucha consciente](https://alison.com/es/curso/el-arte-y-la-practica-de-la-escucha-consciente). Alison. Covers empathic listening and answering verbal and nonverbal signals.
+
+### Courses: Conversation craft
+
+- [The Art of Conversation](https://coursehorse.com/nyc/classes/professional/career/the-art-of-conversation). CourseHorse (NYC, online classroom). Cheap and practical first step for nervous talkers.
+- [The Art of Conversation (Fall 2022)](https://grubstreet.org/workshop/the-art-of-conversation-fall-2022). GrubStreet. From a respected writing centre, so conversation is treated as craft.
+- [The Art of Great Conversations (TAGC)](https://www.udemy.com/course/the-art-of-great-conversations-tagc/). Udemy. The cards push learners to try things offline.
+- [Mastering Conversation Skills](https://universalclass.com/i/course/mastering-conversation-skills.htm). Universal Class. Often reachable through public libraries, which lowers the cost barrier.
+- [Improve Casual Conversation](https://cetrain.isu.edu/enrollment/course/improve-casual-conversation). Idaho State University Continuing Education and Workforce Training. Rare course on casual talk instead of presentations.
+- [Mastering the Art of Conversation](https://training.unh.edu/course/mastering-art-conversation). University of New Hampshire Professional Development and Training. University-run and aimed at working adults.
+- [Speaking and Presenting: Conversation Starters](https://www.coursera.org/fr-FR/learn/speaking-presenting-conversation-starters). University of Michigan on Coursera. A rare university course centred on starting conversations.
+
+### Courses: Questions and curiosity
+
+- [Teaching Students to Ask Their Own Questions: Best Practices in the Question Formulation Technique](https://rightquestion.org/harvard-rqi-online-course). Harvard Graduate School of Education with the Right Question Institute. Teaches how to generate questions, which most question courses skip.
+- [Questions at the Core: Extending the Question Formulation Technique to Sustain a Culture of Inquiry](https://www.gse.harvard.edu/professional-education/program/questions-core-extending-question-formulation-technique-sustain). Harvard Graduate School of Education. Goes past one-off use to a habit of inquiry.
 
 ### Courses: Self-disclosure
 
@@ -839,10 +1661,18 @@ Every item with its source, grouped by type and then by main domain. Items marke
 ### Courses: Emotional intelligence and support
 
 - [Mental Health First Aid](https://mentalhealthfirstaid.org/pricing/). National Council for Mental Wellbeing and national licensees. Clear steps for approaching someone in distress
+- [Essential Communication Skills, Half-Day Workshop](https://www.christie.nhs.uk/christie-institute-for-cancer-education/learn-with-us/maguire-communication-and-leadership-academy). The Christie NHS, Maguire Communication and Leadership Academy. Open to staff with no earlier training, including reception staff.
 
 ### Courses: First impressions
 
 - [Robin Roberts Teaches Effective and Authentic Communication](https://www.masterclass.com/classes/robin-roberts-teaches-effective-and-authentic-communication/chapters/meet-your-instructor). MasterClass. Good on using vulnerability to connect with an audience
+
+### Courses: Nonverbal communication
+
+- [Body Language for Effective Professional Communication](https://www.coursera.org/learn/body-language-effective-professional-communication). EDUCBA on Coursera. Structured list of everyday work cues.
+- [Scientific Research: Body Language, Non-Verbal Communication](https://www.coursera.org/learn/non-verbal-communication-body-language). Coursera. Claims a research focus, which is worth testing against the studies in this library.
+- [ASL for Free (ASL Connect)](https://www.gallaudet.edu/asl-connect/asl-for-free/). Gallaudet University. From the leading Deaf university, so culture comes with the signs.
+- [ASL Connect online credit courses](https://gallaudet.edu/asl-connect/asl-online-courses/). Gallaudet University. Live teaching from Deaf educators and formal credit.
 
 ### Courses: Voice
 
@@ -858,10 +1688,16 @@ Every item with its source, grouped by type and then by main domain. Items marke
 ### Courses: Humour
 
 - [Improv 1 (Online)](https://www.secondcity.com/classes/virtual/improv/improv-1-online). The Second City. Real practice with other people in a forgiving setting
+- [Funny Business: Finding Humor](https://ece.emory.edu/areas-of-study/creative-writing/funny-business.php). Emory Continuing Education. A university short course on humour is rare.
+- [Get Funny!](https://www.ed2go.com/courses/language/languages/ilc/get-funny). ed2go (offered through many community colleges). Easy to reach through local colleges.
+- [Comedy Writing (online short course)](https://www.falmouth.ac.uk/study/short-courses/english-writing-and-journalism-short-courses/comedy-writing). Falmouth University. University-taught and long enough to revise work.
+- [Everyday Spontaneity: Improvising Our Lives (WELL 173)](https://continuingstudies.stanford.edu/courses/liberal-arts-and-sciences/everyday-spontaneity-improvising-our-lives/20252_WELL-173). Stanford Continuing Studies. Uses improv for life, not performance, which suits shy adults.
 
 ### Courses: Rhetoric
 
 - [Rhetoric: The Art of Persuasive Writing and Public Speaking](https://www.harvardonline.harvard.edu/node/60). Harvard Online and edX. Serious grounding in classical persuasion through real speeches
+- [Think Again I: How to Understand Arguments](https://www.coursera.org/learn/understanding-arguments). Duke University on Coursera. Teaches the small words that mark reasons and guard claims, which helps listening too.
+- [Mindware: Critical Thinking for the Information Age](https://www.coursera.org/learn/mindware). University of Michigan on Coursera. Taught by a leading reasoning researcher, with statistics, logic and dialectical thinking.
 
 ### Courses: Public speaking and stage
 
@@ -870,6 +1706,10 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Oratoria y Comunicación Efectiva](https://www.mygreatlearning.com/academy/learn-for-free/courses/oratoria-y-comunicacion-efectiva). Great Learning Academy. Covers message structure, tone, posture and eye contact
 - [COM 101: Communication Essentials for Work and Life](https://continuingstudies.stanford.edu/courses/detail/20261_COM-101). Stanford Continuing Studies. Spaced weekly sessions with a well-known teacher of spontaneous speaking
 - [英语演讲技巧与实训 (English Public Speaking: Skills and Practice)](https://dyb.uzz.edu.cn/info/1016/1692.htm). Central South University on iCourse (中国大学MOOC). Shows how public speaking is taught at scale in China
+- [Introduction to Public Speaking](https://www.coursera.org/learn/public-speaking/home/info). University of Washington on Coursera. Strong on arrangement and evidence, not only delivery.
+- [Dynamic Public Speaking Specialization](https://coursera.org/specializations/public-speaking). University of Washington on Coursera. Enough length to practise more than one type of talk.
+- [Prenez la parole en public](https://openclassrooms.com/en/courses/4577696-prenez-la-parole-en-public). OpenClassrooms. Written in French by a trainer with a doctorate in communication.
+- [Good with Words: Speaking and Presenting (Specialization)](https://www.coursera.org/fr-FR/specializations/good-with-words-speaking-and-presenting). University of Michigan on Coursera. Has separate courses on poise and on conversation starters, so it reaches past the podium.
 
 ### Courses: Dating and romantic relationships
 
@@ -881,12 +1721,16 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Everyday Parenting: The ABCs of Child Rearing](https://www.coursera.org/learn/everyday-parenting). Yale University on Coursera. Teaches concrete parent wording drawn from behavioural parent training
 - [Triple P Online](https://www.medicarementalhealth.gov.au/service/triple-p-online-17022). Triple P Positive Parenting Program. Widely studied and adopted by governments
 - [Parent Effectiveness Training (P.E.T.)](https://www.gordontraining.com/parent-programs/). Gordon Training International. A main source of the ideas of active listening and I-messages for families
+- [Tuning in to Kids Online Facilitator Training](https://ecommerce.unimelb.edu.au/tuning-in-to-kids-online-facilitator-training-3-4-11-march-2026-9-00am-1-30pm-aedt). University of Melbourne, Mindful Centre. The parent programme behind it has been tested in trials.
+- [Tuning in to Kids (parent programme)](https://www.vic.gov.au/tuning-kids). Victoria State Government listing. Teaches a clear sequence for responding to a child's feelings.
 
 ### Courses: Workplace and career communication
 
 - [Communication in the 21st Century Workplace](https://www.mooc-list.com/course/communication-21st-century-workplace-coursera). University of California, Irvine on Coursera. Addresses generational and cultural differences at work
 - [Effective communication in the workplace](https://www.open.edu/openlearn/money-business/effective-communication-the-workplace/content-section-overview). The Open University (OpenLearn). Free, structured and covers speaking, writing and nonverbal cues
 - [Dale Carnegie Course](https://dalecarnegie.com/en/courses/190). Dale Carnegie Training. Spaced sessions with real people and accountability
+- [Business Etiquette: Master Communication and Soft Skills](https://futurelearn.com/info/courses/professional-etiquette/0/steps/218814). FutureLearn. Peer comments let learners compare norms across countries.
+- [Think on Your Feet: An Improviser's Guide to Business and Communication (COM 66)](https://continuingstudies.stanford.edu/courses/professional-and-personal-development/think-on-your-feet-an-improviser-s-guide-to-business-and-communication/20253_COM-66). Stanford Continuing Studies. Live partners give instant feedback on listening.
 
 ### Courses: Leadership communication
 
@@ -901,6 +1745,12 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Weiterbildung Gewaltfreie Kommunikation](https://www.institut-bildung-coaching.de/sites/default/files/2026-04/gfkomm.pdf). Institut für Bildungscoaching. Clear price and a structured route into nonviolent communication in German
 - [International Intensive Training (IIT)](https://CNVC.org/learn/iit). Center for Nonviolent Communication. Deep immersion with repeated practice. More than 240 held since 1994
 - [International Nonviolence Summer Institute](https://web.uri.edu/nonviolence/about-the-center/summer-institute/). University of Rhode Island Center for Nonviolence and Peace Studies. Places conflict skill in a civic and historical tradition
+- [40-Hour Basic Mediation Training](https://law.utexas.edu/cppdr/training/40-hour-basic-mediation-training). University of Texas School of Law, Center for Public Policy Dispute Resolution. Standard entry training from a public law school.
+- [Fundamentals of Mediation Certificate Training](https://www.uclawsf.edu/negotiation-dispute-resolution/training/mastering-the-fundamentals-of-mediation/). UC Law San Francisco, Center for Negotiation and Dispute Resolution. Balances concept with practice.
+- [C-DRUM Basic 40-Hour Mediation Training](https://www.umaryland.edu/mediation/mediation-training/). University of Maryland, Baltimore. Simulation-heavy. State guidance also asks new mediators to observe and co-mediate afterwards.
+- [LCCR Mediation Trainings](https://www.lls.edu/academics/centers/loyolacenterforconflictresolution/forthecommunity/lccrmediationtrainings/). Loyola Law School, Loyola Center for Conflict Resolution. Tied to a working community centre, so training sits near real cases.
+- [40-Hour Mediation](https://cpe.ucdavis.edu/course/40-hour-mediation-0). UC Davis Continuing and Professional Education. Another public university route.
+- [Comunicarnos sin daño para la reconciliación y la salud mental](https://edx.org/es/course/comunicarnos-sin-dano-para-la-reconciliacion-y-la). Pontificia Universidad Javeriana on edX. Teaches how to make content that does no harm, linked to reconciliation and mental health in Colombia.
 
 ### Courses: High-stakes and difficult conversations
 
@@ -908,6 +1758,16 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [Crucial Conversations for Mastering Dialogue](https://cruciallearning.com/browse-courses/crucial-conversations-for-dialogue). Crucial Learning. Memorable steps for safety and facts before opinions. Widely available through employers
 - [Difficult Conversations: How to Discuss What Matters Most (bonus day)](https://www.pon.harvard.edu/courses-and-training/1-day-courses/difficult-conversations-how-to-discuss-what-matters-most-march-2026). Program on Negotiation at Harvard Law School. Taught by two authors of the core book on the subject
 - [Gleich platz' ich! Konstruktive Kommunikation unter Druck](https://www.haufe-akademie.de/5369). Haufe Akademie. German-language training on staying constructive under pressure
+- [SAGE & THYME Foundation Workshop (online)](https://www.nhsggc.scot/staff-recruitment/hrconnect/learning-education-and-training/learning-education-and-training-catalogue/communication-skills-sage-and-thyme-workshop-foundation-online-session/). NHS Greater Glasgow and Clyde. A short, structured way to answer distress without rushing to fix it.
+
+### Courses: Digital and AI-mediated communication
+
+- [Building confidence in using online learning forums](https://www.open.edu/openlearn/education-development/building-confidence-using-online-forums/altformat-epub). The Open University (OpenLearn). Treats writing in a forum as a skill that needs confidence, not only rules.
+- [Preparing for your digital life in the 21st century](https://www.open.edu/openlearn/science-maths-technology/preparing-your-digital-life-the-21st-century/content-section-3.1). The Open University (OpenLearn). Has a clear section on respecting others online.
+- [Virtual Clinical Conversations](https://www.christie.nhs.uk/education/learn-with-us/maguire-communication-and-leadership-academy/virtual-clinical-conversations). The Christie NHS, Maguire Communication and Leadership Academy. One of few courses on sensitive talk by phone and video.
+- [Communication in Remote Work](https://www.coursera.org/learn/communication-in-remote-work). University of California, Irvine on Coursera. Covers trust and expectations in virtual teams, plus honest drawbacks such as isolation.
+- [Essential Online Collaboration Skills](https://www.coursera.org/learn/essential-online-collaboration-skills). Coursera. Includes conflict resolution and online meeting facilitation.
+- [Stratégies de communication pour l'ère virtuelle](https://www.coursera.org/learn/communication-strategies-virtual-age-fr). Coursera (French version). Digital talk in French, a real gap in this library.
 
 ### Courses: Cross-cultural and multilingual communication
 
@@ -921,3 +1781,4 @@ Every item with its source, grouped by type and then by main domain. Items marke
 - [PEERS Online Social Skills Classes](https://teams.semel.ucla.edu/node/12887). UCLA PEERS Clinic, Semel Institute. Uses a social coach so that practice continues between sessions
 - [The McGuire Programme](https://www.mcguireprogramme.com/). The McGuire Programme. Lifetime peer support and real-world practice
 - [Stammering therapy for adults](https://www.citylit.ac.uk/courses/specialist-learning/speech-therapy/speech-therapy-for-people-who-stammer). City Lit, London. Specialist provision that treats confidence and self-compassion as well as speech
+- [Train the Trainer: Communication Skills](https://www.christie.nhs.uk/education/learn-with-us/maguire-communication-and-leadership-academy/train-the-trainer). The Christie NHS, Maguire Communication and Leadership Academy. Teaches facilitation, which most communication courses ignore.

@@ -2,7 +2,7 @@
 
 _Generated from `data/` by `tools/render.py`. Edit the data, not this page._
 
-120 exercises, 48 real-world missions and 84 scenarios, all written for this project and not yet tried with learners.
+138 exercises, 48 real-world missions and 100 scenarios, all written for this project and not yet tried with learners.
 
 ## Exercises
 
@@ -1445,6 +1445,222 @@ Turning an intention into a triggered plan. Solo, 2 minutes, difficulty 1 of 5. 
 - **Next step:** One plan until you do it four days out of five. Then attach it to a harder moment, such as "when I'm interrupted".
 - **Feedback:** If X happened and you missed Y, change the trigger before you blame your willpower.
 - **Adaptation:** With ADHD, tie it to an object or a phone alarm. In a second language, have the exact words of Y ready. If the plan involves another person's time, make sure Y is easy for them to decline.
+
+### Fact, guess, hope
+
+Matching the voice to how sure you are. Solo, 8 minutes, difficulty 3 of 5. Voice, Persuasion and ethical influence.
+
+1. Write three facts, three guesses and three hopes about next week. 2. Say each fact with a falling end and firm emphasis. 3. Say each guess with "I think" and a lighter tone. 4. Say each hope as a hope. 5. Record all nine in mixed order. 6. Play them to someone, or to yourself tomorrow, and sort them by ear.
+
+- **Done well:** A listener puts at least seven of the nine in the right group.
+- **Common mistakes:** Making everything sound certain. Letting facts rise like questions out of politeness.
+- **Next step:** Do it live: in your next meeting, mark one guess as a guess.
+- **Feedback:** Ask the listener which item misled them and what in your voice did it.
+- **Adaptation:** If tone is hard for you to vary or hear, carry certainty in words: "I know", "I guess", "I hope". Stop if anything hurts or turns hoarse. See a clinician if hoarseness lasts more than a few weeks.
+
+### The long day voice
+
+Saving your voice through a day of talking. Real world, 20 minutes, difficulty 4 of 5. Voice, Leadership communication.
+
+1. Before a heavy talking day, mark where you will be loud. 2. For each, choose a change: a microphone, moving closer, waiting for quiet, a hand signal, or handing the talking to others. 3. Put ten quiet minutes after the heaviest block. 4. Sip water when you like. 5. Rate your voice from 0 to 10 for effort in the morning, at midday and in the evening. 6. Change one thing the next day.
+
+- **Done well:** Three effort ratings, and at least two loud moments replaced by something else.
+- **Common mistakes:** Whispering through hoarseness in place of resting. Clearing the throat again and again.
+- **Next step:** Teach the class or run the shift with half the words you used last time.
+- **Feedback:** Compare evening scores across a week. If they climb, reduce the load.
+- **Adaptation:** Useful for teachers, carers and call workers. An amplifier is equipment and no sign of weakness. Stop if anything hurts or turns hoarse. See a clinician if hoarseness lasts more than a few weeks.
+
+### Same words, five rooms
+
+Adjusting voice to space and purpose. Solo, 12 minutes, difficulty 4 of 5. Voice, Public speaking and stage.
+
+1. Take one sentence: "The train has been cancelled." 2. Say it to one friend across a table. 3. To ten tired people. 4. To a frightened child. 5. To a hall, imagining the back row. 6. To a colleague in a library. 7. Change distance, pace and warmth before you change volume. 8. Record and listen back in a random order.
+
+- **Done well:** Someone hearing the recording can name at least three of the five rooms.
+- **Common mistakes:** Simply getting louder. Turning the child into a cartoon voice.
+- **Next step:** Use a sentence with bad news in it. Then do it in your second language.
+- **Feedback:** Ask what the listener pictured, not whether it was good.
+- **Adaptation:** Can be done with signing size and pace, or with a speech device by editing wording and speed. Stop if anything hurts or turns hoarse. See a clinician if hoarseness lasts more than a few weeks.
+
+### Read the room you broke
+
+Recovering after a joke that hurt. Pair, 12 minutes, difficulty 4 of 5. Humour, High-stakes and difficult conversations.
+
+1. Partner A reads a mild joke that touches a sore subject both have agreed on. 2. Partner B reacts in one of three ways drawn at random: goes quiet, laughs thinly, or says "That's not funny." 3. A repairs in two sentences or fewer: name it and own it. 4. No explaining the joke. 5. A returns to the conversation. 6. Swap, and draw again.
+
+- **Done well:** A repair of two sentences at most with no "but", "just" or "sensitive" in it.
+- **Common mistakes:** "I was only joking." Apologising so much that B has to comfort you.
+- **Next step:** Do it with B staying cool after the repair. Leave the coolness alone.
+- **Feedback:** B says whether they felt they had to look after A.
+- **Adaptation:** Agree beforehand which subjects are out. Anyone can stop without giving a reason.
+
+### Punch at the situation
+
+Turning a joke away from a person. Solo, 10 minutes, difficulty 4 of 5. Humour, Leadership communication.
+
+1. Write five jokes or remarks you have heard that make a person the target. 2. For each, find what is really absurd: the rule, the queue, the machine, you. 3. Rewrite it so that the absurd thing takes the blow. 4. Read both aloud. 5. Drop any that cannot be rescued.
+
+- **Done well:** At least three rewrites in which nobody present could feel picked out.
+- **Common mistakes:** Swapping one target for another. Making yourself so small that people worry.
+- **Next step:** Do it at speed: a friend reads a jab and you have five seconds to redirect it.
+- **Feedback:** Ask someone from outside your circle which of them they would tell.
+- **Adaptation:** If you miss tone often, use the written version. Humour by text needs an extra signal such as "joking".
+
+### Callback after an hour
+
+Building a shared joke over time. Real world, 15 minutes, difficulty 5 of 5. Humour, Conversation craft.
+
+1. In a long meeting, dinner or class, note one small funny thing that everyone saw. 2. Say nothing. 3. Wait at least forty minutes. 4. Bring it back once, in fewer than eight words, when something fits. 5. Leave it alone after that.
+
+- **Done well:** One callback that at least one other person picks up without explanation.
+- **Common mistakes:** Explaining the reference. Bringing it back three times. Choosing something embarrassing for one person.
+- **Next step:** Let somebody else bring it back. Notice when they do.
+- **Feedback:** If nobody reacts, check the fit and not your worth. Was it shared by all?
+- **Adaptation:** Write the note down if memory is a strain. Silence after it is fine. Carry on.
+
+### The strongest no
+
+Answering the best objection. Pair, 20 minutes, difficulty 5 of 5. Persuasion and ethical influence, Rhetoric.
+
+1. Choose something you really want people to support. 2. Partner writes the strongest honest objection they can. 3. You restate it until they say "yes, that's it". 4. Answer it in under forty seconds with one fact and one limit. 5. Partner scores: did you answer it, dodge it, or concede it? 6. If you conceded, change your proposal and go again.
+
+- **Done well:** The partner agrees with your restatement and marks at least one round "answered" or "conceded and changed".
+- **Common mistakes:** Answering a weaker objection. Treating a concession as losing.
+- **Next step:** Do it with someone who truly disagrees, and in front of others.
+- **Feedback:** Ask the partner what would move them. Often it is not an argument.
+- **Adaptation:** Give the objection in writing the day before if quick replies are hard.
+
+### Ethical exit
+
+Leaving people free after a pitch. Ai partner, 15 minutes, difficulty 4 of 5. Persuasion and ethical influence, Negotiation.
+
+1. Tell the partner: you are a careful buyer with one hidden worry. 2. Make your case in ninety seconds. 3. State the main downside yourself. 4. Ask what is holding them back. 5. Offer a clear way to say no: "If it isn't right, tell me and I won't chase." 6. When they say no, thank them and stop. 7. Ask the partner to list any line that felt like pressure.
+
+- **Done well:** Downside stated, exit offered, and no argument after the no.
+- **Common mistakes:** Offering an exit and then blocking it. A deadline that is not real.
+- **Next step:** Tell the partner to say no in the first minute. Stay warm.
+- **Feedback:** Ask an AI partner to criticise and not to praise, since these tools tend to flatter. Check the list with a person.
+- **Adaptation:** Use invented names and details. If your job sets targets, practise the line you will use when the honest answer costs you a sale.
+
+### What would change my mind
+
+Holding a view with open hands. Pair, 15 minutes, difficulty 5 of 5. Persuasion and ethical influence, Rhetoric.
+
+1. Each writes one view they hold strongly. 2. Under it, write what evidence would move you by a little, and by a lot. 3. Swap papers. 4. Partner asks only about the evidence and not the view. 5. If your honest answer is "nothing", say why: a value, a loyalty, a loss. 6. End by saying what you learned about your own view.
+
+- **Done well:** Each names one piece of evidence that could really turn up, or states openly that the view rests on a value.
+- **Common mistakes:** Setting an impossible test. Using the exercise to corner the other person.
+- **Next step:** Look for the evidence you named within a week and report back.
+- **Feedback:** Partner says which moment sounded most honest.
+- **Adaptation:** Avoid subjects where someone's safety or dignity is the thing being debated.
+
+### Tell me the first step
+
+Checking that you were understood. Real world, 3 minutes, difficulty 2 of 5. Foundations, Rhetoric.
+
+1. Next time you give instructions, stop at the end. 2. Say, "I may have made that muddled. What will you do first?" 3. Listen without correcting until they finish. 4. Fix one thing. 5. Note what you had left out.
+
+- **Done well:** One real check in which the person described a step in their own words.
+- **Common mistakes:** "Got it?" Sounding like an exam.
+- **Next step:** Do it for a task with a cost: a medicine, a delivery, a key.
+- **Feedback:** Count the gaps you find over five tries. They are gaps in your telling.
+- **Adaptation:** In a second language or with memory problems, use a drawing or a written list together.
+
+### Explain a zip
+
+Finding the hole in your knowledge. Solo, 8 minutes, difficulty 3 of 5. Rhetoric, Learning.
+
+1. Pick something ordinary: a zip, a mortgage, how bread rises. 2. Rate how well you understand it from 1 to 7. 3. Explain it aloud from start to finish as if to a ten-year-old. 4. Mark every "somehow", "basically" and "and then it just". 5. Rate yourself again. 6. Look up one hole and explain that part once more.
+
+- **Done well:** Two ratings, one marked hole and one repaired explanation.
+- **Common mistakes:** Reading about it first. Choosing something you teach for a living.
+- **Next step:** Do it with the main claim in your next presentation.
+- **Feedback:** If your rating did not move, ask a child or an expert to question you.
+- **Adaptation:** Draw it or write it if speaking is tiring.
+
+### Teach it in four minutes
+
+Learning by teaching. Pair, 12 minutes, difficulty 3 of 5. Rhetoric, Learning, Public speaking and stage.
+
+1. Choose one idea you learned this week. 2. Take three minutes to prepare: one example, one line, one question. 3. Teach it in four minutes. 4. Take three questions and say "I don't know" when you don't. 5. The learner tells you the idea in one sentence. 6. Fix your line.
+
+- **Done well:** The learner's sentence is right, and you noted one question you could not answer.
+- **Common mistakes:** Talking for the full four minutes with no pause for questions.
+- **Next step:** Teach the same idea to a sceptic, then to a child.
+- **Feedback:** The learner's sentence is your mark.
+- **Adaptation:** Record a voice note for someone if meeting is hard, and ask them to send back a question.
+
+### Ask before advice
+
+Holding back unrequested advice. Real world, 5 minutes, difficulty 3 of 5. Family communication, Emotional intelligence and support.
+
+1. Choose a relative you often advise. 2. When advice rises, count one breath. 3. Say, "I have a thought. Want it, or not today?" 4. If no, say "Fine" and ask about something else. 5. If yes, give it in two sentences. 6. Mark in the evening how many times you asked and how many you slipped.
+
+- **Done well:** Three asks in a week, with at least one "no" that you respected.
+- **Common mistakes:** A tone that makes no impossible. Coming back to it an hour later.
+- **Next step:** Go a week with no advice at all unless there is danger.
+- **Feedback:** Ask the person at the end of the week whether anything felt different.
+- **Adaptation:** In families where advice is how love is shown, do it as a trial and explain it. Urgent safety is an exception.
+
+### Retire the messenger
+
+Stopping messages through others. Solo, 15 minutes, difficulty 4 of 5. Family communication, Negotiation.
+
+1. List every message you sent through a child, sibling or colleague this month. 2. Choose the hardest. 3. Write what you would say to the person directly in two sentences: a fact and a request. 4. Choose a channel that is safe and calm. 5. Send it. 6. Tell the messenger they are off duty: "I've asked him myself."
+
+- **Done well:** One message delivered directly and one messenger told.
+- **Common mistakes:** Sending it directly and still asking the child what was said.
+- **Next step:** Agree with the other adult on one channel for practical matters.
+- **Feedback:** Notice whether the child or colleague brings up the subject less.
+- **Adaptation:** If contact is unsafe or barred by a court, do not do step 5. Use a lawyer, a service or an agreed third adult.
+
+### Tune your ear
+
+Understanding an unfamiliar accent. Solo, 10 minutes, difficulty 3 of 5. Cross-cultural and multilingual communication, Listening.
+
+1. Choose an accent you will meet and find hard. 2. Find ten minutes of ordinary speech by one speaker, with a transcript if possible. 3. Listen for two minutes and write what you hear. 4. Check it. 5. List two sounds that differ from yours. 6. Go on for a week, with a second speaker from the third day. 7. Repeat the first test with a new speaker.
+
+- **Done well:** You catch more words from a new speaker at the end than from the first speaker at the start.
+- **Common mistakes:** Choosing comedy versions of the accent. Imitating it in front of people.
+- **Next step:** Phone calls, then a noisy café.
+- **Feedback:** Compare the two transcripts. Count words, not feelings.
+- **Adaptation:** If you have hearing loss, use captions and faces, and focus on vocabulary and rhythm.
+
+### Chair the mixed-language meeting
+
+Making room across languages. Group, 25 minutes, difficulty 5 of 5. Cross-cultural and multilingual communication, Leadership communication.
+
+1. Send the question in writing beforehand. 2. Open by agreeing how to take turns. 3. Each person writes for one minute, in any language. 4. Go round once, allowing "pass". 5. The chair restates each point without praising anyone's English. 6. One person watches for idioms and rings a bell. 7. Close with written decisions, read aloud.
+
+- **Done well:** Everyone contributed or chose to pass, and three people can state the same decision.
+- **Common mistakes:** Calling on the quietest person without warning. Slowing down so much that it insults people.
+- **Next step:** Rotate the chair. Try it on a subject people disagree about.
+- **Feedback:** Ask each person privately: was there something you held back?
+- **Adaptation:** Captions, breaks and typed answers help tired listeners as well as those with hearing loss.
+
+### Five-minute debrief
+
+Learning from an event without blame. Group, 5 minutes, difficulty 3 of 5. Leadership communication, Learning.
+
+1. Within a day of an event, gather the people who did it. 2. Ask: what did we expect? 3. What happened? 4. What made the difference? 5. What will we do next time, and who? 6. The most senior person speaks last and names one mistake of their own. 7. Write one line.
+
+- **Done well:** One written change with a name beside it, inside five minutes.
+- **Common mistakes:** Skipping it when things went well. Naming a culprit.
+- **Next step:** Do it after a success. Then do it after something painful, once people are steady.
+- **Feedback:** At the next event, check whether the line was followed.
+- **Adaptation:** After a frightening event, look after people first and leave the debrief for later.
+
+### Quarrel from the other side
+
+Resisting flattery from a chatbot. Ai partner, 15 minutes, difficulty 4 of 5. Digital and AI-mediated communication, Negotiation.
+
+1. Describe a disagreement to an AI from your side, with names changed. Save the answer. 2. In a new chat, describe it from the other person's side, as fairly as you can. Save that answer. 3. Compare them. Where did each one agree with whoever was speaking? 4. Write one thing the other person is right about. 5. Decide on one repair and do it with the person.
+
+- **Done well:** Two saved answers, one honest concession and one action with a human being.
+- **Common mistakes:** Writing the other side as a villain. Sending the person the chatbot's verdict.
+- **Next step:** Skip the first chat and begin with their side.
+- **Feedback:** Ask a trusted friend whether your version of the other side is fair.
+- **Adaptation:** Do not use this for abuse, threats or anyone in danger. Talk to a specialist service.
 
 ## Missions
 
@@ -3189,3 +3405,243 @@ Paul, 50, opens the door of the lettings office to a new client, Mrs Benali, 47,
 - **Weak.** Oh! Sorry! Is that a religious thing? I've been to Morocco, actually. *Why:* She came about a flat. Now she has to explain her faith and listen to his holiday.
 - **Watch for:** The reason may be faith, health, pain, autism or simple preference, and she doesn't owe it to you. Her smile suggests that nothing's wrong. Don't assume that everybody who dresses like her greets like her. Next time, wait and see what the other person does first.
 - **Way out:** I'll see you on Friday at ten, Mrs Benali. Good morning to your family.
+
+### No voice by Thursday
+
+Work, difficulty 4 of 5. Voice, Leadership communication.
+
+Marta, 44, teaches five classes a day. It is Wednesday, her voice is cracking, and thirty twelve-year-olds are shouting over one another.
+
+**Goal:** Get quiet and keep a voice for tomorrow.
+
+- **A.** (raises a hand, waits, writes on the board) When it's quiet I'll start. I've only got a small voice today. *Works when:* Silence and a sign. Works when the class already knows the signal and likes her enough to help.
+- **B.** Amir, would you read the task out? Then pairs, five minutes. *Works when:* Hand over the talking. Works when the task can run without her.
+- **C.** (to the head, at break) I need the portable microphone and one class covered tomorrow. My voice is going. *Works when:* Ask for equipment and cover. Works before it becomes sick leave.
+- **Weak.** (shouting) BE QUIET! I'm losing my voice! *Why:* She spends what is left of her voice, and the class learns that shouting is normal.
+- **Watch for:** Pain, or hoarseness that lasts for weeks, needs a clinician. A colleague who says "we all lose our voices" is not one.
+- **Way out:** That's it from me aloud. The rest is on the board.
+
+### You sound so young on the phone
+
+Work, difficulty 3 of 5. Voice, Workplace and career communication.
+
+Hye-jin, 38, an engineer, rings a supplier. He says, "Sweetheart, could you put me through to whoever is in charge?"
+
+**Goal:** Get the problem solved without having to perform a deeper voice.
+
+- **A.** That's me. I'm the lead engineer. The valve you sent is the wrong grade. *Works when:* State it and go straight to the work. Works when he is careless and not hostile.
+- **B.** You've reached the person who signs your invoices. Shall we start again? *Works when:* Use rank with a light touch. Works when she has real power over the contract.
+- **C.** I'd rather you called me Ms Seo. Now, the valve. *Works when:* Name the word. Works when it is the third time.
+- **Weak.** Oh, sorry, haha, I get that a lot! Um, it's actually me? *Why:* She apologises for his mistake, and the valve is still wrong.
+- **Watch for:** If he adjusts at once, let it go. If he asks for a man again, ask for his manager and write down the time.
+- **Way out:** I'll put this in an email today, with my title on it.
+
+### The best man's second joke
+
+Public, difficulty 4 of 5. Humour, Public speaking and stage.
+
+Tomasz, 31, is giving a wedding speech. His first joke, about the groom's ex, met silence. The bride is looking at her plate. He has another one about her next.
+
+**Goal:** Save the speech and the couple's evening.
+
+- **A.** That one should have stayed at home. Let me tell you what he said the night he met you, Lena. *Works when:* Own it in one line and turn to something true. Works when you have a real story ready.
+- **B.** (skips two pages) What I came to say is this. *Works when:* Cut without comment. Works when the room has not fully registered the joke.
+- **C.** Lena, I'm sorry. You deserved better than that. Everyone, please raise a glass to her. *Works when:* Speak to the person hurt. Works when her face shows she was hurt.
+- **Weak.** Tough crowd! Wait till you hear this one about Lena. *Why:* He blames the guests and heads for the same wall.
+- **Watch for:** Look at the couple and not at the friends who are laughing. If someone signals to you, stop. Apologise in private later as well.
+- **Way out:** To Lena and Piotr.
+
+### Only teasing
+
+Friendship, difficulty 3 of 5. Humour, Friendship and community.
+
+Every Friday Dev, 27, gets the same joke from friends about his stammer. Tonight he laughed late. You are at the table, and Kwame begins again: "D-d-d-Dev!"
+
+**Goal:** Stop it without making Dev the evening's subject.
+
+- **A.** Nah, leave that one, Kwame. Dev, you were telling us about the flat. *Works when:* Short, light, and back to him. Works when Kwame listens to you.
+- **B.** (later, to Kwame) The stammer joke. I don't think he likes it. I don't either. *Works when:* Private word. Works when Kwame would dig in before an audience.
+- **C.** (later, to Dev) Do you mind that joke? I can say something, or leave it with you. *Works when:* Ask him. Works best first of all if there is time, since it is his to decide.
+- **Weak.** Guys, that's ableist, and Dev is clearly really hurt. *Why:* Now Dev has to manage a scene about himself.
+- **Watch for:** Dev may truly not mind, or may say so to keep the peace. A late laugh is a clue and no proof. If it goes on after he has objected, it is no longer teasing.
+- **Way out:** Whose round is it?
+
+### The comedian boss
+
+Leadership, difficulty 5 of 5. Humour, Leadership communication.
+
+Greta, 52, director, opens each meeting with a joke at someone's expense. Today it is the new accountant, Bilal, and his lunch. People laugh. You run the next item.
+
+**Goal:** Protect Bilal and keep your influence with Greta.
+
+- **A.** I've had that lunch. It beats mine. Right, item two: Bilal's numbers, which are good news. *Works when:* Shift the weight and show his worth. Works in the moment and costs little.
+- **B.** (afterwards) Greta, the lunch joke. He's new, and he can't joke back at you. Could it be about the printer instead? *Works when:* Tell her privately what rank does to a joke. Works when she cares about being liked.
+- **C.** (to HR, with dates) This has happened to four people since May. *Works when:* Use the formal route. Works when it is a pattern aimed at origin or religion.
+- **Weak.** Ha ha! Good one, Greta. *Why:* Bilal hears that the whole room agrees.
+- **Watch for:** A leader can be warm and cutting in the same week, so her kindness elsewhere is no defence. Ask Bilal before acting in his name.
+- **Way out:** I'll send the figures round after this.
+
+### Save the library
+
+Public, difficulty 5 of 5. Persuasion and ethical influence, Public speaking and stage.
+
+Oluwaseun, 60, has two minutes at a council meeting to argue against closing the library. The leader opens with, "We all love libraries. There is no money."
+
+**Goal:** Move at least one undecided councillor.
+
+- **A.** You're right that there's a gap. Closing saves 80,000. It also ends the homework club for 140 children. Here is a plan that saves 50,000 and keeps it. *Works when:* Accept the best objection and answer it. Works when you have true figures.
+- **B.** On Tuesday a boy called Sam asked me where he'd go in the holidays. I didn't have an answer. Do you? *Works when:* One story. Works for shifting what people intend to do, after others have given the numbers.
+- **C.** Before you vote, would you publish what closure costs in year two? If it still saves money, I'll say so in public. *Works when:* Ask for one decision and offer something in return. Works when the vote can be delayed.
+- **Weak.** You people have never read a book in your lives! *Why:* The undecided councillor now has to defend colleagues.
+- **Watch for:** Someone writing notes or asking about costs is your audience. Expect a small effect: one speech rarely turns a vote, and allies and turnout matter more. Get Sam's family's consent, or change the details.
+- **Way out:** Thank you. The plan is on your desks.
+
+### The miracle seller at the door
+
+Everyday, difficulty 4 of 5. Persuasion and ethical influence, High-stakes and difficult conversations.
+
+Your father, Aldo, 78, has a salesman in the kitchen. "This price ends when I leave," the man says. Your father is holding a pen. You have just walked in.
+
+**Goal:** Stop a pressured signature and leave your father his dignity.
+
+- **A.** Hello, I'm Aldo's daughter. Dad, we always sleep on contracts, don't we? Leave us the papers, please. *Works when:* Give him a family rule to stand behind. Works when he wants a way out.
+- **B.** If the offer is good, it will be good on Monday. What is your company's registration number? *Works when:* Test the deadline. Works when the seller is staying put.
+- **C.** Dad, it's your money and your choice. Before you sign, what would you like to know? *Works when:* Return the choice to him. Works when he is keen and able to decide.
+- **Weak.** Dad! Are you mad? Give me that pen! *Why:* He may sign to prove that he can.
+- **Watch for:** Leaving no papers, refusing a night's delay or asking for cash are signs of a scam. If he has signed, many places give a cooling-off period. Check today. If the man won't leave, call the police.
+- **Way out:** We'll ring you if we want it. This way.
+
+### The friend with a business opportunity
+
+Friendship, difficulty 3 of 5. Persuasion and ethical influence, Friendship and community.
+
+Your old friend Precious, 35, invites you for coffee and opens a folder. "I thought of you first. You'd be on my team." You see the word "downline".
+
+**Goal:** Say no to the scheme and yes to the friend.
+
+- **A.** I won't be joining, and I won't change my mind. I do want the coffee. How are you? *Works when:* Clear no, then warmth. Works when you know your answer.
+- **B.** Can I ask you something as a friend? How much have you put in, and how much has come back? *Works when:* A real question. Works when she has doubts she hasn't said aloud.
+- **C.** I don't buy from friends or sell to them. It's how I keep them. *Works when:* A rule that isn't about her. Works when she is proud of it and the group will ask her how it went.
+- **Weak.** Hmm, maybe, send me the details. *Why:* She'll chase you for a month and count you as a yes.
+- **Watch for:** She may have been given a script for your objections. If she has borrowed money or seems frightened, care about that first. If every meeting becomes a pitch, say so.
+- **Way out:** Put the folder away and I'll get us cake.
+
+### Vote and the dinner table
+
+Family, difficulty 3 of 5. Persuasion and ethical influence, Family communication.
+
+Your sister Inés, 33, says she will not vote. "They're all the same." You care a great deal. Your parents are listening.
+
+**Goal:** Keep it a conversation, and leave her free.
+
+- **A.** What was the last thing they did that made you feel that? *Works when:* Ask for the experience. Works when she has one.
+- **B.** I felt that way till they closed Mum's clinic. That's what got me out. I'd love you to come with me, and it's fine if you don't. *Works when:* One personal story and a free choice. Works when the story is true and short.
+- **C.** Fair enough. Can I ask you again the week before? *Works when:* Leave a door open. Works when the evening is about something else.
+- **Weak.** People died for your right to vote. *Why:* She heard guilt, and now she's defending herself in front of your parents.
+- **Watch for:** Don't expect a change tonight. If she says "I just don't want to talk politics", stop.
+- **Way out:** Pass the potatoes. What happened with the flat?
+
+### The daughter who doesn't reply
+
+Family, difficulty 5 of 5. Family communication, High-stakes and difficult conversations.
+
+Graham, 64, hasn't heard from his daughter Ruth, 36, for two years. They fell out over what he said about her partner. It is her birthday tomorrow.
+
+**Goal:** Open a door without pushing through it.
+
+- **A.** Happy birthday, Ruth. I was wrong about Sam, and I said it cruelly. You don't need to answer. *Works when:* Own one thing and ask for nothing. Works when he truly means it.
+- **B.** Happy birthday, love. I think of you. *Works when:* Just the greeting. Works when a longer message would restart the quarrel.
+- **C.** (sends nothing, writes the letter and keeps it) *Works when:* Wait. Works, and is right, if she has asked him not to write.
+- **Weak.** Happy birthday. Your mother cries every day. I hope you're happy. *Why:* It's an invoice with a bow on it.
+- **Watch for:** A request for no contact is an answer. Many of these breaks end in time, and pressure isn't known to speed that. She may have reasons he hasn't been told.
+- **Way out:** (puts the phone in a drawer and goes for a walk)
+
+### Mum says you never pay
+
+Family, difficulty 4 of 5. Family communication, Negotiation.
+
+Leo, 11, gets into the car and says, "Mum says you never pay for anything." Your former partner owes you a reply about the school trip.
+
+**Goal:** Take the weight off Leo and sort it out with the right person.
+
+- **A.** That's for your mum and me to sort out. You don't have to carry it. How was football? *Works when:* Lift it off him. Works nearly always, if your voice is calm.
+- **B.** That sounds uncomfortable to hear. You can love us both, you know. *Works when:* Name his position. Works when he looks worried and not merely chatty.
+- **C.** (to the other parent, that evening) Leo mentioned the trip money. I'll pay half by Friday. Can we keep him out of it, both of us? *Works when:* Go direct with a fact and a request. Works when you can write without a dig.
+- **Weak.** Well, tell your mum to read her messages! *Why:* He's now a postman in a war.
+- **Watch for:** If he says such things often, he may be asking you to make it stop. If he is afraid of someone at home, listen and get advice from a child protection service.
+- **Way out:** Seat belt on. Chips or home?
+
+### What the teenager just said
+
+Family, difficulty 5 of 5. Family communication, Digital and AI-mediated communication.
+
+Aisha, 14, says while washing up, "This girl in my year sent someone a photo, and now everyone's got it." She doesn't look at you.
+
+**Goal:** Keep her talking, and find out who needs help.
+
+- **A.** That's horrible for her. How's she doing? *Works when:* Care first, no investigation. Works because she is testing how you react.
+- **B.** Thanks for telling me. Is it someone I should worry about? *Works when:* Leave a door open to "it's me". Works when her voice is tight.
+- **C.** If that ever happened to you or a friend, I'd be on your side. There are people who can get pictures taken down. *Works when:* Give the promise and a fact. Works when she won't say more.
+- **Weak.** Give me your phone. Now. *Why:* It's the last thing she'll tell you this year.
+- **Watch for:** Sharing sexual images of a child is a crime in many countries, and the child in them needs protection, not blame. Don't view or forward the image. Contact the school or a child protection helpline. If it's her, tell her what you'll do before you do it.
+- **Way out:** I'll dry. You choose the music.
+
+### Your English is so good
+
+Crosscultural, difficulty 3 of 5. Cross-cultural and multilingual communication, Workplace and career communication.
+
+Wanjiru, 41, from Nairobi, has just explained a fault in the budget. The chair says, "Your English is so good!" and moves on. You are in the meeting.
+
+**Goal:** Bring the point back and keep the credit with her.
+
+- **A.** Can we go back to Wanjiru's point? If she's right, we're 40,000 short. *Works when:* Return to the substance. Works at once, and nobody is told off.
+- **B.** Wanjiru, would you say the second part again? I think we skipped it. *Works when:* Hand her the floor. Works when she looked ready to go on.
+- **C.** (to the chair, later) She's spoken English all her life. What she said about the budget was the news. *Works when:* Tell him in private. Works when he means well and will see her again.
+- **Weak.** Yes, amazing accent! *Why:* Two compliments and nobody has heard the budget.
+- **Watch for:** Look at her before you act: she may have it in hand. English is an official language in Kenya, so the remark is a surprise at being competent. If it goes on, it's a pattern for the organisation to deal with.
+- **Way out:** I'll add it to the minutes under her name.
+
+### The customer who wants someone else
+
+Crosscultural, difficulty 5 of 5. Cross-cultural and multilingual communication, Leadership communication.
+
+You manage a call centre. A caller has asked Arjun, 29, "Can I speak to someone who speaks English?" Arjun is speaking English. He puts the call through to you.
+
+**Goal:** Serve the customer and stand by Arjun.
+
+- **A.** Arjun is the right person for this, and he knows your case. I'll put you back to him now. *Works when:* Back him by name. Works when Arjun has said he is willing to go on.
+- **B.** I'm sorry it's been hard to hear. Is it the line, or shall we do it by email? *Works when:* Test for a real difficulty. Works when the caller may have hearing loss or a poor line.
+- **C.** I can help you today. I won't have my staff spoken to like that. *Works when:* Take it and set a limit. Works when the caller was abusive.
+- **Weak.** I'm so sorry about that, sir. I'll deal with it. *Why:* Arjun heard you agree.
+- **Watch for:** Ask Arjun what he wants before you answer. Trouble following an accent is real at times and improves with listening. Contempt is something else. Check how he is after the call, and don't mark the call against him.
+- **Way out:** Thank you for your patience. Arjun, over to you.
+
+### The practice partner said I was right
+
+Digital, difficulty 3 of 5. Digital and AI-mediated communication, Negotiation.
+
+After a row with his flatmate Milo, Jonas, 24, asked a chatbot. It said Milo was "dismissing your needs". Jonas is about to send Milo a screenshot.
+
+**Goal:** Mend things with Milo.
+
+- **A.** (deletes the draft) Milo, I was sharp about the kitchen. Can we talk at seven? *Works when:* Drop the verdict and own a part. Works when he can name his part.
+- **B.** I've been going over it, and I only know my side. What was it like for you? *Works when:* Ask for the missing half. Works when Milo is still talking to him.
+- **C.** (to the chatbot) Now argue Milo's side as well as he would. *Works when:* Use the tool against its own flattery. Works as a step before talking, and never in place of it.
+- **Weak.** Look, even the AI agrees with me. *Why:* Milo now has two opponents, and one of them has never met him.
+- **Watch for:** These tools hear one side and lean towards the person typing. If Jonas is frightened of Milo, the task is safety and not repair.
+- **Way out:** I'll cook. Seven?
+
+### Half the team is on a screen
+
+Leadership, difficulty 4 of 5. Digital and AI-mediated communication, Leadership communication.
+
+Farah, 45, runs a meeting with five people in a room and four on video. The room is laughing. On screen, Mei has unmuted twice and muted again.
+
+**Goal:** Give the four on screen a real share.
+
+- **A.** Mei, I think you were coming in. Then Luis, then back to the room. *Works when:* Name the order. Works because delay on calls makes cutting in nearly impossible.
+- **B.** Let's all write for two minutes in the document. Then I'll read them out. *Works when:* Switch to a channel where all are equal. Works for ideas and disagreements.
+- **C.** From next week, if one person is remote, we'll each join from our own screen. *Works when:* Change the format. Works when it keeps happening.
+- **Weak.** Anyone online got anything? No? Great. *Why:* A second is shorter than the delay.
+- **Watch for:** Someone who has turned off the camera may be tired, ill or looking after a child. Don't demand faces. Ask Mei afterwards whether she got to say it.
+- **Way out:** I'll post the decision, and you've got until four to object.

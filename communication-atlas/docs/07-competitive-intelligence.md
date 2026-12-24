@@ -1,6 +1,6 @@
 # Competitive intelligence report
 
-Based on 36 products (`data/competitors.csv`), 46 courses (`data/courses.csv`) and the sourced [market notes](market-notes.md). Compiled on 23 December 2026 from search results. Pages were not opened, prices conflict between sources, and new entrants change monthly. Recheck before acting.
+Based on 36 products (`data/competitors.csv`), 101 courses (`data/courses.csv`) and the sourced [market notes](market-notes.md). Compiled on 23 December 2026 from search results. Pages were not opened, prices conflict between sources, and new entrants change monthly. Recheck before acting.
 
 ## The field
 
@@ -29,7 +29,7 @@ As a teaching problem, yes. As a business, not proven. The strongest objections:
 
 - People buy help for an event. Breadth may be something they admire and do not pay for.
 - Most annual subscribers in app data leave within a year, and median education installs earn little.
-- Evidence that simulated practice changes everyday conversations does not exist yet.
+- We found no evidence that practice with generative AI changes everyday conversations. Older scripted simulators did help in staged speed dates, job interviews and clinical talks with actors (STU331, STU333, STU336).
 - Anything that works can be copied quickly.
 
 What could be defended:

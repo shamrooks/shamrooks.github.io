@@ -11,19 +11,19 @@ D09,EMO,Emotional intelligence and support,"Recognising, regulating and respondi
 D10,SOC,Social intelligence and groups,"Reading situations, roles and groups, and acting well inside them",One-to-one mechanics sit in D05,10,partial
 D11,IMP,"First impressions, charisma and presence","How impressions form, and what makes people compelling without manipulation","Body mechanics sit in D12, voice in D13","11, 12",partial
 D12,NVB,Nonverbal communication,"Body, face, gaze, space and touch, with the evidence for and against popular claims",Voice sits in D13,29,partial
-D13,VOX,Voice,Using and caring for the speaking voice,Content of speech sits elsewhere; medical voice problems are referred out,28,seeded
+D13,VOX,Voice,Using and caring for the speaking voice,Content of speech sits elsewhere; medical voice problems are referred out,28,partial
 D14,STY,Storytelling,"Finding, shaping and telling stories",Persuasive use of narrative also appears in D23,26,partial
-D15,HUM,"Humour, wit and play","How humour works, and how to use it kindly",Stand-up as a career is out of scope,27,seeded
-D16,RHT,"Rhetoric, reasoning and explanation","Building and testing arguments, and making complex things clear",Delivery on stage sits in D17,30,seeded
+D15,HUM,"Humour, wit and play","How humour works, and how to use it kindly",Stand-up as a career is out of scope,27,partial
+D16,RHT,"Rhetoric, reasoning and explanation","Building and testing arguments, and making complex things clear",Delivery on stage sits in D17,30,partial
 D17,SPK,Public speaking and stage,"Speaking to audiences, live and on camera",Private voice work sits in D13,23,partial
 D18,FRN,Friendship and community,"Making, keeping, repairing and ending friendships, and building groups",Romance sits in D19,16,partial
 D19,ROM,Dating and romantic relationships,"Interest, courtship, intimacy, conflict and repair, with consent throughout",Explicit sexual technique is out of scope; talking about sex and consent is in scope,17,partial
-D20,FAM,Family communication,Talk across generations and long histories,Couple conflict sits in D19,18,seeded
+D20,FAM,Family communication,Talk across generations and long histories,Couple conflict sits in D19,18,partial
 D21,WRK,Workplace and career communication,Everyday professional talk and career conversations,Managing others sits in D22,19,partial
-D22,LDR,Leadership communication,"Direction, trust and accountability at scale",Peer-level work sits in D21,20,seeded
+D22,LDR,Leadership communication,"Direction, trust and accountability at scale",Peer-level work sits in D21,20,partial
 D23,PER,Persuasion and ethical influence,Changing minds and behaviour while leaving people free,Bargaining sits in D24,21,partial
 D24,NEG,"Negotiation, conflict and mediation",Dealing with opposing interests,Emotional disclosure in close relationships also appears in D19 and D20,22,partial
 D25,HRD,High-stakes and difficult conversations,"Talks where feelings, consequences or uncertainty are large",Deal-making sits in D24,31,partial
-D26,DIG,Digital and AI-mediated communication,How channels change what gets through,Workplace writing also appears in D21,"24, 47, 49",seeded
-D27,CUL,Cross-cultural and multilingual communication,"Differences between groups, without treating them as rules about persons",Workplace specifics also appear in D21,25,seeded
+D26,DIG,Digital and AI-mediated communication,How channels change what gets through,Workplace writing also appears in D21,"24, 47, 49",partial
+D27,CUL,Cross-cultural and multilingual communication,"Differences between groups, without treating them as rules about persons",Workplace specifics also appear in D21,25,partial
 D28,LRN,"Learning, practice, anxiety and access","How communication skill is acquired, transferred and measured, and by whom",Product design sits outside the taxonomy,"43, 44, 45, 50",partial

@@ -313,7 +313,7 @@ Connections: contributes cues to First impressions (warmth is judged from face a
 
 ## D13 Voice
 
-Using and caring for the speaking voice. Content of speech sits elsewhere; medical voice problems are referred out. Coverage so far: **seeded**.
+Using and caring for the speaking voice. Content of speech sits elsewhere; medical voice problems are referred out. Coverage so far: **partial**.
 
 Connections: supports Public speaking and stage (unamplified and amplified speech both rest on breath and pacing).
 
@@ -352,7 +352,7 @@ Connections: supports Public speaking and stage (talks are remembered by their s
 
 ## D15 Humour, wit and play
 
-How humour works, and how to use it kindly. Stand-up as a career is out of scope. Coverage so far: **seeded**.
+How humour works, and how to use it kindly. Stand-up as a career is out of scope. Coverage so far: **partial**.
 
 Connections: speeds Self-disclosure (shared laughter signals shared outlook); is risky in Cross-cultural and multilingual communication (humour travels poorly between cultures).
 
@@ -370,7 +370,7 @@ Connections: speeds Self-disclosure (shared laughter signals shared outlook); is
 
 ## D16 Rhetoric, reasoning and explanation
 
-Building and testing arguments, and making complex things clear. Delivery on stage sits in D17. Coverage so far: **seeded**.
+Building and testing arguments, and making complex things clear. Delivery on stage sits in D17. Coverage so far: **partial**.
 
 Connections: structures Public speaking and stage (arrangement precedes delivery); supplies arguments to Persuasion and ethical influence (persuasion without reasons becomes pressure).
 
@@ -448,7 +448,7 @@ Interest, courtship, intimacy, conflict and repair, with consent throughout. Exp
 
 ## D20 Family communication
 
-Talk across generations and long histories. Couple conflict sits in D19. Coverage so far: **seeded**.
+Talk across generations and long histories. Couple conflict sits in D19. Coverage so far: **partial**.
 
 Connections: is a common setting for High-stakes and difficult conversations (family talks carry the longest histories).
 
@@ -487,7 +487,7 @@ Connections: leads to Leadership communication (leading magnifies peer-level hab
 
 ## D22 Leadership communication
 
-Direction, trust and accountability at scale. Peer-level work sits in D21. Coverage so far: **seeded**.
+Direction, trust and accountability at scale. Peer-level work sits in D21. Coverage so far: **partial**.
 
 Connections: requires High-stakes and difficult conversations (accountability and bad news come with the role).
 
@@ -566,7 +566,7 @@ Talks where feelings, consequences or uncertainty are large. Deal-making sits in
 
 ## D26 Digital and AI-mediated communication
 
-How channels change what gets through. Workplace writing also appears in D21. Coverage so far: **seeded**.
+How channels change what gets through. Workplace writing also appears in D21. Coverage so far: **partial**.
 
 Connections: is now the usual start of Dating and romantic relationships (many couples first talk through a screen); reshapes Workplace and career communication (remote work makes the implicit explicit).
 
@@ -587,7 +587,7 @@ Connections: is now the usual start of Dating and romantic relationships (many c
 
 ## D27 Cross-cultural and multilingual communication
 
-Differences between groups, without treating them as rules about persons. Workplace specifics also appear in D21. Coverage so far: **seeded**.
+Differences between groups, without treating them as rules about persons. Workplace specifics also appear in D21. Coverage so far: **partial**.
 
 Connections: varies Language (indirectness and face are set by community); varies Negotiation (who may refuse, and how, differs); varies Nonverbal communication (gaze, distance and touch are not universal).
 

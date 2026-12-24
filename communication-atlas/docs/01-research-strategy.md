@@ -32,14 +32,14 @@ Confirming that an item exists does not confirm every detail about it. Each sour
 | Pass | Purpose | Main output | State |
 |---|---|---|---|
 | 1 | Map the landscape | domains, subdomains, domain_edges | First version complete |
-| 2 | Creators and experts | creators | First tranche |
-| 3 | Books | books | First tranche |
-| 4 | Academic research | studies | First tranche |
-| 5 | Videos and episodes | videos, podcasts, articles | First tranche |
-| 6 | Specialised contexts | Deeper rows for D13, D20, D22, D26, D27 | Open |
+| 2 | Creators and experts | creators | Second tranche |
+| 3 | Books | books | Second tranche |
+| 4 | Academic research | studies | Second tranche |
+| 5 | Videos and episodes | videos, podcasts, articles | Second tranche |
+| 6 | Specialised contexts | Deeper rows for D13, D20, D22, D26, D27 | First tranche; expert review open |
 | 7 | Unconventional frameworks | frameworks | First tranche |
-| 8 | Practice methods | exercises, missions, scenarios | First tranche |
-| 9 | Consolidate concepts | concepts, concept_edges, concept_studies | First tranche |
+| 8 | Practice methods | exercises, missions, scenarios | Second tranche |
+| 9 | Consolidate concepts | concepts, concept_edges, concept_studies | Second tranche |
 | 10 | Curriculum architecture | modules | First version complete |
 | 11 | Original lessons | lessons, source_lesson_map | Exemplars only |
 | 12 | Application features | features | First version |
@@ -64,7 +64,7 @@ Self-help publishing repeats itself quickly. These fields are richer and less us
 
 ## Languages
 
-English sources dominate the first tranche. Later passes should search in Spanish, Portuguese, French, German, Arabic, Hindi, Mandarin, Japanese, Korean, Indonesian and Swahili, with native readers grading what is found.
+English sources still dominate books and studies. Later passes should search in Spanish, Portuguese, French, German, Arabic, Hindi, Mandarin, Japanese, Korean, Indonesian and Swahili, with native readers grading what is found.
 
 ## Stopping rule
 

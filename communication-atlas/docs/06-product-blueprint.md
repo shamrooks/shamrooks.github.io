@@ -47,6 +47,8 @@ flowchart LR
   G --> A
 ```
 
+No study we found shows that practice with generative AI improves everyday conversations, so do not claim it does. Say "practise before it counts", never "proven to improve your conversations". Two findings shape the loop: practice without feedback did little, and an agreeable AI left people surer they were right and less willing to repair a quarrel (STU326, STU355).
+
 The step from D to E is the product. Everything is judged by whether more people take it, and what they report afterwards.
 
 ## Features

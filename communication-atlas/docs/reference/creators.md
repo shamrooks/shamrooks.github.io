@@ -2,7 +2,7 @@
 
 _Generated from `data/` by `tools/render.py`. Edit the data, not this page._
 
-102 people and organisations. Scores from 1 to 5 are the project's own judgement. Criticisms are reported as others made them, and were seen in search results rather than read in full.
+165 people and organisations. Scores from 1 to 5 are the project's own judgement. Criticisms are reported as others made them, and were seen in search results rather than read in full.
 
 ## Adam Grant
 
@@ -64,6 +64,21 @@ Credibility 4, usefulness 5, originality 4. Domains: Conversation craft, Questio
 - **Possible bias:** Studies often use students, online chats or speed dates. Executive education gives a commercial interest.
 - **Use here:** Main course model for conversation craft
 
+## Amy Edmondson
+
+Professor of leadership and management at Harvard Business School. Known for research on psychological safety in teams. [Source](https://en.wikipedia.org/wiki/Amy_Edmondson), confirmed by search.
+
+Credibility 5, usefulness 5, originality 5. Domains: Leadership communication, Workplace and career communication, Social intelligence and groups.
+
+- **Expertise:** academic research
+- **Start with:** Book: The Fearless Organization (Wiley, 2018)
+- **Principles:** Teams learn when people can admit errors and ask questions without fear. High standards still apply.
+- **Frameworks:** Psychological safety
+- **Books:** The Fearless Organization; Right Kind of Wrong; Teaming
+- **Language and region:** English, United States
+- **Possible bias:** Many studies are correlational surveys. The idea is often sold in weaker form by consultants.
+- **Use here:** Leadership core: speaking up
+
 ## Andrew Gelman
 
 Statistician at Columbia University whose blog tests popular social science claims, including some about communication and marriage prediction. [Source](https://statmodeling.stat.columbia.edu/2017/04/17/33438/), confirmed by search.
@@ -121,6 +136,20 @@ Credibility 5, usefulness 4, originality 5. Domains: Listening, Workplace and ca
 - **Possible bias:** Most work data is correlational and self-reported.
 - **Use here:** Pair with Stone and Heen in the feedback unit
 
+## Bernard Pivot
+
+French journalist and television host (died 2024, aged 89). Presented the book show Apostrophes from 1975 to 1990 and then Bouillon de culture. [Source](https://www.publicsenat.fr/actualites/culture/mort-a-89-ans-de-bernard-pivot-le-pere-d-apostrophes), confirmed by search.
+
+Credibility 3, usefulness 3, originality 4. Domains: Questions and curiosity, Topics and being interesting.
+
+- **Expertise:** journalism
+- **Start with:** Archive episodes of Apostrophes
+- **Principles:** Read the work, then ask what an interested reader would ask. A fixed set of short questions can open anyone up.
+- **Frameworks:** Pivot questionnaire
+- **Language and region:** French, France
+- **Possible bias:** A literary studio format with invited experts. Little direct instruction.
+- **Use here:** Preparation and curiosity in interviews
+
 ## Bertrand Périer
 
 Lawyer at France's highest courts who teaches public speaking at Sciences Po and HEC and trains contestants for the Eloquentia contest. [Source](https://assets.noviams.com/novi-file-uploads/aatf/pdfs_and_documents/Dossiers_Pedagogiques/96_4_A_Voix_Haute-68de6a83.pdf), confirmed by search.
@@ -148,7 +177,7 @@ Credibility 3, usefulness 4, originality 4. Domains: Emotional intelligence and 
 - **Books:** Daring Greatly; Dare to Lead
 - **Language and region:** English, United States
 - **Possible bias:** Large commercial training and media operation. Claims reach well beyond the published qualitative studies.
-- **Criticism:** Bloggers have said the famous talk rests on little peer-reviewed work and that the message neglects systemic causes. No formal methodological critique was found.
+- **Criticism:** In Literary Hub, Rafia Zakaria argues that treating vulnerability as a personal choice reflects privilege and leaves systemic injustice out of view. Source: https://lithub.com/why-brene-browns-gospel-of-vulnerability-fails-the-worlds-most-vulnerable
 - **Use here:** Self-disclosure and support units, with a caution about context and power
 
 ## Cal Fussman
@@ -181,6 +210,20 @@ Credibility 2, usefulness 3, originality 1. Domains: Public speaking and stage, 
 - **Possible bias:** Coaching and keynote business. Picks successful talks after the fact, so it cannot show what caused success. Overlaps heavily with other presentation books.
 - **Use here:** Optional reading and a lesson in survivorship bias
 
+## Catherine Kerbrat-Orecchioni
+
+French linguist and emeritus professor at Université Lyon 2, attached to the ICAR research lab. Studies talk in interaction and politeness. [Source](https://benjamins.com/catalog/persons/6839), confirmed by search.
+
+Credibility 5, usefulness 2, originality 4. Domains: Language, Conversation craft, Cross-cultural and multilingual communication.
+
+- **Expertise:** academic research
+- **Start with:** Book: Le discours en interaction (2005)
+- **Principles:** Politeness includes acts that please the other person as well as softening acts that threaten them.
+- **Books:** Les interactions verbales; Le discours en interaction; Les actes de langage dans le discours
+- **Language and region:** French, France
+- **Possible bias:** Technical. Much of the material is French, so norms may not carry over.
+- **Use here:** Pragmatics: politeness across languages
+
 ## Celeste Headlee
 
 Longtime public radio journalist and host whose TEDx talk on conversation became a book. [Source](https://www.ted.com/talks/celeste_headlee_10_ways_to_have_a_better_conversation), confirmed by search.
@@ -208,7 +251,6 @@ Credibility 1, usefulness 3, originality 2. Domains: First impressions, Humour, 
 - **Frameworks:** Celebrity behavior breakdowns; Charisma University modules
 - **Language and region:** English, United States
 - **Possible bias:** A funnel to the paid course Charisma University. Explains fame after the fact and ignores editing, status and luck.
-- **Criticism:** A review on the competing site The Power Moves praised the storytelling module but criticized the stress on high energy.
 - **Use here:** Observation exercise: list rival explanations for why a clip works
 
 ## Charles Duhigg
@@ -224,7 +266,7 @@ Credibility 3, usefulness 4, originality 2. Domains: Foundations, Self-disclosur
 - **Books:** Supercommunicators; The Power of Habit; Smarter Faster Better
 - **Language and region:** English, United States
 - **Possible bias:** Popular synthesis of other people's research, chosen for strong stories. Neural coupling evidence is stretched further than it can go.
-- **Criticism:** One review said readers who know recent social science will find little new. Another called the advice on online discourse too simple.
+- **Criticism:** A Stanford Social Innovation Review piece says the framework works better between individuals than across society, and that the book sidesteps the ethical duties of skilled communicators. Source: https://ssir.org/books/reviews/entry/supercommunicators-charles-duhigg-review
 - **Use here:** Accessible overview for D01, paired with primary studies
 
 ## Chris Voss
@@ -240,8 +282,22 @@ Credibility 2, usefulness 4, originality 3. Domains: Negotiation, High-stakes an
 - **Books:** Never Split the Difference
 - **Language and region:** English, United States
 - **Possible bias:** Sells training and consulting. Crisis work is a narrow base for everyday deals. No controlled test of the full method turned up.
-- **Criticism:** A behavioral science blogger found the ideas interesting but could not tell how much weight they deserve.
+- **Criticism:** Jason Collins, who blogs on behavioural science, found the negotiation ideas interesting but was unsure how much weight to give them. Source: https://www.jasoncollins.blog/posts/chris-vosss-never-split-the-difference-negotiating-as-if-your-life-depended-on-it
 - **Use here:** Negotiation module, compared side by side with principled negotiation
+
+## Christian Dunker
+
+Psychoanalyst and full professor at the University of São Paulo's Institute of Psychology. Co-wrote a popular book on listening with the clown Cláudio Thebas. [Source](https://www.martinsfontespaulista.com.br/o-palhaco-e-o-psicanalista-933424/p), confirmed by search.
+
+Credibility 3, usefulness 4, originality 4. Domains: Listening, Emotional intelligence and support.
+
+- **Expertise:** clinical practice
+- **Start with:** Book: O palhaço e o psicanalista (Planeta)
+- **Principles:** Listening means giving up control of the talk and being willing to be changed by it.
+- **Books:** O palhaço e o psicanalista; Uma biografia da depressão
+- **Language and region:** Portuguese, Brazil
+- **Possible bias:** Psychoanalytic view, which is hard to test. Popular media work simplifies it.
+- **Use here:** Listening module, Brazilian perspective
 
 ## Christine Sun Kim
 
@@ -272,6 +328,20 @@ Credibility 4, usefulness 4, originality 5. Domains: Learning, Voice, Self-discl
 - **Possible bias:** An advocacy stance that some people seeking fluency will not share. Evidence is mainly qualitative.
 - **Use here:** Voice module reading: fluency is not the goal
 
+## Cláudio Thebas
+
+Brazilian clown, writer and educator. Founded the Laboratório de Escuta e Convivência, which works with teams on listening and living together. [Source](https://www.audioscrape.com/podcast/zencast/episode/a-importância-do-riso-na-comunicação-com-claudio-thebas), confirmed by search.
+
+Credibility 2, usefulness 4, originality 4. Domains: Listening, Humour, Social intelligence and groups.
+
+- **Expertise:** performance
+- **Start with:** Book: O palhaço e o psicanalista, with Christian Dunker
+- **Principles:** A clown works by noticing the audience and accepting failure. Both habits help a listener.
+- **Books:** O palhaço e o psicanalista; Ser bom não é ser bonzinho
+- **Language and region:** Portuguese, Brazil
+- **Possible bias:** Consulting business. Benefits are described, not measured.
+- **Use here:** Playful listening exercises
+
 ## Clément Viktorovitch
 
 French political scientist who has taught at Sciences Po and explains rhetoric to the public through media, a book and the stage. [Source](https://laviedesidees.fr/La-parole-et-ses-regles.html), confirmed by search.
@@ -287,6 +357,33 @@ Credibility 4, usefulness 5, originality 4. Domains: Rhetoric, Persuasion and et
 - **Possible bias:** Media role involves live political commentary, and choice of examples reflects that.
 - **Use here:** French-language core for rhetoric and manipulation spotting
 
+## Cornelia Müller
+
+Professor at the European University Viadrina in Frankfurt (Oder) and member of its gesture center. Studies recurrent gestures and how they work with speech. [Source](https://www.kuwi.europa-uni.de/en/lehrstuhl/sw/sw0/Forschungsschwerpunkte/gesture_center/index.html), confirmed by search.
+
+Credibility 5, usefulness 3, originality 4. Domains: Nonverbal communication, Language.
+
+- **Expertise:** academic research
+- **Start with:** Overview paper on recurrent gestures: https://www.frontiersin.org/articles/10.3389/fpsyg.2018.01651/pdf
+- **Principles:** Some hand gestures have fairly stable forms and act on the talk itself, for example by brushing a point aside.
+- **Language and region:** German and English, Germany
+- **Possible bias:** Small video collections, mainly German speakers. Describes form and use, not persuasive effect.
+- **Use here:** Nonverbal: gestures as part of speech
+
+## Crystal Abidin
+
+Digital anthropologist at Curtin University in Perth who grew up in Singapore. Directs the Influencer Ethnography Research Lab and founded the TikTok Cultures Research Network. [Source](https://www.socialsciencespace.com/2025/03/crystal-abidin-on-influencers/), confirmed by search.
+
+Credibility 5, usefulness 3, originality 5. Domains: Digital and AI-mediated communication, First impressions.
+
+- **Expertise:** academic research
+- **Start with:** Podcast interview: Social Science Bites on influencers (2025)
+- **Principles:** Online closeness with an audience is work, built through repeated and planned acts of apparent intimacy.
+- **Books:** Internet Celebrity: Understanding Fame Online; Instagram: Visual Social Media Cultures
+- **Language and region:** English; Australia and Singapore
+- **Possible bias:** Has advised technology companies. Studies visible creators more than ordinary users.
+- **Use here:** Parasocial closeness and online self-presentation
+
 ## Dale Carnegie
 
 Salesman turned public speaking teacher who wrote a classic self-help book on getting along with people. Deceased (1955). [Source](https://www.npr.org/2013/11/07/243466374/self-help-messiah-dale-carnegie-gets-a-second-life-in-print), confirmed by search.
@@ -300,7 +397,7 @@ Credibility 2, usefulness 4, originality 4. Domains: Conversation craft, Persuas
 - **Books:** How to Win Friends and Influence People
 - **Language and region:** English, United States
 - **Possible bias:** The Dale Carnegie training company still sells courses. The advice predates modern research and suits a sales culture.
-- **Criticism:** Publishers Weekly, reviewing the Steven Watts biography, called the ideas both liberating and sinister. NPR notes the book has been both praised and mocked.
+- **Criticism:** Publishers Weekly, reviewing the Steven Watts biography, saw both freeing and darker implications in Carnegie's focus on self-fulfilment and other people's egos. Source: https://publishersweekly.com/9781590515020
 - **Use here:** Historical reading: which rules hold up, and when does interest become manipulation?
 
 ## Damian Milton
@@ -315,8 +412,21 @@ Credibility 4, usefulness 5, originality 5. Domains: Learning, Social cognition 
 - **Frameworks:** Double empathy problem
 - **Language and region:** English, United Kingdom
 - **Possible bias:** The idea spread faster than direct tests of it. The author is also an advocate, which is stated openly.
-- **Criticism:** A Psychological Review paper analyzed the chain from theory to test and urged caution about its rapid uptake. A later paper co-authored by Milton presents it as a sociological framework about relationships.
+- **Criticism:** Livingston, Hargitai and Shah argue in Psychological Review that the double empathy theory is loosely specified and that its main claim is not yet well supported. A reply by Bollen and van Grunsven says this holds the theory to a stricter standard than the rival empathy-deficit view. Source: https://pubmed.ncbi.nlm.nih.gov/38829337/
 - **Use here:** Required lens for every nonverbal and social-skills lesson
+
+## Daniel Ndambuki (Churchill)
+
+Kenyan comedian, radio presenter and host of the Churchill Show, which began in 2007. Known for mentoring newer comedians through Laugh Industry. [Source](https://www.standardmedia.co.ke/entertainment/celeb-profiles/article/2000140288/mcm-daniel-ndambuki-aka-churchill), confirmed by search.
+
+Credibility 2, usefulness 3, originality 2. Domains: Humour, Friendship and community.
+
+- **Expertise:** performance
+- **Start with:** Show: Churchill Show
+- **Principles:** A regular stage with a supportive host helps new performers grow.
+- **Language and region:** English and Swahili, Kenya
+- **Possible bias:** Entertainment business. Ethnic jokes common in the genre need care in class.
+- **Use here:** Playful hosting and audience warm-up
 
 ## Daniel Shapiro
 
@@ -360,8 +470,35 @@ Credibility 4, usefulness 4, originality 5. Domains: Language, Dating and romant
 - **Books:** You Just Don't Understand; Talking from 9 to 5
 - **Language and region:** English, United States
 - **Possible bias:** Draws heavily on American, often middle-class speakers. Popular uptake hardened tendencies into rules about gender.
-- **Criticism:** Linguist Alice Freed argued in 1992 that the book turns findings of similarity into claims of gender difference. Others say the difference view plays down power.
+- **Criticism:** Linguist Alice Freed argued in a 1992 conference paper that You Just Don't Understand reinforces negative stereotypes of women, excuses men's conversational failings and omits relevant research. Source: https://www.colorado.edu/faculty/hall-kira/sites/default/files/attached-files/hall-bucholtz-moonwomon-1992-locating_power-vol_1.pdf
 - **Use here:** Core reading on conversational style, with Freed as the counterpoint
+
+## Dekha Ibrahim Abdi
+
+Kenyan peacemaker from Wajir (1964 to 2011). Co-founded the Wajir Peace Group with other women in 1992 and received the Right Livelihood Award in 2007. [Source](https://humanrightshouse.org/articles/human-rights-activist-from-wajir-kenya-receives-right-livelihood-award/), confirmed by search.
+
+Credibility 4, usefulness 4, originality 4. Domains: Negotiation, Social intelligence and groups, Cross-cultural and multilingual communication.
+
+- **Expertise:** professional practice
+- **Start with:** Interpeace tribute: https://www.interpeace.org/2011/09/rembering-a-passionate-peacebuilder-dekha-ibrahim-abdi/
+- **Principles:** Peace work starts with local people, includes all sides and draws on shared faith and personal reflection.
+- **Language and region:** English and Somali; Kenya
+- **Possible bias:** Accounts come mostly from award bodies and allies, so they are admiring. Outcomes are hard to attribute to one person.
+- **Use here:** Community conflict: who convenes, who is missing
+
+## Dixon Chibanda
+
+Zimbabwean psychiatrist and founder of the Friendship Bench, which trains lay health workers, often grandmothers, to offer problem-solving therapy on a bench. [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC5996204), confirmed by search.
+
+Credibility 5, usefulness 5, originality 5. Domains: Emotional intelligence and support, Friendship and community, Listening.
+
+- **Expertise:** clinical practice
+- **Start with:** Profile: Dixon Chibanda: grandmothers help to scale up mental health care (free on PubMed Central)
+- **Principles:** Trained and trusted elders can offer structured listening that people will accept, using local words for distress.
+- **Frameworks:** Friendship Bench
+- **Language and region:** Shona and English, Zimbabwe
+- **Possible bias:** Founder leads much of the research. Results from a supervised clinic programme do not transfer to untrained friends.
+- **Use here:** Emotional support: structured listening and knowing limits
 
 ## Dominic Barter
 
@@ -407,6 +544,19 @@ Credibility 3, usefulness 4, originality 4. Domains: Family communication, Emoti
 - **Possible bias:** Popular works mix research with personal philosophy and cite little.
 - **Use here:** Turkish-language option for family communication
 
+## Eckart von Hirschhausen
+
+German doctor by training, science journalist, comedian and television presenter born in 1967. Founded the Humor hilft heilen foundation in 2008 to support humour in hospitals. [Source](https://www.aerzteblatt.de/archiv/80263/Eckart-von-Hirschhausen-Lachen-ist-die-beste-Medizin), confirmed by search.
+
+Credibility 3, usefulness 3, originality 3. Domains: Humour, Emotional intelligence and support, Rhetoric.
+
+- **Expertise:** performance
+- **Start with:** Interview in Deutsches Ärzteblatt on laughter and medicine
+- **Principles:** Kind humour lowers distance and helps people take in health information.
+- **Language and region:** German, Germany
+- **Possible bias:** Promotes the foundation's cause. Claims about healing through laughter outrun the trial evidence.
+- **Use here:** Humour in care settings and clear explanation
+
 ## Elizabeth Laugeson
 
 UCLA clinical psychologist who developed the PEERS social skills program for autistic teens and adults. [Source](https://profiles.ucla.edu/elizabeth.laugeson), confirmed by search.
@@ -419,7 +569,7 @@ Credibility 4, usefulness 4, originality 4. Domains: Learning, Friendship and co
 - **Frameworks:** PEERS; Trading information
 - **Language and region:** English, United States; adaptations include an Italian trial
 - **Possible bias:** Manuals and certification are sold. Many trials use parent ratings and tests of skill knowledge, and the developer is often involved.
-- **Criticism:** A California autism training deck asks whether social skills teaching fits the neurodiversity view and may encourage masking. The PEERS team says users need not use steps that feel like masking.
+- **Criticism:** A 2024 Frontiers in Education study notes that PEERS has mostly been studied with White and affluent families, which limits how far results travel. Source: https://frontiersin.org/articles/10.3389/feduc.2024.1425378/full
 - **Use here:** Design model for practice and homework. Offer as opt-in, beside Milton
 
 ## Elizabeth Stokoe
@@ -494,7 +644,7 @@ Credibility 3, usefulness 4, originality 3. Domains: Cross-cultural and multilin
 - **Books:** The Culture Map
 - **Language and region:** English, France-based
 - **Possible bias:** Sells tools and keynotes. National scores hide class, region, generation and personality.
-- **Criticism:** Reviewers have raised the risk of stereotyping. Brewer and Venaik's work on the ecological fallacy warns against applying national scores to individuals.
+- **Criticism:** In a mostly favourable 2021 review, Kenneth Nehrbass raises the common objection that national profiles may be a refined form of stereotyping. Source: https://core.ac.uk/download/519795669.pdf
 - **Use here:** Use as a set of questions, never as a label for a person
 
 ## Esther Perel
@@ -511,7 +661,7 @@ Credibility 2, usefulness 4, originality 4. Domains: Dating and romantic relatio
 - **Podcast:** Where Should We Begin?
 - **Language and region:** English, United States; multilingual background
 - **Possible bias:** Sells courses, events and conversation products. Conclusions come from people who sought therapy.
-- **Criticism:** A Psychotherapy Networker profile reports that prominent clinicians fault the lack of scientific data and theoretical rigor. A Time review disputed the advice on infidelity.
+- **Criticism:** A 2017 Psychotherapy Networker profile reports that some clinicians fault a shortage of scientific data in Perel's account of changing relationships and a lack of theoretical rigor in the clinical approach. Source: https://www.psychotherapynetworker.org/article/everywhere-once/
 - **Use here:** Listening lab: hear real couples talk, then mark each turn
 
 ## Friedemann Schulz von Thun
@@ -587,6 +737,21 @@ Credibility 4, usefulness 4, originality 5. Domains: Learning, Nonverbal communi
 - **Possible bias:** Written as advocacy as well as scholarship.
 - **Use here:** Opens the nonverbal domain: signed languages are full languages, not body language
 
+## Haim Omer
+
+Emeritus professor of psychology at Tel Aviv University, born in Brazil in 1949. Developed nonviolent resistance training for parents of violent or self-destructive children. [Source](https://people.socsci.tau.ac.il/mu/haimomer), confirmed by search.
+
+Credibility 4, usefulness 5, originality 5. Domains: Family communication, Negotiation, High-stakes and difficult conversations.
+
+- **Expertise:** clinical practice
+- **Start with:** Book: The New Authority (Cambridge University Press, 2011)
+- **Principles:** Parents regain influence through presence, support from others and refusal to escalate, not through winning.
+- **Frameworks:** Non-violent resistance (NVR); New Authority
+- **Books:** Non-Violent Resistance: A New Approach to Violent and Self-Destructive Children; The New Authority: Family, School and Community; Treating Child and Adolescent Anxiety; Courageous Parents
+- **Language and region:** Hebrew and English, Israel; used in Europe
+- **Possible bias:** Much of the description comes from the developer. Severe violence needs professional support.
+- **Use here:** Family conflict: de-escalation and support networks
+
 ## Harry Reis
 
 Psychologist at the University of Rochester who studies intimacy and everyday interaction. [Source](https://www.sas.rochester.edu/psy/people/faculty/reis_harry/assets/pdf/Reis_2007.pdf), confirmed by search.
@@ -612,7 +777,7 @@ Credibility 3, usefulness 4, originality 4. Domains: Emotional intelligence and 
 - **Principles:** Follow the feeling behind the story, ask short questions, and explain motivation without shame.
 - **Language and region:** English, United States
 - **Possible bias:** The company sells coaching. Public talks that resemble therapy blur roles, and Ayurvedic ideas are mixed with psychiatry.
-- **Criticism:** In June 2024 the Massachusetts medical board reprimanded Kanojia over livestreamed talks with one streamer. The company says no practice limits were imposed.
+- **Criticism:** In June 2024 the Massachusetts Board of Registration in Medicine reprimanded Kanojia's licence over livestreamed conversations with a streamer. The matter was settled by consent order. Source: https://www.mass.gov/doc/consent-order-for-dr-kanojia-6-10-24-docx/download
 - **Use here:** Study of questioning skill and of ethical limits in helping talk
 
 ## Hirata Oriza (平田オリザ)
@@ -629,6 +794,20 @@ Credibility 3, usefulness 5, originality 5. Domains: Cross-cultural and multilin
 - **Language and region:** Japanese, Japan
 - **Possible bias:** Reflects on Japanese schools and firms. Benefits of drama classes are argued more than measured.
 - **Use here:** Challenges the idea that communication skill sits only in a person
+
+## Hiroshi Ishiguro (石黒浩)
+
+Robotics researcher and honorary professor at Osaka University. Builds humanoid robots and androids, including a copy of Ishiguro called Geminoid. [Source](https://www.nobelprize.org/events/nobel-prize-dialogue/tokyo-2025/panelist-ja/%E7%9F%B3%E9%BB%92%E3%80%80%E6%B5%A9-hiroshi-ishiguro/), confirmed by search.
+
+Credibility 4, usefulness 2, originality 5. Domains: Digital and AI-mediated communication, Nonverbal communication.
+
+- **Expertise:** academic research
+- **Start with:** Book: アンドロイドは人間になれるか (Bunshun Shinsho)
+- **Principles:** Building a humanlike machine is a way to find out which cues make us feel another person is present.
+- **Books:** ロボットとは何か; どうすれば「人」を創れるか; アンドロイドは人間になれるか
+- **Language and region:** Japanese and English, Japan
+- **Possible bias:** Strong interest in promoting androids. Public demonstrations are not evidence of lasting social benefit.
+- **Use here:** AI-mediated communication: what presence means
 
 ## Huang Zhizhong (黄执中)
 
@@ -671,8 +850,77 @@ Credibility 1, usefulness 2, originality 1. Domains: Learning, Persuasion and et
 - **Books:** البرمجة اللغوية العصبية وفن الاتصال اللامحدود; استراتيجيات الاتصال الفعال
 - **Language and region:** Arabic; Egypt and wider Arab world
 - **Possible bias:** Commercial training business built on NLP, whose core claims lack good support.
-- **Criticism:** An Al Jazeera science article asks whether NLP is an effective therapy or nonsense in the name of science, and names Elfiky's role in spreading it.
+- **Criticism:** A 2020 Al Jazeera science article credits Elfiky with bringing neuro-linguistic programming to the Arab world and asks whether the method is effective therapy or nonsense presented as science. Source: https://www.aljazeera.net/science/2020/1/21/%d8%a7%d9%84%d8%a8%d8%b1%d9%85%d8%ac%d8%a9-%d8%a7%d9%84%d9%84%d8%ba%d9%88%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d8%a8%d9%8a%d8%a9-%d8%b9%d9%84%d8%a7%d8%ac-%d9%81%d8%b9%d8%a7%d9%84-%d8%a3%d9%85
 - **Use here:** Critique case for NLP and its global spread
+
+## Imanol Ibarrondo
+
+Former Rayo Vallecano footballer from Spain who became a mental coach. Joined Mexico's national team staff in 2016 and later worked with Ecuador. [Source](https://inside.fifa.com/es/news/ibarrondo-y-la-fortaleza-mental-del-tri), confirmed by search.
+
+Credibility 2, usefulness 3, originality 2. Domains: Leadership communication, Emotional intelligence and support.
+
+- **Expertise:** professional practice
+- **Start with:** FIFA feature on mental coaching with Mexico
+- **Principles:** Rebuild trust between players first. Confidence follows.
+- **Language and region:** Spanish, Spain and Latin America
+- **Possible bias:** Evidence is praise from players and head coaches. Coaching is not the same as clinical psychology.
+- **Use here:** Team trust before a high-pressure event
+
+## Isabella Poggi
+
+Italian psychologist of communication at Roma Tre University. Studies gesture, gaze and touch as systems with their own vocabularies. [Source](https://iris.uniroma3.it/handle/11590/177691), confirmed by search.
+
+Credibility 4, usefulness 3, originality 4. Domains: Nonverbal communication, Language.
+
+- **Expertise:** academic research
+- **Start with:** Book: Le parole del corpo (Carocci, 2006)
+- **Principles:** Gestures, looks and touches can be described by the speaker's goals and beliefs, much like words.
+- **Books:** Le parole del corpo; Mani che parlano (co-author); Mind, Hands, Face and Body
+- **Language and region:** Italian and English, Italy
+- **Possible bias:** Models are theory-led and many examples are Italian, where gesture use is distinctive.
+- **Use here:** Nonverbal: gesture across cultures
+
+## Isabelle Filliozat
+
+French psychotherapist, author and speaker born in 1957, certified in transactional analysis. Named vice-chair of the government commission on the first 1,000 days in 2019. [Source](https://ricochet-jeunes.org/node/446847), confirmed by search.
+
+Credibility 3, usefulness 4, originality 3. Domains: Family communication, Emotional intelligence and support.
+
+- **Expertise:** clinical practice
+- **Start with:** Book: J'ai tout essayé (JC Lattès)
+- **Principles:** Treat a child's outburst as a signal of need or overload before treating it as defiance.
+- **Books:** J'ai tout essayé
+- **Language and region:** French, France
+- **Possible bias:** Runs a workshop network based on the method. Uses brain findings in a simplified way.
+- **Use here:** Family communication: reading emotion behind behaviour
+
+## Ishii Ryosuke (石井遼介)
+
+Head of the training firm ZENTech and researcher at a Keio University institute. Studied engineering at the University of Tokyo and holds an MBA from the National University of Singapore. [Source](https://www.businessinsider.jp/article/271038/), confirmed by search.
+
+Credibility 3, usefulness 4, originality 3. Domains: Leadership communication, Workplace and career communication, Social intelligence and groups.
+
+- **Expertise:** professional practice
+- **Start with:** Book: 心理的安全性のつくりかた (JMA Management Center)
+- **Principles:** Safety to speak in a team can be measured and built through leaders' repeated responses.
+- **Books:** 心理的安全性のつくりかた
+- **Language and region:** Japanese, Japan
+- **Possible bias:** Sells team surveys and training on the same topic. The team measure needs independent testing.
+- **Use here:** Leadership: psychological safety in high-hierarchy settings
+
+## Jannis Androutsopoulos
+
+Professor of German linguistics and media linguistics at the University of Hamburg since 2009. Was also a research professor at the University of Oslo from 2016 to 2023. [Source](https://lecture2go.uni-hamburg.de/l2go/-/get/v/68629), confirmed by search.
+
+Credibility 5, usefulness 3, originality 4. Domains: Digital and AI-mediated communication, Language, Cross-cultural and multilingual communication.
+
+- **Expertise:** academic research
+- **Start with:** Handbuch Sprache und digitale Kommunikation (2024)
+- **Principles:** Digital writing has its own resources, such as punctuation and emoji, that signal tone and stance.
+- **Books:** Handbuch Sprache und digitale Kommunikation (co-editor)
+- **Language and region:** German and English, Germany
+- **Possible bias:** Specialist writing. Findings describe usage and do not test what works better.
+- **Use here:** Tone in text messages
 
 ## Jay Heinrichs
 
@@ -704,6 +952,48 @@ Credibility 2, usefulness 4, originality 2. Domains: High-stakes and difficult c
 - **Possible bias:** Sells a book, workbook and paid podcast tier. Advice rests on courtroom and personal experience, not tests of outcomes.
 - **Use here:** Phrase-level practice in conflict modules, taught as practitioner advice
 
+## Jeffrey Hancock
+
+Professor of communication at Stanford and founding director of the Stanford Social Media Lab. Holds a PhD in psychology from Dalhousie University. [Source](https://fsi.stanford.edu/people/jeff-hancock), confirmed by search.
+
+Credibility 4, usefulness 4, originality 4. Domains: Digital and AI-mediated communication, Language, Social cognition and perception.
+
+- **Expertise:** academic research
+- **Start with:** TED talk on deception in online communication
+- **Principles:** Technology changes how people deceive and trust each other, and word choice carries social signals.
+- **Language and region:** English, United States
+- **Possible bias:** Works with technology companies and public bodies, so disclosures are worth checking.
+- **Criticism:** The Minnesota Reformer reported that in January 2025 a federal judge excluded Hancock's expert declaration because it cited two articles that did not exist. Hancock attributed the errors to use of GPT-4o.
+- **Use here:** AI-mediated communication; also a case on checking AI output
+
+## Jesper Juul (family therapist)
+
+Danish family therapist and author (1948 to 2019). Directed the Kempler Institute of Scandinavia and started the Familylab network. [Source](https://www.ashoka.org/en/fellow/jesper-juul), confirmed by search.
+
+Credibility 3, usefulness 4, originality 4. Domains: Family communication, Self-disclosure.
+
+- **Expertise:** clinical practice
+- **Start with:** Book: Your Competent Child
+- **Principles:** Children are competent partners in dialogue. Adults lead by speaking personally, not by lecturing.
+- **Frameworks:** Equal dignity
+- **Books:** Your Competent Child
+- **Language and region:** Danish, German and English; Denmark, Germany and Austria
+- **Possible bias:** Rests on clinical experience. Brand and seminar network continue to sell the approach.
+- **Use here:** Family communication: equal dignity in talk
+
+## Jesús Quintero
+
+Spanish radio and television interviewer (died 2022, aged 82), known for El loco de la colina and other shows. [Source](https://forbes.es/obituario/186366/jesus-quintero-el-locutor-de-los-silencios/), confirmed by search.
+
+Credibility 2, usefulness 4, originality 5. Domains: Questions and curiosity, Listening, Topics and being interesting.
+
+- **Expertise:** journalism
+- **Start with:** Archive interviews from El loco de la colina
+- **Principles:** A long silence after an answer often draws out the more honest second answer.
+- **Language and region:** Spanish, Spain
+- **Possible bias:** Theatrical style. Long silences can feel like pressure in ordinary talk.
+- **Use here:** Silence as a question: listening exercise
+
 ## JJJJJerome Ellis
 
 Poet, musician and performer who stutters and treats pauses as part of the art. [Source](https://www.milkweed.org/blog/the-power-of-music-and-verse-with-stuttering-poet-jjjjjerome-ellis), confirmed by search.
@@ -732,7 +1022,7 @@ Credibility 4, usefulness 5, originality 5. Domains: Dating and romantic relatio
 - **Books:** The Seven Principles for Making Marriage Work; Raising an Emotionally Intelligent Child
 - **Language and region:** English, United States
 - **Possible bias:** The institute sells workshops, therapist certification and products. Marketing still leans on very high prediction figures.
-- **Criticism:** Heyman and Smith Slep argued that high divorce-prediction rates were not cross-validated and are inflated by small, extreme samples. Slate made a similar point. The institute defends its later studies as truly predictive.
+- **Criticism:** In Slate, Laurie Abraham argues that Gottman's divorce predictions are weaker than they sound and are not predictions in the usual sense. Heyman and Smith Slep (2001) showed more generally that such accuracy falls sharply when an equation is tested on a new sample. Source: https://slate.com/human-interest/2010/03/a-dissection-of-john-gottman-s-love-lab.html
 - **Use here:** Core couples unit and a case study in overfitting
 
 ## John Paul Lederach
@@ -763,6 +1053,20 @@ Credibility 3, usefulness 3, originality 5. Domains: Learning, Language, Listeni
 - **Language and region:** English, Canada
 - **Possible bias:** Critical theory rather than empirical research.
 - **Use here:** Discussion text on pace, power and listening
+
+## José-Miguel Fernández-Dols
+
+Psychology professor at the Universidad Autónoma de Madrid. Studies facial expression in natural settings and co-edited The Science of Facial Expression with James A. Russell. [Source](https://www.schweitzer-online.de/en/buch/Fernandez-Dols/Science-Facial-Expression/9780190613501/A40403768/), confirmed by search.
+
+Credibility 5, usefulness 3, originality 5. Domains: Nonverbal communication, Emotional intelligence and support, Social cognition and perception.
+
+- **Expertise:** academic research
+- **Start with:** Book: The Science of Facial Expression
+- **Principles:** Faces in real events often do not match the emotion felt. A smile is often a message to others.
+- **Books:** The Science of Facial Expression (co-editor)
+- **Language and region:** Spanish and English, Spain
+- **Possible bias:** Takes one side in a live dispute over basic emotions. Field samples are often small.
+- **Use here:** Nonverbal: why face reading fails
 
 ## Julia Gippenreiter (Юлия Гиппенрейтер)
 
@@ -837,6 +1141,33 @@ Credibility 3, usefulness 4, originality 3. Domains: Dating and romantic relatio
 - **Possible bias:** Co-owns a business selling the method. Much of the outcome work on it comes from people linked to the institute.
 - **Use here:** Couples practice sessions with question prompts
 
+## Julio Velasco
+
+Argentine volleyball coach born in La Plata in 1952. Won major titles with Italy's men in the 1990s and later coached other national teams. [Source](https://www.derecho.uba.ar/extension/deportes_la-teoria-de-las-excusas.php), confirmed by search.
+
+Credibility 3, usefulness 4, originality 4. Domains: Leadership communication, Workplace and career communication.
+
+- **Expertise:** professional practice
+- **Start with:** Talk: La teoría de las excusas (page at the University of Buenos Aires)
+- **Principles:** Teams improve when they stop explaining failure through excuses and deal with the problem in front of them.
+- **Frameworks:** Culture of excuses
+- **Language and region:** Spanish and Italian; Argentina and Italy
+- **Possible bias:** Winning teams make any style look right. The no-excuses message can silence real problems.
+- **Use here:** Leadership talk: feedback and responsibility
+
+## Kamla Bhasin
+
+Indian feminist activist, poet and trainer (1946 to 2021). Helped found the South Asian network Sangat and wrote many songs for use in workshops. [Source](https://en.wikipedia.org/wiki/Kamla_Bhasin), confirmed by search.
+
+Credibility 3, usefulness 4, originality 4. Domains: Social intelligence and groups, Friendship and community, Family communication.
+
+- **Expertise:** professional practice
+- **Start with:** Remembrance in The Wire: https://m.thewire.in/article/gender/remembering-kamla-bhasin
+- **Principles:** Songs set to familiar tunes let people with little schooling voice hard subjects together.
+- **Language and region:** Hindi and English; India and South Asia
+- **Possible bias:** Advocacy with a clear political goal. Source accounts are mostly tributes.
+- **Use here:** Community facilitation: song as a way into difficult talk
+
 ## Kathryn Mannix
 
 Palliative care physician, psychotherapist and trainer who writes for the public about dying and hard conversations. [Source](https://www.cbc.ca/radio/whitecoat/faced-with-a-difficult-conversation-5-tips-to-connect-with-empathy-1.6307356?cmp=rss), confirmed by search.
@@ -882,6 +1213,20 @@ Credibility 2, usefulness 4, originality 3. Domains: Emotional intelligence and 
 - **Possible bias:** Commercial lecture and media career. Advice on marriage rests on stories and audience exchanges.
 - **Use here:** Korean-language listening example of humor used for hard truths
 
+## Kim Yoona (김윤나)
+
+Coach who heads the Malmaeum (Communication and Mind) Lab. Holds the Korea Coach Association's KPC credential and completed doctoral coursework in coaching psychology at Kwangwoon University. [Source](https://store.kyobobook.co.kr/person/detail/1113002601), confirmed by search.
+
+Credibility 3, usefulness 4, originality 3. Domains: Conversation craft, Emotional intelligence and support, Workplace and career communication.
+
+- **Expertise:** professional practice
+- **Start with:** Book: 말 그릇
+- **Principles:** How you speak reflects how much feeling you can hold. Widen that capacity before learning phrases.
+- **Books:** 말 그릇; 슬기로운 언어생활; 자연스러움의 기술; 리더의 말 그릇
+- **Language and region:** Korean, South Korea
+- **Possible bias:** Central image is a metaphor, not a tested model. Sells lectures and coaching.
+- **Use here:** Emotional awareness before phrasing
+
 ## Kindra Hall
 
 Speaker and author on business storytelling, board member of the National Storytelling Network and contributing editor at SUCCESS. [Source](https://thespeakerlab.com/podcast/stories-that-stick/), confirmed by search.
@@ -897,6 +1242,20 @@ Credibility 2, usefulness 3, originality 2. Domains: Storytelling, Workplace and
 - **Possible bias:** Keynote and consulting business. Commissioned tests are not independent evidence.
 - **Use here:** Optional workplace storytelling lesson
 
+## Kipling Williams
+
+Social psychologist at Purdue University known for research on ostracism. Co-created Cyberball, a virtual ball-toss game used to study exclusion. [Source](https://www.purdue.edu/newsroom/releases/2013/Q4/purdue-ostracism-expert-included-in-reject-documentary.html), confirmed by search.
+
+Credibility 5, usefulness 4, originality 5. Domains: Social intelligence and groups, Digital and AI-mediated communication.
+
+- **Expertise:** academic research
+- **Start with:** Purdue feature: Feeling Left Out
+- **Principles:** Even brief exclusion by strangers hurts, and people act to regain belonging or control.
+- **Frameworks:** Cyberball paradigm
+- **Language and region:** English, United States
+- **Possible bias:** Short lab exclusion is not the same as lasting rejection.
+- **Use here:** Groups module: noticing who is left out
+
 ## Kristin Linklater
 
 Scottish voice teacher whose method shaped actor training. Coached at the Royal Shakespeare Company before moving to the United States. Deceased (June 2020). [Source](https://wikipedia.com/wiki/Kristin_Linklater), confirmed by search.
@@ -911,6 +1270,19 @@ Credibility 2, usefulness 4, originality 5. Domains: Voice, Public speaking and 
 - **Language and region:** English; revised book translated into German, Italian, Russian, Korean and Spanish
 - **Possible bias:** Certified-teacher lineage. The anatomical images are poetic, and outcome studies are scarce.
 - **Use here:** Warm-up sequence for the voice studio
+
+## Kuroyanagi Tetsuko (黒柳徹子)
+
+Actor and television host who has fronted the daily talk show Tetsuko's Room for decades. Holds a Guinness record for most talk show episodes by one host. Also a UNICEF goodwill ambassador. [Source](https://www.daily.co.jp/gossip/2023/09/12/0016801911.shtml), confirmed by search.
+
+Credibility 3, usefulness 3, originality 4. Domains: Questions and curiosity, Topics and being interesting, Conversation craft.
+
+- **Expertise:** performance
+- **Start with:** Any full episode of 徹子の部屋
+- **Principles:** Keeps the conversation unedited and avoids scandal, so guests can talk without fear of being cut.
+- **Language and region:** Japanese, Japan
+- **Possible bias:** Celebrity television. Useful as an example, not as evidence or instruction.
+- **Use here:** Interview observation task: questions that relax a guest
 
 ## Leigh Thompson
 
@@ -956,6 +1328,21 @@ Credibility 2, usefulness 3, originality 3. Domains: Conversation craft, Negotia
 - **Possible bias:** Commercial content company. Entertainment style favors clever comebacks.
 - **Use here:** Compare its scenarios with English-language advice in D27
 
+## Marinés Suares
+
+Argentine author on mediation. Associated, with Sara Cobb, with the circular-narrative model, and widely cited in Spanish-language mediation work. [Source](https://www.margen.org/suscri/margen104/Yusta-104.pdf), confirmed by search.
+
+Credibility 3, usefulness 4, originality 4. Domains: Negotiation, Family communication.
+
+- **Expertise:** professional practice
+- **Start with:** Book: Mediación. Conducción de disputas, comunicación y técnicas (Paidós, 1996)
+- **Principles:** People in dispute tell closed stories. Careful questions help them build a new account together.
+- **Frameworks:** Circular-narrative mediation
+- **Books:** Mediación. Conducción de disputas, comunicación y técnicas
+- **Language and region:** Spanish, Argentina
+- **Possible bias:** Favours the narrative approach over other models. Little outcome evidence was found.
+- **Use here:** Mediation: reframing questions
+
 ## Mark Dingemanse
 
 Linguist who co-led the cross-language study of repair and work on why words like 'huh' look alike worldwide. [Source](https://www.npr.org/sections/13.7/2015/09/18/441529482/language-correction-leads-to-universal-words), confirmed by search.
@@ -998,7 +1385,7 @@ Credibility 2, usefulness 4, originality 4. Domains: Negotiation, Emotional inte
 - **Books:** Nonviolent Communication
 - **Language and region:** English, United States; trained trainers worldwide
 - **Possible bias:** An international certification network depends on the method. Many of its supporters are also its evaluators.
-- **Criticism:** One therapy reference says experts consider the evidence too thin for its effectiveness claims. Existing studies are mostly small and in health or student groups.
+- **Criticism:** The evidence base is small. A 2024 scoping review of nonviolent communication in health work found only seven studies and called the topic little explored, though its authors judged the method useful. Source: https://link.springer.com/article/10.1186/s12913-024-10753-2
 - **Use here:** Teach as a drafting tool, with practice in making it sound natural
 
 ## Matt Abrahams (Think Fast, Talk Smart)
@@ -1044,7 +1431,6 @@ Credibility 1, usefulness 3, originality 2. Domains: Dating and romantic relatio
 - **Books:** Get the Guy; Love Life
 - **Language and region:** English, United Kingdom and United States
 - **Possible bias:** Free videos and books feed paid programs and retreats. Advice is built on client stories.
-- **Criticism:** An Odyssey essay argued that the videos turn dating into a game and men into puzzles.
 - **Use here:** Optional viewing in dating unit; rewrite scripts in the learner's own words
 
 ## Michael Yeomans
@@ -1061,6 +1447,34 @@ Credibility 4, usefulness 5, originality 5. Domains: Negotiation, Digital and AI
 - **Possible bias:** Work covers tone more than truth. Receptive phrasing can be faked.
 - **Use here:** Disagreement drills with a before-and-after rewrite
 
+## Mirca Madianou
+
+Media scholar listed at Goldsmiths, University of London. Developed polymedia theory with anthropologist Daniel Miller from fieldwork with Filipino and Caribbean transnational families. [Source](https://research.gold.ac.uk/id/eprint/9232), confirmed by search.
+
+Credibility 5, usefulness 4, originality 5. Domains: Digital and AI-mediated communication, Family communication, Cross-cultural and multilingual communication.
+
+- **Expertise:** academic research
+- **Start with:** Article: Polymedia: Towards a new theory of digital media in interpersonal communication (2013)
+- **Principles:** When many channels are cheap and available, choosing one becomes a message in itself.
+- **Frameworks:** Polymedia
+- **Books:** Migration and New Media: Transnational Families and Polymedia
+- **Language and region:** English, United Kingdom; fieldwork in the Philippines and Caribbean
+- **Possible bias:** Rests on qualitative work with particular migrant families. The theory assumes access that many people lack.
+- **Use here:** Channel choice: call, text or voice note
+
+## Mona El-Shazly (منى الشاذلي)
+
+Egyptian television host who studied at the American University in Cairo. Known for the nightly show Al Ashera Masa'an and later the interview show Ma'akom. [Source](https://e3arabi.com/%D8%A7%D8%B9%D9%84%D8%A7%D9%85/%D9%85%D9%86%D9%89-%D8%A7%D9%84%D8%B4%D8%A7%D8%B0%D9%84%D9%8A/), confirmed by search.
+
+Credibility 2, usefulness 3, originality 2. Domains: Questions and curiosity, Topics and being interesting, Emotional intelligence and support.
+
+- **Expertise:** journalism
+- **Start with:** Show: معكم منى الشاذلي
+- **Principles:** Warm, curious interviewing helps guests tell personal stories in public.
+- **Language and region:** Arabic, Egypt
+- **Possible bias:** Entertainment television. No teaching material or evaluation was found.
+- **Use here:** Observation task: inviting a personal story
+
 ## Mónica Galán Bravo
 
 Spanish trainer in public speaking and nonverbal behavior with over ten years of teaching, and creator of the BRAVO method. [Source](https://www.planetadelibros.com/libro-metodo-bravo/263293), confirmed by search.
@@ -1076,6 +1490,47 @@ Credibility 2, usefulness 4, originality 2. Domains: Public speaking and stage, 
 - **Possible bias:** Sells mentoring. Much press coverage reads as sponsored, and teaching credentials come from it.
 - **Use here:** Spanish-language option for speech structure
 
+## Nagamatsu Shigehisa (永松茂久)
+
+Entrepreneur from Oita who began with a takoyaki stall and later ran restaurants. Now heads a staff training company and writes and lectures. [Source](https://toyokeizai.net/articles/-/575401), confirmed by search.
+
+Credibility 2, usefulness 3, originality 2. Domains: Conversation craft, Listening, Leadership communication.
+
+- **Expertise:** self taught
+- **Start with:** Book: 人は話し方が9割 (Subarusha, 2019)
+- **Principles:** People who dislike speaking should first work on listening and on making others feel accepted.
+- **Books:** 人は話し方が9割; 在り方 自分の軸を持って生きるということ
+- **Language and region:** Japanese, Japan
+- **Possible bias:** The nine-tenths in the title is a slogan, not a measurement. Sells training and lectures.
+- **Use here:** Compare a bestseller's claims with research on listening
+
+## Najwa Shihab
+
+Indonesian journalist and talk show host with a law degree. Presented Mata Najwa from 2009 and co-founded the media company Narasi in 2017. [Source](https://www.fortuneidn.com/news/profil-najwa-shihab-d7w01-00-fykp7-wntsh6), confirmed by search.
+
+Credibility 3, usefulness 4, originality 3. Domains: Questions and curiosity, High-stakes and difficult conversations, Rhetoric.
+
+- **Expertise:** journalism
+- **Start with:** Programme: Mata Najwa
+- **Principles:** Prepared, specific follow-up questions stop powerful guests from slipping past the point.
+- **Language and region:** Indonesian, Indonesia
+- **Possible bias:** Accountability interviews are adversarial by design, so the style suits public life more than private talk.
+- **Use here:** Questions under pressure: follow-ups that hold
+
+## Nakahara Jun (中原淳)
+
+Professor at Rikkyo University's College of Business since 2018, working on workplace learning and organisation development. Holds a doctorate in human sciences. [Source](https://diamond.jp/ud/authors/58abbd727765611bd0db0400), confirmed by search.
+
+Credibility 4, usefulness 4, originality 3. Domains: Leadership communication, Workplace and career communication, High-stakes and difficult conversations.
+
+- **Expertise:** academic research
+- **Start with:** Book: フィードバック入門 (PHP Business Shinsho)
+- **Principles:** Feedback means giving hard facts and then helping the person rebuild. Discussion is a skill that must be taught.
+- **Books:** フィードバック入門; 話し合いの作法; 職場学習論; 経営学習論
+- **Language and region:** Japanese, Japan
+- **Possible bias:** Popular books simplify the research. Most cases are Japanese companies.
+- **Use here:** Feedback and group discussion modules
+
 ## Nancy Duarte
 
 Presentation designer and founder of the firm Duarte. Analyzed famous speeches to find a common shape. [Source](https://www.duarte.com/resources/books/resonate/), confirmed by search.
@@ -1090,6 +1545,20 @@ Credibility 2, usefulness 5, originality 4. Domains: Public speaking and stage, 
 - **Language and region:** English, United States
 - **Possible bias:** Agency sells design and training. The pattern was drawn from hand-picked famous speeches, with no comparison to failed ones.
 - **Use here:** Speech mapping exercise in the stage module
+
+## Nanjala Nyabola
+
+Kenyan writer and political analyst based in Nairobi. Studied at Oxford as a Rhodes Scholar and at Harvard Law School. [Source](https://blogs.lse.ac.uk/lsereviewofbooks/2018/12/07/book-review-digital-democracy-analogue-politics-how-the-internet-era-is-transforming-kenya-by-nanjala-nyabola), confirmed by search.
+
+Credibility 4, usefulness 3, originality 4. Domains: Digital and AI-mediated communication, Social intelligence and groups.
+
+- **Expertise:** journalism
+- **Start with:** Book: Digital Democracy, Analogue Politics (2018)
+- **Principles:** Digital spaces let marginal groups gather and speak, but offline power still shapes who is heard.
+- **Books:** Digital Democracy, Analogue Politics
+- **Language and region:** English, Kenya
+- **Possible bias:** Focus is politics rather than everyday conversation. The case is mainly Kenya around the 2017 election.
+- **Use here:** Online groups and public talk
 
 ## Nicholas Epley
 
@@ -1121,6 +1590,32 @@ Credibility 5, usefulness 4, originality 5. Domains: Language, Foundations, Cros
 - **Possible bias:** Universal claims rest on a sample of 12 languages. Little direct how-to advice.
 - **Use here:** Foundations unit on repair and turn-taking
 
+## Nicole Krämer
+
+Professor of social psychology, media and communication at the University of Duisburg-Essen since 2007. Studied psychology in Cologne. [Source](https://www.uni-due.de/sozialpsychologie/kraemer.shtml), confirmed by search.
+
+Credibility 5, usefulness 3, originality 4. Domains: Digital and AI-mediated communication, Nonverbal communication.
+
+- **Expertise:** academic research
+- **Start with:** Research group page at the University of Duisburg-Essen
+- **Principles:** People bring ordinary social habits to chat partners and machines, so trust in AI should be studied as a social process.
+- **Language and region:** German and English, Germany
+- **Possible bias:** Much of this field uses lab tasks and student samples, which may not match daily use.
+- **Use here:** AI-mediated communication: trust in machines
+
+## Oh Eun-young (오은영)
+
+Psychiatrist with a further specialty in child and adolescent psychiatry. Trained at Yonsei University. Known for the television show My Golden Kids. [Source](https://www.vogue.co.kr/2022/04/20/%EC%98%A4%EC%9D%80%EC%98%81%EC%9D%B4-%EB%AF%BF%EB%8A%94-%EA%B2%83), confirmed by search.
+
+Credibility 4, usefulness 4, originality 3. Domains: Family communication, Emotional intelligence and support.
+
+- **Expertise:** clinical practice
+- **Start with:** Television show: 금쪽같은 내 새끼
+- **Principles:** Read the need behind a child's behaviour, then respond with clear words and firm limits.
+- **Language and region:** Korean, South Korea
+- **Possible bias:** Edited television shows dramatic cases and quick change. Child privacy is a fair concern with this format.
+- **Use here:** Family communication: watch, name the need, rephrase
+
 ## Olivia Fox Cabane
 
 French and American author and speaker, former director of innovative leadership at the Stanford-linked accelerator StartX. [Source](https://en.wikipedia.org/wiki/The_Charisma_Myth), confirmed by search.
@@ -1149,6 +1644,33 @@ Credibility 2, usefulness 3, originality 1. Domains: Public speaking and stage, 
 - **Language and region:** Indonesian, Indonesia
 - **Possible bias:** Linked to paid training. Mostly repeats international public speaking advice.
 - **Use here:** Indonesian-language option for beginners
+
+## Oscar Brenifier
+
+Philosopher with a doctorate from Paris IV. Co-founded the Institut de Pratiques Philosophiques, which runs workshops in schools, prisons and care homes. [Source](https://www.eyrolles.com/Accueil/Auteur/oscar-brenifier-84461/), confirmed by search.
+
+Credibility 3, usefulness 4, originality 4. Domains: Questions and curiosity, Rhetoric, Family communication.
+
+- **Expertise:** professional practice
+- **Start with:** Interview on philosophy with children, Ricochet: https://ricochet-jeunes.org/index.php/node/421555
+- **Principles:** A good question makes the speaker commit to a claim and then examine it.
+- **Books:** La consultation philosophique
+- **Language and region:** French and English, France
+- **Possible bias:** Practice-based, with little outcome testing. The blunt style does not suit people in distress.
+- **Use here:** Advanced questioning, with consent and care
+
+## Pandji Pragiwaksono
+
+Indonesian comedian, broadcaster and writer. Co-founded the Stand Up Indo community in 2011 and hosted and judged a national stand-up contest. [Source](https://tirto.id/profil-pandji-pragiwaksono-karier-dari-penyiar-hingga-mens-rea-ho1S), confirmed by search.
+
+Credibility 2, usefulness 3, originality 3. Domains: Humour, Rhetoric, Friendship and community.
+
+- **Expertise:** performance
+- **Start with:** Recorded stand-up specials
+- **Principles:** Comedy can carry serious public topics if the audience is brought along step by step.
+- **Language and region:** Indonesian, Indonesia
+- **Possible bias:** Performer's viewpoint. Political material is partisan by nature and may offend.
+- **Use here:** Humour with a point; building an open-mic community
 
 ## Patricia Ryan Madson
 
@@ -1194,6 +1716,87 @@ Credibility 4, usefulness 4, originality 4. Domains: Cross-cultural and multilin
 - **Possible bias:** Aimed at scholars. Offers less on what trainers should do instead.
 - **Use here:** Required companion to any culture-scale lesson
 
+## Payal Arora
+
+Digital anthropologist and Professor of Inclusive AI Cultures at Utrecht University. Does fieldwork with low-income users in several countries. [Source](https://www.uu.nl/medewerkers/PArora), confirmed by search.
+
+Credibility 4, usefulness 3, originality 4. Domains: Digital and AI-mediated communication, Cross-cultural and multilingual communication.
+
+- **Expertise:** academic research
+- **Start with:** Book: The Next Billion Users
+- **Principles:** New internet users in the Global South go online for leisure, romance and friendship as much as for practical needs.
+- **Books:** The Next Billion Users; From Pessimism to Promise
+- **Language and region:** English; Netherlands, with fieldwork in India, Brazil and elsewhere
+- **Possible bias:** Argues a clear, optimistic case. Fieldwork examples do not measure how common a behaviour is.
+- **Use here:** Digital communication outside rich countries
+
+## Priya Parker
+
+Facilitator trained in conflict resolution who has worked on race relations on campuses and on peace processes. Hosted the New York Times podcast Together Apart. [Source](https://www.penguinrandomhouse.com/authors/2069185/priya-parker/), confirmed by search.
+
+Credibility 3, usefulness 5, originality 4. Domains: Social intelligence and groups, Leadership communication, Friendship and community.
+
+- **Expertise:** professional practice
+- **Start with:** Book: The Art of Gathering
+- **Principles:** Decide why a group is meeting before planning anything else, then host with clear and generous rules.
+- **Books:** The Art of Gathering
+- **Language and region:** English, United States
+- **Possible bias:** Practitioner advice with chosen success stories. Works as a paid speaker and adviser.
+- **Use here:** Group hosting: purpose first
+
+## Rachael Jack
+
+Professor of computational social cognition at the University of Glasgow. Studies how facial expressions are made and read across cultures. [Source](https://gla.ac.uk/schools/psychologyneuroscience/staff/rachaeljack), confirmed by search.
+
+Credibility 5, usefulness 3, originality 5. Domains: Nonverbal communication, Cross-cultural and multilingual communication, Social cognition and perception.
+
+- **Expertise:** academic research
+- **Start with:** University of Glasgow profile and publication list
+- **Principles:** Facial expressions are not read the same way everywhere. A smaller set of basic patterns may be shared.
+- **Language and region:** English, United Kingdom; comparisons with East Asian participants
+- **Possible bias:** Some studies used small samples and artificial faces, so daily reading may differ.
+- **Use here:** Cross-cultural face reading
+
+## Raditya Dika
+
+Indonesian writer, comedian and film director who moved from a blog to bestselling books and then stand-up. Co-founder of the Stand Up Indo community. [Source](https://www.idntimes.com/hype/entertainment/rizqi-akbar-1/11-komika-sukses-di-indonesia-siapa-favoritmu-c1c2), confirmed by search.
+
+Credibility 2, usefulness 3, originality 3. Domains: Humour, Storytelling, Topics and being interesting.
+
+- **Expertise:** performance
+- **Start with:** Recorded stand-up sets
+- **Principles:** Everyday embarrassment is good material when told honestly and at your own expense.
+- **Language and region:** Indonesian, Indonesia
+- **Possible bias:** Entertainment, not instruction. Relationship jokes can lean on stereotypes.
+- **Use here:** Self-directed humour and small stories
+
+## Raquel Recuero
+
+Professor at the Federal University of Pelotas, where Recuero coordinates a lab on media, discourse and social network analysis. Also linked to the graduate program in communication at UFRGS. [Source](https://revistas.usp.br/comueduc/es/article/download/242660/220800/807917), confirmed by search.
+
+Credibility 4, usefulness 4, originality 4. Domains: Digital and AI-mediated communication, Conversation craft, Social intelligence and groups.
+
+- **Expertise:** academic research
+- **Start with:** Book: A Conversação em Rede (2012)
+- **Principles:** Online talk extends spoken conversation, with its own marks, audiences and effects.
+- **Books:** A Conversação em Rede; Redes Sociais na Internet; Introdução à análise de redes sociais; A rede da desinformação
+- **Language and region:** Portuguese, Brazil
+- **Possible bias:** Early examples come from platforms that have since changed or closed.
+- **Use here:** Digital conversation: how online threads differ from talk
+
+## Ravish Kumar (रवीश कुमार)
+
+Indian journalist and author, formerly senior executive editor and anchor at NDTV India. Received the 2019 Ramon Magsaysay Award. [Source](https://yourstory.com/hindi/journalist-ravish-kumar-ramon-magsaysay-award-2019), confirmed by search.
+
+Credibility 4, usefulness 3, originality 3. Domains: Questions and curiosity, Rhetoric, Digital and AI-mediated communication.
+
+- **Expertise:** journalism
+- **Start with:** Archive episodes of Prime Time and Ravish Ki Report
+- **Principles:** Calm, fact-based speech and time for ordinary people's voices can counter shouting on television.
+- **Language and region:** Hindi, India
+- **Possible bias:** Openly critical of much Indian television news and seen as politically positioned.
+- **Use here:** Calm public speech in a heated setting
+
 ## Reinaldo Polito
 
 Brazilian teacher and author of many books on oratory. [Source](https://www.estantevirtual.com.br/busca/reinaldo-polito), confirmed by search.
@@ -1237,6 +1840,35 @@ Credibility 4, usefulness 5, originality 5. Domains: Persuasion and ethical infl
 - **Possible bias:** Runs a consulting and training business. Effects vary by setting, and Pre-Suasion leans on priming, an area with known replication trouble.
 - **Use here:** Core text for ethical influence and for spotting manipulation. Note that a German team directly replicated the 1975 door-in-the-face result.
 
+## Robin Dunbar
+
+British anthropologist and evolutionary psychologist who proposed a limit of about 150 on stable human relationships in the 1990s. [Source](https://theconversation.com/dunbars-number-why-my-theory-that-humans-can-only-maintain-150-friendships-has-withstood-30-years-of-scrutiny-160676), confirmed by search.
+
+Credibility 4, usefulness 3, originality 5. Domains: Social intelligence and groups, Friendship and community.
+
+- **Expertise:** academic research
+- **Start with:** Article in The Conversation defending the 150 estimate (2021)
+- **Principles:** Time and mental effort limit how many close ties a person can keep up.
+- **Language and region:** English, United Kingdom
+- **Possible bias:** Argues strongly for a single number whose uncertainty is wide.
+- **Criticism:** Patrik Lindenfors, Andreas Wartel and Johan Lind of Stockholm University argued in Biology Letters in 2021 that no precise limit can be derived with this method. Dunbar replied that their analysis contains a statistical error.
+- **Use here:** Critique case: how firm is Dunbar's number?
+
+## Rod Martin
+
+Clinical psychologist and emeritus professor at Western University in Canada. Led development of the Humor Styles Questionnaire, published in 2003. [Source](https://psychology.uwo.ca/people/faculty/profiles/martin.html), confirmed by search.
+
+Credibility 5, usefulness 4, originality 5. Domains: Humour, Emotional intelligence and support.
+
+- **Expertise:** academic research
+- **Start with:** Interview: Three Decades Investigating Humor and Laughter (free on PubMed Central)
+- **Principles:** How you use humour matters more than how much. Some uses build ties and some hurt you or others.
+- **Frameworks:** Humor Styles Questionnaire
+- **Books:** The Psychology of Humor: An Integrative Approach
+- **Language and region:** English, Canada
+- **Possible bias:** The styles come from self-report, and links with well-being are mostly correlational.
+- **Use here:** Humour module: four styles
+
 ## Roger Fisher
 
 Harvard law professor and lead author of Getting to Yes, a widely used negotiation book. Deceased (2012). [Source](https://www.pon.harvard.edu/wp-content/uploads/images/posts/13_NJ_WhatRogerGotRight.pdf), confirmed by search.
@@ -1250,7 +1882,7 @@ Credibility 3, usefulness 5, originality 5. Domains: Negotiation, High-stakes an
 - **Books:** Getting to Yes
 - **Language and region:** English, United States
 - **Possible bias:** Prescriptive theory from a legal and diplomatic setting. Harvard's program and related firms sell training built on it.
-- **Criticism:** James J. White's 1984 review is the best-known critique. A 2022 review questioned its universality across cultures.
+- **Criticism:** In a 1984 Journal of Legal Education review, James J. White judged Getting to Yes often naive and at times self-righteous, but also often helpful. Source: https://repository.law.umich.edu/reviews/82
 - **Use here:** Core negotiation reading, then contrast with Voss and Lederach
 
 ## Roger Love
@@ -1268,6 +1900,48 @@ Credibility 2, usefulness 3, originality 2. Domains: Voice, Public speaking and 
 - **Possible bias:** Sales pages lean on celebrity names and awards that were not independently checked. Upsells to paid trainings.
 - **Use here:** Optional drills for melody and range
 
+## Ronni Abergel
+
+Danish journalist and activist, founder and chief executive of the Human Library. The first event was held at Roskilde Festival in 2000. [Source](https://festivalofauthors.ca/book-author/ronni-abergel/), confirmed by search.
+
+Credibility 3, usefulness 5, originality 5. Domains: Friendship and community, Cross-cultural and multilingual communication, Questions and curiosity.
+
+- **Expertise:** professional practice
+- **Start with:** Euronews report on the Copenhagen Human Library: https://www.euronews.com/2021/10/13/at-denmark-s-human-library-you-can-read-people-like-a-book-and-unjudge-them
+- **Principles:** A safe, time-limited talk with a volunteer from a stereotyped group lets people ask what they would not ask elsewhere.
+- **Frameworks:** Human Library
+- **Language and region:** Danish and English, Denmark
+- **Possible bias:** Claims about lower prejudice come largely from the organisation. Volunteers carry an emotional load.
+- **Use here:** Community project: host a small human library
+
+## Saito Takashi (齋藤孝)
+
+Professor in the School of Arts and Letters at Meiji University. Works on education, the body and communication, and oversees the NHK children's language show Nihongo de Asobo. [Source](https://www.sbbit.jp/author/419), confirmed by search.
+
+Credibility 3, usefulness 4, originality 3. Domains: Conversation craft, Topics and being interesting, Questions and curiosity.
+
+- **Expertise:** professional practice
+- **Start with:** Book: 雑談力が上がる話し方 (Diamond)
+- **Principles:** Small talk is a teachable habit. The point is a warm link between people, not information.
+- **Books:** 雑談力が上がる話し方; 質問力; 声に出して読みたい日本語
+- **Language and region:** Japanese, Japan
+- **Possible bias:** Extremely prolific, so books overlap. The small talk advice rests on teaching experience, not trials.
+- **Use here:** Small talk module, Japanese perspective
+
+## Salama Jabir
+
+Tanzanian television presenter and Bongo Star Search judge. Co-created and hosts the celebrity interview show and podcast Salama Na. [Source](https://legacy.ippmedia.com/en/node/98233), confirmed by search.
+
+Credibility 2, usefulness 3, originality 3. Domains: Questions and curiosity, Topics and being interesting, Storytelling.
+
+- **Expertise:** journalism
+- **Start with:** Podcast: Salama Na
+- **Principles:** Long, relaxed interviews let public figures tell the story of how they got here.
+- **Podcast:** Salama Na
+- **Language and region:** Swahili, Tanzania
+- **Possible bias:** Celebrity interviews with friendly guests. Not designed as teaching.
+- **Use here:** Swahili listening task: tracing a life story through questions
+
 ## Sam Leith
 
 British journalist and former literary editor of the Daily Telegraph who writes on rhetoric for general readers. [Source](https://profilebooks.com/work/you-talkin-to-me/), confirmed by search.
@@ -1282,6 +1956,33 @@ Credibility 3, usefulness 4, originality 3. Domains: Rhetoric, Public speaking a
 - **Language and region:** English, United Kingdom
 - **Possible bias:** Reader's guide rather than training. Western canon focus.
 - **Use here:** Rhetoric primer
+
+## Samy Molcho
+
+Mime artist and director born in Tel Aviv in 1936. Emeritus professor at the Max Reinhardt Seminar in Vienna. Has taught body language seminars since 1980. [Source](https://www.planet-wissen.de/gesellschaft/kommunikation/koerpersprache/pwiesamymolchovompantomimenzumlehrer100.html), confirmed by search.
+
+Credibility 2, usefulness 3, originality 3. Domains: Nonverbal communication, Public speaking and stage.
+
+- **Expertise:** performance
+- **Start with:** Book: Körpersprache (Goldmann)
+- **Principles:** Notice your own posture, distance and tension first, then watch how others respond.
+- **Books:** Körpersprache; Körpersprache der Kinder; Körpersprache des Erfolgs; Alles über Körpersprache
+- **Language and region:** German, Austria
+- **Possible bias:** Reads fixed meanings into gestures from stage experience. Research does not support decoding people this way.
+- **Use here:** Movement awareness, not mind reading
+
+## Sandeep Maheshwari (संदीप माहेश्वरी)
+
+Entrepreneur who founded the stock photo company ImagesBazaar. Became known for free Hindi talks and question sessions on YouTube. [Source](https://startuptalky.com/sandeep-maheshwari-youtuber-success-story/), confirmed by search.
+
+Credibility 2, usefulness 3, originality 2. Domains: Topics and being interesting, Public speaking and stage.
+
+- **Expertise:** self taught
+- **Start with:** Free YouTube question-and-answer sessions
+- **Principles:** Speak simply, use your own failures and act instead of waiting for confidence.
+- **Language and region:** Hindi, India
+- **Possible bias:** Motivational advice from personal experience. Profiles are mostly fan-style pages, and claims are untested.
+- **Use here:** Contrast motivation talk with skill practice
 
 ## Sheila Heen
 
@@ -1326,8 +2027,35 @@ Credibility 1, usefulness 3, originality 3. Domains: Leadership communication, P
 - **Books:** Start With Why
 - **Language and region:** English, United States and United Kingdom
 - **Possible bias:** Large speaking and training business. Success stories are chosen to fit.
-- **Criticism:** Commentators object that the brain explanation relies on an outdated layered-brain model. Neuroscience does not divide why and what that way.
+- **Criticism:** Writer Nick Asbury argues that the brain explanation in Start With Why rests on the three-layer brain model, which had lost scientific support before the book appeared. Source: https://nickasbury.substack.com/p/the-story-of-why
 - **Use here:** Critique case: persuasive delivery with weak evidence
+
+## Sophia Jowett
+
+Professor of psychology at Loughborough University. Developed the 3+1Cs model of the coach-athlete relationship and a questionnaire to measure it. [Source](https://www.lboro.ac.uk/media-centre/experts/sophia-jowett), confirmed by search.
+
+Credibility 4, usefulness 4, originality 4. Domains: Leadership communication, Self-disclosure.
+
+- **Expertise:** academic research
+- **Start with:** Loughborough research spotlight on the coach-athlete relationship: https://lboro.ac.uk/research/spotlights/coach-athlete
+- **Principles:** Good coaching rests on closeness, commitment and working together, plus an accurate view of how the other person sees it.
+- **Frameworks:** 3+1Cs; COMPASS
+- **Language and region:** English, United Kingdom
+- **Possible bias:** Mostly self-report surveys, so cause is unclear. The author also built the main measures.
+- **Use here:** Leadership: coaching relationships
+
+## Sophie Scott
+
+Neuroscientist at University College London who studies the voice and laughter. Performs stand-up comedy and gave the 2017 Royal Institution Christmas Lectures. [Source](https://www.ucl.ac.uk/impact/case-studies/2022/apr/uncovering-neurobiology-laughter), confirmed by search.
+
+Credibility 5, usefulness 4, originality 4. Domains: Humour, Voice, Self-disclosure.
+
+- **Expertise:** academic research
+- **Start with:** British Academy talk: Why laughter matters
+- **Principles:** Laughter is mostly social. We use it to show liking and agreement more than to respond to jokes.
+- **Language and region:** English, United Kingdom
+- **Possible bias:** Popular talks compress the science. Brain imaging findings say little about how to use humour.
+- **Use here:** Humour module: laughter as a social signal
 
 ## Stéphane de Freitas
 
@@ -1357,8 +2085,22 @@ Credibility 3, usefulness 4, originality 4. Domains: Learning, Social intelligen
 - **Books:** Quiet; Bittersweet
 - **Language and region:** English, United States
 - **Possible bias:** Built a company and speaking career on the introvert identity. Blends introversion with shyness and sensitivity at times.
-- **Criticism:** A Psychology Today writer argued that the chapter on Asian Americans typecasts an ethnic group and skips cultural context.
+- **Criticism:** On a Psychology Today blog, Ravi Chandra argues that the chapter on Asian Americans plays on stereotypes and passes over cultural context and racism. Chandra also calls the book worthwhile overall. Source: https://psychologytoday.com/ie/blog/the-pacific-heart/201406/susan-cain-s-quiet-is-asian-american-silence-golden
 - **Use here:** Personality and participation discussion in D28
+
+## Tania Almeida
+
+Brazilian mediator, trainer and researcher. Founded MEDIARE in Rio de Janeiro in 1997 and serves as a senior judicial mediator in the state court. [Source](https://imimediation.org/member/tania-almeida/), confirmed by search.
+
+Credibility 3, usefulness 4, originality 3. Domains: Negotiation, Family communication, High-stakes and difficult conversations.
+
+- **Expertise:** professional practice
+- **Start with:** Book: Caixa de Ferramentas em Mediação (Dash, 2014)
+- **Principles:** Mediation is a set of small tools, each chosen for what the talk needs at that moment.
+- **Books:** Caixa de Ferramentas em Mediação
+- **Language and region:** Portuguese, Brazil
+- **Possible bias:** Runs the institute that trains mediators in this approach.
+- **Use here:** Mediation tools: summary, reframing and caucus
 
 ## Tanya Stivers
 
@@ -1374,6 +2116,20 @@ Credibility 5, usefulness 3, originality 5. Domains: Language, Questions and cur
 - **Language and region:** English, United States
 - **Possible bias:** Focus on English yes or no questions limits direct transfer.
 - **Use here:** Advanced lesson on answering well, a neglected partner to asking
+
+## Teresa Baró
+
+Spanish consultant in professional communication, born in 1962. Directs the firm Verbalnoverbal and had a regular nonverbal communication slot on Spanish public television. [Source](https://bookfilmrights.planetadelibros.com/book/the-big-guide-of-non-verbal-language/69133), confirmed by search.
+
+Credibility 2, usefulness 4, originality 2. Domains: Nonverbal communication, First impressions, Public speaking and stage.
+
+- **Expertise:** professional practice
+- **Start with:** Book: La gran guía del lenguaje no verbal (Paidós)
+- **Principles:** Match posture, voice and distance to your aim and setting.
+- **Books:** La gran guía del lenguaje no verbal; Manual de la comunicación personal de éxito; Inteligencia no verbal; Imparables
+- **Language and region:** Spanish, Spain
+- **Possible bias:** Consultancy sells the same skills. Fixed readings of gestures need checking against research.
+- **Use here:** Spanish-language nonverbal practice, with caveats
 
 ## Terry Gross
 
@@ -1435,8 +2191,36 @@ Credibility 2, usefulness 3, originality 3. Domains: Emotional intelligence and 
 - **Books:** The School of Life: An Emotional Education
 - **Language and region:** English, United Kingdom
 - **Possible bias:** Sells classes, cards, therapy and books. Leans on psychoanalytic ideas stated as fact, often without sources.
-- **Criticism:** A 2019 review in Erraticus describes the outlook as pessimism set against romanticism.
+- **Criticism:** In a 2013 Los Angeles Review of Books essay, Lisa Levy criticised the School of Life book series as jargon-heavy self-help. Source: https://lareviewofbooks.org/article/how-to-think-more-but-not-better-alain-de-bottons-school-of-life/
 - **Use here:** Conversation prompts and discussion starters, not evidence
+
+## Theodore Zeldin
+
+British historian and associate fellow of Green Templeton College, Oxford. Formed the Oxford Muse Foundation in 2001, which holds conversation meals between strangers. [Source](https://conversational-leadership.net/theodore-zeldins-conversation-dinners/), confirmed by search.
+
+Credibility 3, usefulness 5, originality 5. Domains: Topics and being interesting, Questions and curiosity, Friendship and community.
+
+- **Expertise:** professional practice
+- **Start with:** Account of the conversation dinners and their menu of questions
+- **Principles:** Give strangers a menu of large questions and time in pairs, and small talk becomes unnecessary.
+- **Frameworks:** Menu of conversation
+- **Books:** The Hidden Pleasures of Life
+- **Language and region:** English, United Kingdom
+- **Possible bias:** No outcome studies were found. People who attend are already willing to talk.
+- **Use here:** Topics module: build a conversation menu
+
+## Thomas d'Ansembourg
+
+Belgian psychotherapist and former Brussels lawyer. Trained with Marshall Rosenberg and became a certified nonviolent communication trainer in 1995. [Source](https://www.cnvc.org/trainers/thomas-dansembourg), confirmed by search.
+
+Credibility 3, usefulness 3, originality 2. Domains: Emotional intelligence and support, Self-disclosure, Negotiation.
+
+- **Expertise:** clinical practice
+- **Start with:** Trainer profile at the Center for Nonviolent Communication
+- **Principles:** Many conflicts are misunderstandings. A wider vocabulary for feelings helps people be honest without attack.
+- **Language and region:** French, Belgium
+- **Possible bias:** Teaches one method and earns from training in it. The evidence for that method is small.
+- **Use here:** French-language route into nonviolent communication
 
 ## Vanessa Van Edwards
 
@@ -1451,8 +2235,21 @@ Credibility 2, usefulness 3, originality 2. Domains: First impressions, Nonverba
 - **Books:** Captivate; Cues
 - **Language and region:** English, United States
 - **Possible bias:** Commercial training business. In-house experiments are presented as research but are not the same as peer-reviewed studies. The site gives precise accuracy figures without a clear source beside them.
-- **Criticism:** A 2017 post and reader discussion on Andrew Gelman's statistics blog questioned whether the company's work should be called research, because its methods were thinly described.
 - **Use here:** Critique exercise: trace a popular cue claim back to its evidence
+
+## Vera F. Birkenbihl
+
+German trainer and nonfiction author (1946 to 2011). Studied psychology and journalism and led an institute for brain-friendly working. [Source](https://www.blinkist.com/de/content/authors/vera-f-birkenbihl-de), confirmed by search.
+
+Credibility 2, usefulness 4, originality 3. Domains: Questions and curiosity, Conversation craft, Rhetoric.
+
+- **Expertise:** self taught
+- **Start with:** Book: Kommunikationstraining
+- **Principles:** Good questions and attention to the other person's situation can be drilled as games.
+- **Books:** Kommunikationstraining; Fragetechnik schnell trainiert; Stroh im Kopf?
+- **Language and region:** German, Germany
+- **Possible bias:** The brain-friendly label goes beyond the evidence offered. Later esoteric interests also call for caution.
+- **Use here:** Question games, with claims checked first
 
 ## Vincent Denault
 
@@ -1511,6 +2308,19 @@ Credibility 4, usefulness 5, originality 4. Domains: High-stakes and difficult c
 - **Possible bias:** Sells training to health systems. Measured gains are stronger for observed skills than for patient outcomes.
 - **Use here:** Best available model for simulation-based practice design
 
+## Walter Kohan
+
+Argentine-born philosopher and professor of philosophy of education at the State University of Rio de Janeiro. Coordinates its centre on philosophies and childhoods. [Source](https://www.e-publicacoes.uerj.br/revistateias/article/view/82133), confirmed by search.
+
+Credibility 4, usefulness 3, originality 4. Domains: Questions and curiosity, Family communication, Rhetoric.
+
+- **Expertise:** academic research
+- **Start with:** Article: Filosofia para crianças ou filosofia com crianças? (Revista Teias)
+- **Principles:** Think with children, not for them. Follow the questions they find important.
+- **Language and region:** Portuguese and Spanish, Brazil
+- **Possible bias:** Philosophical and qualitative work. Gains for children are argued more than measured.
+- **Use here:** Questions with children
+
 ## William Ury
 
 Negotiation author and co-founder of Harvard's negotiation program who has worked as a mediator. [Source](https://www.penguinrandomhouse.com/books/324551/getting-to-yes-by-roger-fisher-and-william-ury/9781101539545/), confirmed by search.
@@ -1524,5 +2334,57 @@ Credibility 3, usefulness 5, originality 4. Domains: Negotiation, High-stakes an
 - **Books:** Getting to Yes; Getting Past No; Possible
 - **Language and region:** English, United States
 - **Possible bias:** Success stories from high-level mediation are self-reported and hard to check.
-- **Criticism:** A 2022 review by Schoen found no research support for the claim that the Getting to Yes method is universal. It fits individualist settings better.
+- **Criticism:** Raphael Schoen's review of cross-cultural negotiation studies concludes that the advice in Getting to Yes is not universal and reflects a Western view. It fits individualist settings better. Source: https://emerald.com/insight/content/doi/10.1108/IJCMA-12-2020-0216/full/html
 - **Use here:** Core negotiation reading with cross-cultural caveat
+
+## Willibald Ruch
+
+Psychologist at the University of Zurich who studies humour and personality. Led international work on gelotophobia, the fear of being laughed at. [Source](https://doc.rero.ch/record/295334/files/humor-2013-0046.pdf), confirmed by search.
+
+Credibility 5, usefulness 3, originality 4. Domains: Humour, Learning.
+
+- **Expertise:** academic research
+- **Start with:** Review: The state of the art in gelotophobia research (Humor, 2014)
+- **Principles:** People differ in how they take laughter. For some, friendly laughter feels like ridicule.
+- **Language and region:** German and English, Switzerland
+- **Possible bias:** Relies heavily on questionnaires. Cultural comparisons can be affected by translation and answer style.
+- **Use here:** Humour safety: when a joke lands as threat
+
+## Yasser Al-Hazimi (ياسر الحزيمي)
+
+Saudi trainer in relationships and communication skills. A guest episode on the Fnjan podcast about successful relationships passed 100 million YouTube views, according to its producer Thmanyah. [Source](https://podnews.net/press-release/fnjan-most-watched), confirmed by search.
+
+Credibility 2, usefulness 4, originality 3. Domains: Self-disclosure, Conversation craft, Dating and romantic relationships.
+
+- **Expertise:** professional practice
+- **Start with:** Podcast episode: كيف تنجح العلاقات, Fnjan
+- **Principles:** Relationships rest on balance, self-respect and faith. Self-love differs from vanity.
+- **Language and region:** Arabic, Saudi Arabia
+- **Possible bias:** High views show reach, not accuracy. Advice blends religion, experience and general claims without studies.
+- **Use here:** Discussion piece on relationship norms in Arabic-speaking settings
+
+## Yoo Jae-suk (유재석)
+
+South Korean comedian and television host. Fronts the interview show You Quiz on the Block, which talks with ordinary people as well as celebrities. [Source](https://news.tf.co.kr/read/ogmeta/2143889.htm), confirmed by search.
+
+Credibility 2, usefulness 4, originality 3. Domains: Questions and curiosity, Listening, Humour.
+
+- **Expertise:** performance
+- **Start with:** Show: 유 퀴즈 온 더 블럭
+- **Principles:** Prepare well, react warmly and share the floor evenly so quieter guests can talk.
+- **Language and region:** Korean, South Korea
+- **Possible bias:** Praise comes from critics' columns, not studies. Edited entertainment hides failed moments.
+- **Use here:** Observation task: back-channels and fair turns in a group
+
+## Zakir Khan (ज़ाकिर ख़ान)
+
+Indian stand-up comedian from Indore who won a Comedy Central contest in 2012. Performs in Hindi and has filled large venues abroad. [Source](https://thefederal.com/category/entertainment/zakir-khan-madison-square-garden-hindi-stand-up-comedy-indore-delhi-open-mics-203129), confirmed by search.
+
+Credibility 2, usefulness 4, originality 4. Domains: Humour, Storytelling, Topics and being interesting.
+
+- **Expertise:** performance
+- **Start with:** Special: Haq Se Single (Amazon Prime Video)
+- **Principles:** Specific small-town detail and admitted failure make a story feel shared.
+- **Language and region:** Hindi, India
+- **Possible bias:** Entertainment, not instruction. The persona centres on men's view of romance.
+- **Use here:** Hindi storytelling and humour example

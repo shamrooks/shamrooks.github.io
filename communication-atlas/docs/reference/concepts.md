@@ -2,7 +2,7 @@
 
 _Generated from `data/` by `tools/render.py`. Edit the data, not this page._
 
-119 principles and techniques, each recorded once however many authors teach it. **35 have no confirmed study linked yet**; their ratings rest on general knowledge and may change.
+166 principles and techniques, each recorded once however many authors teach it. **1 have no confirmed study linked yet**; their ratings rest on general knowledge and may change.
 
 ## Foundations: how communication works
 
@@ -10,7 +10,7 @@ _Generated from `data/` by `tools/render.py`. Edit the data, not this page._
 
 What both people know, and know that they both know.
 
-**Evidence: strong.** Decades of lab studies of paired tasks show people build and rely on shared reference. Less is known about deliberate training. Depends on context: medium. Record **not confirmed**.
+**Evidence: strong.** Decades of lab studies of paired tasks show people build and rely on shared reference. Less is known about deliberate training. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** grounding; shared context; mutual knowledge
 - **Why it may work:** Talk is compressed. Speakers leave out what they think is shared, so wrong guesses about shared knowledge become misunderstandings.
@@ -21,7 +21,73 @@ What both people know, and know that they both know.
 - **Example:** "Before I get into the budget: have you seen the March numbers, or shall I start there?"
 - **Counterexample:** "As you know..." followed by something they did not know.
 - **Practice:** Explain a route or recipe by voice only. Your partner draws or does it. Find where the picture split.
+- **Studies:** supports: [Susan E. Brennan 1996](https://www.cs.columbia.edu/~julia/papers/brennan96.pdf); qualifies: [Boaz Keysar 2000](https://www.coli.uni-saarland.de/~masta/WS13/Keysar_etal_00.pdf); qualifies: [Kenneth Savitsky 2011](https://faculty.wharton.upenn.edu/wp-content/uploads/2015/02/2.-Savitsky-Comm-Bias.pdf)
 - **Related:** prerequisite of *Repair in conversation*; prerequisite of *Explaining at the listener's level*
+
+### Illusion of being understood
+
+Believing the other person got your meaning when they did not.
+
+**Evidence: moderate.** Lab studies show it for ambiguous sentences and even between people with no shared language. Everyday size is less certain. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** overestimating your clarity
+- **Why it may work:** You know what you meant, so your words sound clearer to you than to them.
+- **Use when:** Instructions, handovers, anything costly to get wrong.
+- **Avoid when:** Light chat, where checking every line is tiring.
+- **Common mistake:** Asking "Does that make sense?", which nearly always gets a yes.
+- **Example:** "I may have made that muddled. What will you do first?"
+- **Counterexample:** "Clear? Great." and hanging up.
+- **Practice:** After giving directions, ask the person to tell you the first step. Note what changed on the way.
+- **Studies:** supports: [Boaz Keysar 2002](https://pubmed.ncbi.nlm.nih.gov/12009039/); supports: [Becky Ka Ying Lau 2022](https://mdl.uchicago.edu/research/lau-2022-the-extreme-illusion-of-understanding)
+
+### The listener shapes the story
+
+How someone listens changes how well the speaker speaks.
+
+**Evidence: preliminary.** One well-known set of experiments shows it. Wider replication was not found. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** listeners as co-narrators
+- **Why it may work:** Specific reactions, such as a wince or "no!", tell the speaker what is landing.
+- **Use when:** Someone is telling you something that matters to them.
+- **Avoid when:** When reacting would take over their story.
+- **Common mistake:** Nodding evenly through the sad part and the funny part.
+- **Example:** A sharp breath at the moment the car starts to roll.
+- **Counterexample:** "Mm-hm. Mm-hm. Mm-hm."
+- **Practice:** Listen to a two-minute story and react only to specific moments. Ask the teller which reaction helped.
+- **Studies:** supports: [Janet B. Bavelas 2000](https://www.responsebasedpractice.com/wp-content/uploads/2020/04/Listeners-as-Co-Narrators.pdf)
+
+### Talkativeness myth
+
+The claim that women speak several times as many words as men.
+
+**Evidence: unsupported.** A large pooled study found about 1,000 more words a day for women on average, mainly in early and middle adulthood, and enormous differences between individuals. Depends on context: low. Record confirmed by search.
+
+- **Also called:** women talk far more than men
+- **Why it may work:** People remember cases that fit the stereotype.
+- **Use when:** Correcting the claim when it is used to dismiss someone.
+- **Avoid when:** The point at hand is one person who is talking over others. Deal with that.
+- **Common mistake:** Swapping one stereotype for another.
+- **Ethics:** Used to silence women in meetings.
+- **Example:** "Some people talk a lot. It tells you little about the next person you meet."
+- **Counterexample:** "You know how women are."
+- **Practice:** In your next meeting, tally who speaks and for how long before you form a view.
+- **Studies:** contradicts: [Colin A. Tidwell 2025](https://experts.arizona.edu/en/publications/are-women-really-not-more-talkative-than-men-a-registered-report-/)
+
+### Any good conversation counts
+
+One friendly, attentive exchange can lift the day, and the type matters little.
+
+**Evidence: preliminary.** One assigned-activity study found better well-being the same evening. Long-term effects were not shown. Depends on context: low. Record confirmed by search.
+
+- **Also called:** quality contact once a day
+- **Why it may work:** Contact meets a need to belong. Catching up, joking and listening can all do it.
+- **Use when:** A flat or lonely day.
+- **Avoid when:** When you need rest more than company.
+- **Common mistake:** Waiting for a deep talk and having none.
+- **Example:** Ringing a cousin to ask about the new dog.
+- **Counterexample:** Scrolling through friends' photos and calling it contact.
+- **Practice:** Each day for a week, have one conversation you give full attention to. Note your mood in the evening.
+- **Studies:** supports: [Hall 2023](https://news.ku.edu/news/article/2023/02/01/just-one-quality-conversation-friend-boosts-daily-well-being-0)
 
 ## Language, pragmatics and meaning
 
@@ -47,7 +113,7 @@ The small moves people use to fix trouble in speaking, hearing or understanding.
 
 Meaning a speaker conveys without stating it, which the listener works out from context.
 
-**Evidence: strong.** The general process is among the best studied in pragmatics. How much is implied, and how listeners take it, varies between communities. Depends on context: high. Record **not confirmed**.
+**Evidence: strong.** The general process is among the best studied in pragmatics. How much is implied, and how listeners take it, varies between communities. Depends on context: high. Record confirmed by search.
 
 - **Also called:** reading between the lines; what is meant versus what is said
 - **Why it may work:** Listeners assume talk is relevant and informative, so a remark that seems odd on its face sends them looking for another meaning.
@@ -58,6 +124,7 @@ Meaning a speaker conveys without stating it, which the listener works out from 
 - **Example:** "How was his presentation?" "The slides looked nice." You might ask: "And the argument?"
 - **Counterexample:** Hinting for weeks, then being hurt that nobody noticed.
 - **Practice:** Collect ten indirect remarks. For each write two possible meanings and one question that would settle it.
+- **Studies:** qualifies: [Chao Sun 2018](https://www.frontiersin.org/article/10.3389/fpsyg.2018.02092); supports: [Lewis Bott 2004](https://orca.cardiff.ac.uk/id/eprint/3267/)
 - **Related:** in tension with *Direct request*; prerequisite of *High and low context*
 
 ### Face and politeness
@@ -171,7 +238,7 @@ Deliberately imagining a situation from another person's position.
 
 Explaining what others do by their character and overlooking their situation.
 
-**Evidence: moderate.** The tendency is well known, but later reviews find the related actor and observer asymmetry smaller and less general than textbooks claim. It is not equally strong everywhere. Depends on context: medium. Record **not confirmed**.
+**Evidence: moderate.** The tendency is well known, but later reviews find the related actor and observer asymmetry smaller and less general than textbooks claim. It is not equally strong everywhere. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** correspondence bias; character over circumstances
 - **Why it may work:** The person is visible and the situation often is not.
@@ -182,6 +249,7 @@ Explaining what others do by their character and overlooking their situation.
 - **Example:** "He didn't answer. What would have to be true for that to be reasonable?"
 - **Counterexample:** "She's just rude."
 - **Practice:** For one irritating act a day, list three circumstances that could produce it.
+- **Studies:** contradicts: [Bertram F. Malle 2006](https://doi.org/10.1037/0033-2909.132.6.895); supports: [Richard A. Klein 2018](https://journals.sagepub.com/doi/10.1177/2515245918810225); qualifies: [Drew E. Walker 2022](https://www.mit.edu/~k2smith/publication/correspondence_bias)
 
 ## Listening
 
@@ -189,7 +257,7 @@ Explaining what others do by their character and overlooking their situation.
 
 Saying in your own words what you understood, then letting the speaker correct it.
 
-**Evidence: moderate.** High-quality listening is linked to better relationships and less defensive speakers. Evidence for paraphrasing on its own is weaker, and empty echoing irritates people. Depends on context: medium. Record confirmed by search.
+**Evidence: preliminary.** Tested alone in 2010, paraphrasing did not raise feeling understood or satisfaction. The 2014 gain came from a wider listening package. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** looping for understanding; reflective listening; active listening; mirroring back
 - **Why it may work:** It exposes errors early and shows effort. The correction matters more than the paraphrase.
@@ -200,7 +268,7 @@ Saying in your own words what you understood, then letting the speaker correct i
 - **Example:** "So the deadline isn't the issue. It's that nobody asked you. Have I got that right?"
 - **Counterexample:** "What I hear you saying is that you're angry," in a flat voice, for the fifth time.
 - **Practice:** Partner speaks for two minutes. You summarise in two sentences. Repeat until they say "yes, exactly."
-- **Studies:** supports: [Avraham N. Kluger 2024](https://link.springer.com/article/10.1007/s10869-023-09897-5); supports: [Guy Itzchakov 2024](https://pubmed.ncbi.nlm.nih.gov/37917499/)
+- **Studies:** supports: [Avraham N. Kluger 2024](https://link.springer.com/article/10.1007/s10869-023-09897-5); supports: [Guy Itzchakov 2024](https://pubmed.ncbi.nlm.nih.gov/37917499/); contradicts: [Harry Weger 2010](https://stars.library.ucf.edu/scopus2010/1477); supports: [Harry Weger Jr. 2014](https://reachfamilies.umn.edu/sites/default/files/prtw/2021-09/Weger_2014__2021091010606.pdf)
 - **Related:** prerequisite of *Motivational interviewing*; component of *High-quality listening*
 
 ### High-quality listening
@@ -235,7 +303,7 @@ Giving evidence of attention in what you say next, not only in how you look.
 - **Example:** "You said your brother taught you to weld. Is that who the workshop belonged to?"
 - **Counterexample:** "Wow, interesting. Anyway..."
 - **Practice:** In your next three conversations, make one remark that depends on something said ten minutes earlier.
-- **Studies:** supports: [Hanne K. Collins 2024](https://www.hks.harvard.edu/publications/conveying-and-detecting-listening-during-live-conversation)
+- **Studies:** supports: [Hanne K. Collins 2024](https://www.hks.harvard.edu/publications/conveying-and-detecting-listening-during-live-conversation); supports: [Grant Packard 2021](https://knowledge.wharton.upenn.edu/article/how-language-boosts-customer-satisfaction/)
 - **Related:** supports *Callback*; component of *High-quality listening*
 
 ## Conversation craft
@@ -244,7 +312,7 @@ Giving evidence of attention in what you say next, not only in how you look.
 
 Hearing the several subjects inside one answer and choosing one to follow.
 
-**Evidence: practitioner.** Matches how topics develop in recorded talk. Not tested as a stand-alone technique. Depends on context: low. Record **not confirmed**.
+**Evidence: practitioner.** Matches how topics develop in recorded talk. Not tested as a stand-alone technique. Depends on context: low. Record confirmed by search.
 
 - **Also called:** topic branching; conversational hooks; free information; association chains
 - **Why it may work:** Most answers carry more than they need to. Each extra detail is an invitation, and noticing it removes the fear of running out.
@@ -255,13 +323,14 @@ Hearing the several subjects inside one answer and choosing one to follow.
 - **Example:** "We moved from Porto when I was nine, for my mum's lab job." Threads: Porto, being nine, moving, the mother, labs.
 - **Counterexample:** "Oh nice. So what do you do?"
 - **Practice:** Write five threads for each of ten overheard or invented sentences. Aim for thirty seconds each.
+- **Studies:** supports: [Michael Yeomans 2019](https://pubmed.ncbi.nlm.nih.gov/31714109/); supports: [Alison Wood Brooks 2025](https://www.bps.org.uk/research-digest/improve-your-conversation-skills-ditch-boomerasking)
 - **Related:** prerequisite of *Bridging between topics*
 
 ### Callback
 
 Returning later to something said earlier, as a joke or as a sign of attention.
 
-**Evidence: practitioner.** Consistent with work on responsiveness and shared reality. Untested on its own. Depends on context: low. Record **not confirmed**.
+**Evidence: practitioner.** Consistent with work on responsiveness and shared reality. Untested on its own. Depends on context: low. Record confirmed by search.
 
 - **Also called:** conversational callback; callback humour; returning to an earlier detail
 - **Why it may work:** It proves memory and turns a detail into something the two of you share.
@@ -272,6 +341,7 @@ Returning later to something said earlier, as a joke or as a sign of attention.
 - **Example:** Leaving: "Good luck on Saturday. Try not to feed the neighbour's goat again."
 - **Counterexample:** Bringing up, in front of others, something told to you alone.
 - **Practice:** In your next three talks, note one detail early and return to it once at the end.
+- **Studies:** supports: [Maya Rossignac-Milon 2020](https://blogs.cuit.columbia.edu/mayarossignacmilon/files/2020/07/Rossignac-Milon.JPSP_.2020.pdf); supports: [Laura E. Kurtz 2015](https://pubmed.ncbi.nlm.nih.gov/26957946/)
 - **Related:** component of *Shared humour*
 
 ### Turn-taking
@@ -343,7 +413,7 @@ A question that could only be asked by someone who heard the last answer.
 - **Example:** "You left after three weeks? What happened in week two?"
 - **Counterexample:** "Cool. And do you have any siblings?"
 - **Practice:** Hold a five-minute talk using only follow-ups. When you run out, share something.
-- **Studies:** supports: [Karen Huang 2017](https://dash.harvard.edu/handle/1/35647952); supports: [Michael Yeomans 2019](https://pubmed.ncbi.nlm.nih.gov/31714109/); qualifies: [Avraham N. Kluger 2019](https://cris.huji.ac.il/en/publications/question-asking-as-a-dyadic-behavior/)
+- **Studies:** supports: [Karen Huang 2017](https://dash.harvard.edu/handle/1/35647952); supports: [Michael Yeomans 2019](https://pubmed.ncbi.nlm.nih.gov/31714109/); qualifies: [Avraham N. Kluger 2019](https://cris.huji.ac.il/en/publications/question-asking-as-a-dyadic-behavior/); qualifies: [Alison Wood Brooks 2025](https://www.bps.org.uk/research-digest/improve-your-conversation-skills-ditch-boomerasking)
 - **Related:** prerequisite of *Question ladder*; prerequisite of *Threading*
 
 ### Question ladder
@@ -420,7 +490,7 @@ Asking for remaining concerns in a way that presumes there may be some, and earl
 
 Moving to a new subject through something already in play.
 
-**Evidence: moderate.** Well described in recordings of natural talk. Its effect on enjoyment has been tested very little. Depends on context: low. Record **not confirmed**.
+**Evidence: practitioner.** We found descriptions of topic shifts and studies of how people misjudge topics, but no test of whether bridging improves a conversation. Depends on context: low. Record confirmed by search.
 
 - **Also called:** conversational bridging; topic transition; segue; stepwise topic shift
 - **Why it may work:** The link lets the listener see why you are saying this now, so the change does not feel like a rejection.
@@ -431,6 +501,7 @@ Moving to a new subject through something already in play.
 - **Example:** "You said the kitchen was the only warm room. Was it like that at your grandmother's too?"
 - **Counterexample:** "Random question, but..." several times in one evening.
 - **Practice:** Start from a random topic and make five moves, saying each bridge aloud.
+- **Studies:** supports: [Michael Kardas 2021](https://supp.apa.org/psycarticles/supplemental/pspi0000379/pspi0000379_supp.html); qualifies: [Elizabeth Trinh 2026](https://gwern.net/doc/psychology/cognitive-bias/illusion-of-depth/2026-trinh.pdf)
 - **Related:** component of *Threading*
 
 ### Small talk as ritual
@@ -448,7 +519,7 @@ Light talk whose job is to show goodwill, not to inform.
 - **Example:** "Every table by the window is taken. Is it always like this on Tuesdays?"
 - **Counterexample:** Commenting on someone's body as an opener.
 - **Practice:** Turn five small-talk answers into a specific follow-up.
-- **Studies:** supports: [Anne Milek 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6139582/)
+- **Studies:** supports: [Anne Milek 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6139582/); supports: [Elizabeth Trinh 2026](https://gwern.net/doc/psychology/cognitive-bias/illusion-of-depth/2026-trinh.pdf)
 
 ### Conversational frameworks as play
 
@@ -486,6 +557,72 @@ Listeners often enjoy a story about something they already know more than speake
 - **Studies:** supports: [Gus Cooney 2017](https://www.psychologicalscience.org/journals/psychological-science/0956797616685870/)
 - **Related:** in tension with *Open loop*
 
+### Dull is a prediction
+
+We expect ordinary subjects to bore us more than they do.
+
+**Evidence: moderate.** Recent experiments agree that people underrate dull topics and long talks. Depends on context: low. Record confirmed by search.
+
+- **Also called:** boring topics are better than expected
+- **Why it may work:** Interest comes from the exchange as much as from the subject.
+- **Use when:** Someone brings up their commute.
+- **Avoid when:** You are out of time or energy. Leave kindly.
+- **Common mistake:** Changing the subject before asking one question.
+- **Example:** "What is the worst junction on the route?"
+- **Counterexample:** "Anyway!"
+- **Practice:** Choose a subject you think is dull. Ask three real questions and find one surprise.
+- **Studies:** supports: [Elizabeth Trinh 2026](https://gwern.net/doc/psychology/cognitive-bias/illusion-of-depth/2026-trinh.pdf); supports: [Michael Kardas 2021](https://supp.apa.org/psycarticles/supplemental/pspi0000379/pspi0000379_supp.html)
+
+### New enough, clear enough
+
+People are interested when something is new or complex and they feel able to follow it.
+
+**Evidence: moderate.** Supported in studies of how interest arises. Mostly tested with pictures and texts. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** appraisal of interest
+- **Why it may work:** Novelty draws attention. Confidence keeps it.
+- **Use when:** Introducing your work or hobby.
+- **Avoid when:** The listener has asked for the plain facts only.
+- **Common mistake:** Adding facts when people are lost.
+- **Example:** "Bees vote. Shall I tell you how?"
+- **Counterexample:** "It's stochastic consensus under quorum thresholds."
+- **Practice:** Describe your work with one surprise and no unknown word.
+- **Studies:** supports: [Paul J. Silvia 2005](https://typeset.io/pdf/what-is-interesting-exploring-the-appraisal-structure-of-cikvc5rpg1.pdf)
+
+### What makes talk tedious
+
+Talk is judged boring mostly when it circles the speaker and offers nothing fresh.
+
+**Evidence: preliminary.** An older study of student conversations. Newer work shows that calling people boring also reflects stereotypes about jobs. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** self-centred and banal talk
+- **Why it may work:** There is no way in for the listener.
+- **Use when:** Checking yourself after a long turn.
+- **Avoid when:** Labelling others.
+- **Common mistake:** Offering only questions and nods. Too little of yourself is dull as well.
+- **Ethics:** People labelled boring are avoided and judged less warm, often unfairly.
+- **Example:** "That's enough about my knee. What did yours turn out to be?"
+- **Counterexample:** Twenty minutes on the route you took.
+- **Practice:** After one long turn, hand over with a question about them. Count how long the turn was.
+- **Studies:** supports: [Mark R. Leary 1986](https://scholars.duke.edu/individual/pub676979); qualifies: [Wijnand A. P. van Tilburg 2023](https://pubmed.ncbi.nlm.nih.gov/35257607)
+
+### Small talk at work
+
+Light daily talk that lifts mood and costs some focus.
+
+**Evidence: moderate.** A daily diary study found both effects on the same days. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** office chit-chat
+- **Why it may work:** It renews belonging and interrupts attention.
+- **Use when:** Start of a shift, before a call, by the kettle.
+- **Avoid when:** Someone is wearing headphones or facing a deadline.
+- **Common mistake:** Treating it as either useless or compulsory.
+- **Ethics:** Some colleagues find it draining. Let them skip it.
+- **Example:** "Two minutes and then I'll leave you to it. How was the match?"
+- **Counterexample:** Standing at a desk for twenty minutes.
+- **Practice:** Have one short chat before work starts and end it first.
+- **Studies:** supports: [Jessica R. Methot 2021](https://ore.exeter.ac.uk/repository/handle/10871/123633)
+
 ## Self-disclosure, rapport and closeness
 
 ### Reciprocal self-disclosure
@@ -521,7 +658,7 @@ People expect meaningful conversation with near strangers to be more awkward and
 - **Example:** "What's something you've changed your mind about since moving here?"
 - **Counterexample:** "What's your biggest regret?" as an opener.
 - **Practice:** Prepare three questions one step deeper than usual. Use one this week and predict beforehand how it will go.
-- **Studies:** supports: [Michael Kardas 2021](https://www.apa.org/news/press/releases/2021/09/deep-conversations-strangers); supports: [Christina M. Leckfor 2025](https://www.ovid.com/journals/jspr/pdf/10.1177/02654075251367137~not-such-fast-friends-the-effect-of-intimate-conversation-on); qualifies: [Anne Milek 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6139582/)
+- **Studies:** supports: [Michael Kardas 2021](https://www.apa.org/news/press/releases/2021/09/deep-conversations-strangers); supports: [Christina M. Leckfor 2025](https://www.ovid.com/journals/jspr/pdf/10.1177/02654075251367137~not-such-fast-friends-the-effect-of-intimate-conversation-on); qualifies: [Anne Milek 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6139582/); supports: [Michael Kardas 2021](https://supp.apa.org/psycarticles/supplemental/pspi0000379/pspi0000379_supp.html)
 - **Related:** contrasts with *Small talk as ritual*
 
 ### Weak ties and strangers
@@ -556,7 +693,7 @@ The sense that another person understands you, respects who you are and is on yo
 - **Example:** "Of course the promotion feels strange. You wanted it with him there to see it."
 - **Counterexample:** "I'm sure it'll be fine!"
 - **Practice:** After a talk, ask yourself which of the three you showed, and with what words.
-- **Studies:** supports: [Jean-Philippe Laurenceau 1998](https://pubmed.ncbi.nlm.nih.gov/9599440/); supports: [Guy Itzchakov 2022](https://centaur.reading.ac.uk/id/eprint/102361)
+- **Studies:** supports: [Jean-Philippe Laurenceau 1998](https://pubmed.ncbi.nlm.nih.gov/9599440/); supports: [Guy Itzchakov 2022](https://centaur.reading.ac.uk/id/eprint/102361); supports: [Ethan Zell 2025](https://pubmed.ncbi.nlm.nih.gov/38695783/)
 - **Related:** supports *Capitalising on good news*
 
 ### Capitalising on good news
@@ -580,7 +717,7 @@ Meeting someone's good news with real interest and questions.
 
 Sharing more, or heavier, than the relationship and setting can hold.
 
-**Evidence: practitioner.** Follows from work on matching and pacing. The boundary is set by culture and relationship, so no rule fits all. Depends on context: high. Record **not confirmed**.
+**Evidence: practitioner.** Follows from work on matching and pacing. The boundary is set by culture and relationship, so no rule fits all. Depends on context: high. Record confirmed by search.
 
 - **Also called:** premature disclosure; trauma dumping
 - **Why it may work:** The listener is given responsibility without having agreed to it.
@@ -590,6 +727,7 @@ Sharing more, or heavier, than the relationship and setting can hold.
 - **Example:** "There's a heavy version of that story. Do you want it, or the short one?"
 - **Counterexample:** Telling a new colleague about your divorce in the lift.
 - **Practice:** Take one hard story. Write the versions you would tell a stranger, a colleague and a close friend.
+- **Studies:** supports: [Alan L. Chaikin 1974](https://scilit.com/publications/d2ec0ccc36999621b70cbd94b68e1644); qualifies: [Nancy L. Collins 1994](https://pubmed.ncbi.nlm.nih.gov/7809308/)
 - **Related:** contrasts with *Reciprocal self-disclosure*
 
 ## Emotional intelligence and support
@@ -609,7 +747,7 @@ Finding out whether someone wants ideas, understanding, company or distraction.
 - **Example:** "Do you want to think it through, or do you mostly want to be cross about it for a bit?"
 - **Counterexample:** "Have you tried making a list?"
 - **Practice:** Ask it once this week in your own words.
-- **Studies:** supports: [Andrew C. High 2012](https://pure.psu.edu/en/publications/a-review-and-meta-analysis-of-person-centered-messages-and-social/); supports: [Frederic Nils 2012](https://zendy.io/title/10.1002/ejsp.1880); qualifies: [Niall Bolger 2000](https://hcp.hms.harvard.edu/publication/invisible-support-and-adjustment-stress)
+- **Studies:** supports: [Andrew C. High 2012](https://pure.psu.edu/en/publications/a-review-and-meta-analysis-of-person-centered-messages-and-social/); supports: [Frederic Nils 2012](https://zendy.io/title/10.1002/ejsp.1880); qualifies: [Niall Bolger 2000](https://hcp.hms.harvard.edu/publication/invisible-support-and-adjustment-stress); qualifies: [Ethan Zell 2025](https://pubmed.ncbi.nlm.nih.gov/38695783/)
 - **Related:** contrasts with *Unasked advice*
 
 ### Validation
@@ -634,7 +772,7 @@ Saying that a feeling makes sense, whether or not you agree with the conclusion.
 
 Putting a tentative word to a feeling, yours or theirs.
 
-**Evidence: moderate.** Labelling your own feelings has fair laboratory support. Labelling someone else's comes from negotiation practice and has much less testing. Depends on context: medium. Record confirmed by search.
+**Evidence: moderate.** Labelling your own feelings has fair laboratory support. Labelling someone else's comes from negotiation practice and has much less testing. One set of experiments found that naming a feeling first made reappraisal and acceptance work less well. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** affect labelling; emotional labelling; "it sounds like"
 - **Why it may work:** For yourself, finding the word may dampen the reaction. For others, a careful guess shows attention and invites correction.
@@ -645,7 +783,7 @@ Putting a tentative word to a feeling, yours or theirs.
 - **Example:** "It sounds as if you were counting on us, and we went quiet."
 - **Counterexample:** "Someone's grumpy today."
 - **Practice:** Extend your list of feeling words to thirty. Use three tentative labels this week.
-- **Studies:** supports: [Matthew D. Lieberman 2007](https://pubmed.ncbi.nlm.nih.gov/17576282/); supports: [Jared B. Torre 2018](https://journals.sagepub.com/doi/10.1177/1754073917742706)
+- **Studies:** supports: [Matthew D. Lieberman 2007](https://pubmed.ncbi.nlm.nih.gov/17576282/); supports: [Jared B. Torre 2018](https://journals.sagepub.com/doi/10.1177/1754073917742706); contradicts: [Erik C. Nook 2021](https://link.springer.com/article/10.1007/s42761-021-00036-y)
 - **Related:** component of *De-escalation*; supports *Validation*
 
 ### Unasked advice
@@ -663,7 +801,7 @@ Solving a problem that someone only wanted to share.
 - **Example:** "I've an idea, if you want one. If not, I'm happy to listen."
 - **Counterexample:** A plan in four steps, two minutes in.
 - **Practice:** For one day, ask permission before every piece of advice.
-- **Studies:** supports: [Bo Feng 2009](https://docs.lib.purdue.edu/dissertations/AAI3263571)
+- **Studies:** supports: [Bo Feng 2009](https://docs.lib.purdue.edu/dissertations/AAI3263571); qualifies: [Harry Weger Jr. 2014](https://reachfamilies.umn.edu/sites/default/files/prtw/2021-09/Weger_2014__2021091010606.pdf)
 
 ### Co-rumination
 
@@ -698,8 +836,24 @@ Creating a gap between a trigger and your reply by breathing, rethinking or step
 - **Example:** "I want to answer this well. Give me twenty minutes and I'll come back."
 - **Counterexample:** Walking out in silence.
 - **Practice:** Write your three earliest signs of anger. Choose one sentence for leaving and returning.
-- **Studies:** supports: [Thomas L. Webb 2012](https://researchgate.net/profile/Paschal_Sheeran/publication/224955638_Dealing_With_Feeling_A_Meta-Analysis_of_the_Effectiveness_of_Strategies_Derived_From_the_Process_Model_of_Emotion_Regulation/links/0912f504f09b780691000000.pdf)
+- **Studies:** supports: [Thomas L. Webb 2012](https://researchgate.net/profile/Paschal_Sheeran/publication/224955638_Dealing_With_Feeling_A_Meta-Analysis_of_the_Effectiveness_of_Strategies_Derived_From_the_Process_Model_of_Emotion_Regulation/links/0912f504f09b780691000000.pdf); qualifies: [Erik C. Nook 2021](https://link.springer.com/article/10.1007/s42761-021-00036-y)
 - **Related:** prerequisite of *Hard conversation opening*; component of *De-escalation*
+
+### Reaching out is more welcome than it feels
+
+People hold back from offering support because they overrate the awkwardness.
+
+**Evidence: moderate.** Several experiments agree. Studies of bereaved people add that pushing advice or recovery helps least. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** hesitating to offer support
+- **Why it may work:** Givers worry about finding the right words. Receivers notice warmth.
+- **Use when:** A friend is ill, bereaved or out of work.
+- **Avoid when:** They have asked for space.
+- **Common mistake:** Waiting until you have the perfect line.
+- **Example:** "I heard about your dad. No need to reply. I'm thinking of you."
+- **Counterexample:** "Everything happens for a reason."
+- **Practice:** Send one message you have been putting off. Two sentences.
+- **Studies:** supports: [Dungan 2022](https://www.psychologicalscience.org/journals/psychological-science/09567976221082942/); supports: [Lehman 1986](https://www.suicideinfo.ca/?p=18913)
 
 ## Social intelligence and groups
 
@@ -707,7 +861,7 @@ Creating a gap between a trigger and your reply by breathing, rethinking or step
 
 Noting roles, mood, topic and norms before joining in.
 
-**Evidence: practitioner.** Studies of children entering play groups found that those who joined the ongoing activity did better than those who redirected it. Adult evidence is mostly observational. Depends on context: high. Record **not confirmed**.
+**Evidence: practitioner.** Studies of children entering play groups found that those who joined the ongoing activity did better than those who redirected it. Adult evidence is mostly observational. Depends on context: high. Record confirmed by search.
 
 - **Also called:** social calibration; situational awareness
 - **Why it may work:** A contribution that fits what is going on costs the group nothing to accept.
@@ -718,13 +872,14 @@ Noting roles, mood, topic and norms before joining in.
 - **Example:** Stand at the edge, listen for one full exchange, then add to it: "Is that the same ferry that broke down last year?"
 - **Counterexample:** "Hi everyone, I'm Tom, what are we all talking about?"
 - **Practice:** For two minutes at your next event, note who speaks to whom. Then join on the current topic.
+- **Studies:** supports: [Martha Putallaz 1981](https://doi.org/10.1111/j.1467-8624.1981.tb03140.x)
 - **Related:** prerequisite of *Joining a group*
 
 ### Joining a group
 
 Approaching an open cluster, listening, adding something on topic, and accepting a no.
 
-**Evidence: practitioner.** Spatial patterns are well described. PEERS as a whole has trial support with autistic teenagers and adults, though that does not isolate this step. Depends on context: high. Record **not confirmed**.
+**Evidence: practitioner.** Spatial patterns are well described. PEERS as a whole has trial support with autistic teenagers and adults, though that does not isolate this step. Depends on context: high. Record confirmed by search.
 
 - **Also called:** entering an existing conversation
 - **Why it may work:** Groups with a gap in the circle can open further. Closed pairs usually cannot.
@@ -735,13 +890,14 @@ Approaching an open cluster, listening, adding something on topic, and accepting
 - **Example:** "Mind if I join? I heard 'sourdough disaster' and I have questions."
 - **Counterexample:** Touching someone's arm to break in.
 - **Practice:** At an event, identify one open and one closed group and say what told you.
+- **Studies:** supports: [Martha Putallaz 1981](https://doi.org/10.1111/j.1467-8624.1981.tb03140.x); qualifies: [Martha Putallaz 1989](https://scholars.duke.edu/individual/pub657937); qualifies: [Shuting Zheng 2021](https://www.pubmed.gov/33512626/)
 - **Related:** component of *Reading a group*
 
 ### Inclusive turn-giving
 
 Opening space for someone quiet through eye contact, credit or an easy question.
 
-**Evidence: moderate.** Work on groups links more even turn-taking to better joint performance, and voice to safety. Findings on turn balance have been debated. Depends on context: medium. Record **not confirmed**.
+**Evidence: preliminary.** The 2010 turn-taking finding failed a replication (Bates and Gupta), and the group factor behind it is disputed. The case for inclusion now rests on fairness and voice more than on scores. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** bringing people in; pass the ball
 - **Why it may work:** Floor time follows confidence and rank. A light invitation lowers the cost of entry.
@@ -751,6 +907,7 @@ Opening space for someone quiet through eye contact, credit or an easy question.
 - **Example:** "Before we move on: Ines, you were about to say something about the invoices."
 - **Counterexample:** Going round the circle demanding one opinion each.
 - **Practice:** In your next meeting, return one interrupted turn to its owner.
+- **Studies:** supports: [Christoph Riedl 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8166150); contradicts: [Timothy C. Bates 2017](https://www.Gwern.net/doc/iq/2016-bates.pdf); qualifies: [Luke I. Rowe 2021](https://link.springer.com/10.1186/s41235-021-00285-2); supports: [Anita Williams Woolley 2010](https://pubmed.ncbi.nlm.nih.gov/20929725/)
 - **Related:** supports *Psychological safety*
 
 ### Everyday gossip
@@ -795,7 +952,7 @@ A set of learnable behaviours: metaphor, story, contrast, lists, questions, mora
 
 The two main dimensions on which people judge others: good intentions and ability.
 
-**Evidence: moderate.** The two dimensions appear in many countries, though their exact number and names are debated. Women and minority professionals often face a sharper trade-off. Depends on context: medium. Record confirmed by search.
+**Evidence: moderate.** The two dimensions appear in many countries, though their exact number and names are debated. Women and minority professionals often face a sharper trade-off. A large replication of Asch did not support the idea that warmth always comes first. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** warmth first
 - **Why it may work:** Whether someone means well tells you how much their ability matters to you.
@@ -806,7 +963,7 @@ The two main dimensions on which people judge others: good intentions and abilit
 - **Example:** "I've run six of these. I'd like to hear what went wrong last time before I suggest anything."
 - **Counterexample:** "I was top of my class, so."
 - **Practice:** Write two introductions, one leading with each. Ask three people which they would rather work with.
-- **Studies:** supports: [Fiske 2002](https://collaborate.princeton.edu/en/publications/a-model-of-often-mixed-stereotype-content-competence-and-warmth-r-3/)
+- **Studies:** supports: [Fiske 2002](https://collaborate.princeton.edu/en/publications/a-model-of-often-mixed-stereotype-content-competence-and-warmth-r-3/); supports: [Melissa J. Williams 2016](https://pubmed.ncbi.nlm.nih.gov/26689089/); contradicts: [Sanne Nauts 2014](https://econtent.hogrefe.com/doi/full/10.1027/1864-9335/a000179)
 
 ### Specific compliment
 
@@ -828,7 +985,7 @@ Praise that names what someone did or chose, and its effect.
 
 Letting the wish to be liked decide what you say.
 
-**Evidence: moderate.** Excessive reassurance-seeking is linked with low mood and rejection in longitudinal studies. The wider claim that wanting approval makes you unlikeable is an extrapolation. Depends on context: medium. Record **not confirmed**.
+**Evidence: preliminary.** The meta-analytic link between reassurance-seeking and rejection is small (r = .14) and concerns a narrower behaviour than seeking approval. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** people-pleasing
 - **Why it may work:** Others cannot find you behind constant agreement, and reassurance never settles the doubt for long.
@@ -838,6 +995,7 @@ Letting the wish to be liked decide what you say.
 - **Example:** "I liked the first half and got lost in the second."
 - **Counterexample:** Agreeing with two people who disagree with each other.
 - **Practice:** Once a day, state a small honest preference.
+- **Studies:** qualifies: [Lisa R. Starr 2008](https://pubmed.ncbi.nlm.nih.gov/19025224/); supports: [Rainer Romero-Canyas 2010](https://rascl.studentorg.berkeley.edu/assets/files/romero-canyas_etal_2010.pdf)
 - **Related:** contrasts with *Clear refusal*
 
 ### Learning names by recalling them
@@ -907,7 +1065,7 @@ Treating a nonverbal cue as a reason to look or ask, never as proof.
 - **Example:** "You've gone quiet since I mentioned Leeds. Did I land on something?"
 - **Counterexample:** "He looked left, so he was lying."
 - **Practice:** Watch a silent clip. List what you saw, then what you inferred. Then turn on the sound.
-- **Studies:** supports: [Barrett 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856); supports: [Bond 2006](https://pubmed.ncbi.nlm.nih.gov/16859438/); supports: [DePaulo 2003](https://smg.media.mit.edu/library/DePauloEtAl.Cues%20to%20Deception.pdf); qualifies: [Levine 2018](https://krimdok.uni-tuebingen.de/Record/1846233585)
+- **Studies:** supports: [Barrett 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856); supports: [Bond 2006](https://pubmed.ncbi.nlm.nih.gov/16859438/); supports: [DePaulo 2003](https://smg.media.mit.edu/library/DePauloEtAl.Cues%20to%20Deception.pdf); qualifies: [Levine 2018](https://krimdok.uni-tuebingen.de/Record/1846233585); supports: [Jeffrey A. Hall 2014](https://news.ku.edu/news/article/2014/06/03/flirting-hard-detect-study-finds)
 - **Related:** supports *Perspective-getting*
 
 ### Power posing
@@ -987,7 +1145,7 @@ Looking at people in the amount that suits them, you and the setting.
 
 Changing pitch, pace, loudness and stress to match meaning.
 
-**Evidence: moderate.** Expressive delivery is linked with better ratings and sometimes better recall. Preferences differ between languages and cultures, and pitch norms carry gender bias. Depends on context: medium. Record **not confirmed**.
+**Evidence: moderate.** Expressive delivery is linked with better ratings and sometimes better recall. Preferences differ between languages and cultures, and pitch norms carry gender bias. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** prosody; pitch, pace and volume
 - **Why it may work:** Contrast directs attention. Sameness makes every word equally important.
@@ -997,12 +1155,13 @@ Changing pitch, pace, loudness and stress to match meaning.
 - **Example:** "We had one [slower] chance."
 - **Counterexample:** Ending every sentence on the same note.
 - **Practice:** Read a paragraph three ways: to a child, to a jury, to a friend who has had a shock.
+- **Studies:** qualifies: [Jeremy Marty-Dugas 2024](https://frontiersin.org/articles/10.3389/feduc.2024.1339815/full); supports: [Alex B. Van Zant 2020](https://pubmed.ncbi.nlm.nih.gov/31192632/)
 
 ### Pausing
 
 Stopping between ideas so that listeners can catch up.
 
-**Evidence: moderate.** Pauses at natural boundaries help comprehension. Long mid-phrase pauses hurt it. Claims about precise ideal lengths lack support. Depends on context: low. Record **not confirmed**.
+**Evidence: moderate.** Pauses at natural boundaries help comprehension and sound fluent. Pauses inside a clause sound less fluent, though they can make the next words easier to recognise later. Claims about precise ideal lengths lack support. Depends on context: low. Record confirmed by search.
 
 - **Also called:** strategic pause
 - **Why it may work:** Listening takes processing time. A pause marks what came before it as important.
@@ -1012,6 +1171,7 @@ Stopping between ideas so that listeners can catch up.
 - **Example:** "We were wrong. [pause] Here is what we are changing."
 - **Counterexample:** "So, yeah, basically, um, that's that."
 - **Practice:** Record a one-minute answer. Replace every filler with a breath.
+- **Studies:** qualifies: [Roberts 2011](https://grammis.ids-mannheim.de/call/public/leser.bibeintrag?v_id=90908); supports: [Lucy J. MacGregor 2010](https://dspace.stir.ac.uk/handle/1893/7438?mode=full); supports: [Jimin Kahng 2018](https://resolve.cambridge.org/core/journals/applied-psycholinguistics/article/abs/effect-of-pause-location-on-perceived-fluency/D8EF194FCD2C5FBF0D6BA49EF6F0624E)
 - **Related:** component of *Vocal variety*; contrasts with *Filler words*
 
 ### Filler words
@@ -1031,13 +1191,98 @@ Small sounds and words that hold the floor while a speaker plans.
 - **Practice:** Listen to a recording and mark only the fillers that made you lose the thread.
 - **Studies:** qualifies: [Christenfeld 1995](https://link.springer.com/article/10.1007/BF02175503); supports: [Clark 2002](https://gwern.net/doc/psychology/linguistics/2002-clark-2.pdf)
 
+### Moderate speed
+
+Speaking at a pace that sounds sure without outrunning the listener.
+
+**Evidence: preliminary.** Studies suggest a curve and not a straight line, and results differ with how involved listeners are. Depends on context: high. Record confirmed by search.
+
+- **Also called:** speaking rate and trust
+- **Why it may work:** Slow can sound doubtful. Very fast leaves no time to weigh the argument.
+- **Use when:** Explaining or proposing.
+- **Avoid when:** Applying one number to every language.
+- **Common mistake:** Speeding up to hide a weak point.
+- **Ethics:** Rushing people past the weak part is a trick.
+- **Example:** Slow down for the number, then move on.
+- **Counterexample:** Racing through the risks at the end.
+- **Practice:** Read a paragraph at three speeds. Ask a listener which one sounded most sure and which was easiest to follow.
+- **Studies:** supports: [Joshua J. Guyer 2025](https://link.springer.com/article/10.1007/s10919-024-00477-6); qualifies: [Stephen M. Smith 1995](https://cir.nii.ac.jp/crid/1363670321183928320)
+
+### Sounding certain
+
+A falling end, firm emphasis and brisk pace make words sound sure and honest.
+
+**Evidence: preliminary.** Found across French, English and Spanish listeners. It shows how speech is judged, not whether it is true. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** prosody of certainty
+- **Why it may work:** Listeners read effort and hesitation from the voice.
+- **Use when:** You are sure, and your voice is hiding it.
+- **Avoid when:** You are not sure. Say so.
+- **Common mistake:** Taking a confident voice for a correct one.
+- **Ethics:** A certain tone on a guess misleads people.
+- **Example:** "It leaves at six." with the pitch coming down.
+- **Counterexample:** "It leaves at six?" when you have the ticket in your hand.
+- **Practice:** Say five facts with a falling end, then five guesses with "I think". Record both.
+- **Studies:** supports: [Goupil 2021](https://www.nature.com/articles/s41467-020-20649-4); supports: [Alex B. Van Zant 2020](https://pubmed.ncbi.nlm.nih.gov/31192632/)
+
+### First-hello judgements
+
+Strangers form shared opinions of you from a single word.
+
+**Evidence: moderate.** People agree with one another about voices. Agreement does not mean they are right. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** snap impressions from voice
+- **Why it may work:** Listeners sort voices quickly by trust and dominance.
+- **Use when:** Phone calls, voice notes, introductions.
+- **Avoid when:** Judging someone by it.
+- **Common mistake:** Trying to fake a deeper voice.
+- **Ethics:** Voice judgements carry bias about sex, age and accent.
+- **Example:** Smile, breathe out, then say your name slowly.
+- **Counterexample:** Answering the phone mid-sip.
+- **Practice:** Record your hello four ways. Ask someone who does not know you what each one suggests.
+- **Studies:** supports: [McAleer 2014](https://ideas.repec.org/a/plo/pone00/0090779.html); qualifies: [Toe Aung 2020](https://doi.org/10.1016/j.copsyc.2019.07.028)
+
+### Vocal fry and uptalk bias
+
+Marking people down for a creaky or rising voice.
+
+**Evidence: moderate.** Fry lowered hiring ratings, more so for women. Understanding of rising tones depends on the listener's own dialect. Depends on context: high. Record confirmed by search.
+
+- **Also called:** policing young voices
+- **Why it may work:** Listeners attach social meanings to habits they associate with a group.
+- **Use when:** Noticing your own snap judgement as an interviewer.
+- **Avoid when:** Telling a young woman that her voice is the problem.
+- **Common mistake:** Treating fry as a habit of young women only.
+- **Ethics:** The burden belongs with the judge as much as the speaker.
+- **Example:** "I'll score the answer, not the voice."
+- **Counterexample:** "Sort out your voice if you want to be taken seriously."
+- **Practice:** Listen to an interview twice, once for content. Write what changed in your opinion.
+- **Studies:** supports: [Rindy C. Anderson 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4037169); supports: [Asano et al. 2020](https://mpi.nl/publications/item_3231622)
+
+### Vocal load and rest
+
+Managing how much, how loudly and how long you speak.
+
+**Evidence: preliminary.** A small trial favoured amplifiers for teachers with voice problems. Training has not been shown to prevent voice disorders in general. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** looking after a working voice
+- **Why it may work:** Long loud use raises effort. Rest and amplification lower it.
+- **Use when:** Teaching, call work, weddings, sport.
+- **Avoid when:** As a replacement for medical care.
+- **Common mistake:** Pushing through hoarseness.
+- **Ethics:** Pain, or hoarseness lasting more than a few weeks, needs a clinician. This limit is our caution and not a tested rule.
+- **Example:** "I'll use the microphone, thanks, even for thirty people."
+- **Counterexample:** "I don't need a mic, I'm loud!"
+- **Practice:** For one working day, mark each hour of heavy talking and add ten quiet minutes after it.
+- **Studies:** supports: [Nelson Roy 2002](https://pubs.asha.org/doi/10.1044/1092-4388(2002/050)); supports: [Fujiki 2021](https://pubs.asha.org/doi/10.1044/2021_JSLHR-20-00713); contradicts: [Ruotsalainen et al. 2007](https://www.cochrane.org/evidence/CD006372_interventions-preventing-voice-disorders-adults)
+
 ## Storytelling
 
 ### Moment of change
 
 The point in a story where someone sees, decides or becomes something different.
 
-**Evidence: practitioner.** Taught by nearly every storytelling tradition in the West. Many East Asian forms, such as kishotenketsu, turn on contrast more than conflict, so the form of the change varies. Depends on context: low. Record **not confirmed**.
+**Evidence: practitioner.** Taught by nearly every storytelling tradition in the West. Many East Asian forms, such as kishotenketsu, turn on contrast more than conflict, so the form of the change varies. Depends on context: low. Record confirmed by search.
 
 - **Also called:** the turn; five-second moment; story spine
 - **Why it may work:** Change is what separates a story from a list of events, and gives the listener something to wait for.
@@ -1048,13 +1293,14 @@ The point in a story where someone sees, decides or becomes something different.
 - **Example:** "I went to return the coat. I came home wearing it and owing her an apology."
 - **Counterexample:** "First we parked, then we had lunch..."
 - **Practice:** Each evening write one line: today I used to think X, and now I think Y.
+- **Studies:** supports: [Samsun Knight 2024](https://phys.org/news/2024-08-story-successful-figured.pdf)
 - **Related:** prerequisite of *Compressing a story*; component of *Transportation*
 
 ### Open loop
 
 Raising a question early and answering it later.
 
-**Evidence: moderate.** The link between curiosity and memory has decent support. Overuse as clickbait breeds distrust. Depends on context: medium. Record **not confirmed**.
+**Evidence: preliminary.** A 2025 meta-analysis found no reliable memory gain for unfinished tasks, and pooled headline tests show vagueness helps only up to a point. Curiosity and memory evidence comes from trivia, not stories. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** curiosity gap; suspense; hook
 - **Why it may work:** People attend to gaps in what they know, if the gap feels closable and worth closing.
@@ -1065,13 +1311,14 @@ Raising a question early and answering it later.
 - **Example:** "There are two reasons I no longer lend my car. The second one is a llama."
 - **Counterexample:** "We need to talk later. Don't worry about it."
 - **Practice:** Rewrite the first sentence of three stories so that it raises one specific question.
+- **Studies:** supports: [Matthias J. Gruber 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4252494); contradicts: [Romain Ghibellini 2025](https://www.kog.psy.unibe.ch/e48276/e1785865/s41599-025-05000-w1_ger.pdf); qualifies: [Marianne Aubin Le Quéré 2025](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11704130/)
 - **Related:** supports *Transportation*
 
 ### Scene and specific detail
 
 Putting the listener in one place at one time with a few exact details.
 
-**Evidence: practitioner.** Concreteness aids memory reliably. Which details make a story better is craft. Depends on context: low. Record **not confirmed**.
+**Evidence: practitioner.** Concreteness aids memory reliably. Which details make a story better is craft. Depends on context: low. Record confirmed by search.
 
 - **Also called:** show, do not tell; sensory detail
 - **Why it may work:** Concrete words are easier to picture and remember than abstract ones.
@@ -1082,6 +1329,7 @@ Putting the listener in one place at one time with a few exact details.
 - **Example:** "She was still holding the kettle when she said it."
 - **Counterexample:** "It was a very emotional and intense time."
 - **Practice:** Take one moment and give it three details: one seen, one heard, one odd.
+- **Studies:** qualifies: [NarayanKripa Sundararajan 2020](https://news.wsu.edu/2020/03/19/seductive-details-inhibit-learning/); supports: [Grant Packard 2021](https://knowledge.wharton.upenn.edu/article/how-language-boosts-customer-satisfaction/)
 - **Related:** component of *Transportation*
 
 ### Transportation
@@ -1099,7 +1347,7 @@ Being absorbed in a story so that the outside world fades.
 - **Example:** Tell one patient's day, then the numbers, then how typical that patient is.
 - **Counterexample:** Using a rare tragedy to argue for a general rule.
 - **Practice:** Find a news story that moved you. Look for the base rate.
-- **Studies:** supports: [Tom van Laer 2014](https://openaccess.city.ac.uk/id/eprint/6755/); supports: [Kurt Braddock 2016](https://mediawell.ssrc.org/?p=52168)
+- **Studies:** supports: [Tom van Laer 2014](https://openaccess.city.ac.uk/id/eprint/6755/); supports: [Kurt Braddock 2016](https://mediawell.ssrc.org/?p=52168); supports: [Corinna Oschatz 2020](https://www.mcm.uni-wuerzburg.de/fileadmin/06110000/2026/OschatzMarker.pdf)
 - **Related:** in tension with *Evidence before anecdote*
 
 ### Compressing a story
@@ -1121,7 +1369,7 @@ Telling one story at different lengths without losing its point.
 
 Two or more people telling or building a story together.
 
-**Evidence: moderate.** Detailed reminiscing with young children is linked to better memory and language, including in some training studies. Adult evidence is thinner. Depends on context: medium. Record **not confirmed**.
+**Evidence: moderate.** Detailed reminiscing with young children is linked to better memory and language, including in some training studies. Adult evidence is thinner. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** co-narration; shared stories
 - **Why it may work:** Agreeing on what happened and what it meant builds a shared identity.
@@ -1132,6 +1380,7 @@ Two or more people telling or building a story together.
 - **Example:** "You tell the part with the ferry. You were the one who fell in."
 - **Counterexample:** "No, that's not how it goes."
 - **Practice:** Retell a shared event in turns of two sentences.
+- **Studies:** supports: [Elaine Reese 2007](https://narrativestudies.lib.unb.ca/bibcite/reference/30774); supports: [Elaine Reese 2010](https://eric.ed.gov/?id=EJ886235); qualifies: [Penny Van Bergen 2009](https://informahealthcare.com/doi/full/10.1080/15248370903155825); qualifies: [Jody Koenig Kellas 2010](https://informahealthcare.com/doi/full/10.1080/15267431.2010.489217)
 
 ## Humour, wit and play
 
@@ -1139,7 +1388,7 @@ Two or more people telling or building a story together.
 
 Taking what someone gives you as true for the moment, and adding to it.
 
-**Evidence: preliminary.** Small studies link improvisation classes to comfort with uncertainty and lower social anxiety in some groups. The conversational rule itself is stage practice. Depends on context: medium. Record **not confirmed**.
+**Evidence: preliminary.** Small studies link improvisation classes to comfort with uncertainty and lower social anxiety in some groups. The conversational rule itself is stage practice. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** accepting offers; improvisation
 - **Why it may work:** Each addition gives the partner something to build on, so nobody carries the talk alone.
@@ -1150,6 +1399,7 @@ Taking what someone gives you as true for the moment, and adding to it.
 - **Example:** "This lift is slower than my career." "At least the lift goes up."
 - **Counterexample:** "Actually, it's a hydraulic model."
 - **Practice:** Tell a story one sentence at a time with a partner, starting each with "yes, and."
+- **Studies:** supports: [Peter Felsman 2020](https://news.umich.edu/?p=58508); qualifies: [Marine Jouin 2026](https://pubmed.ncbi.nlm.nih.gov/41574082/)
 - **Related:** prerequisite of *Shared humour*; supports *Collaborative storytelling*
 
 ### Shared humour
@@ -1167,7 +1417,7 @@ Playful talk that both people build and enjoy.
 - **Example:** "We are not lost. We are early for somewhere else."
 - **Counterexample:** A rehearsed joke dropped into a serious moment.
 - **Practice:** For a week, note what made you laugh with people. How much of it was a joke?
-- **Studies:** supports: [Jeffrey A. Hall 2017](https://news.ku.edu/news/article/2017/02/08/relationship-success-tied-not-joking-shared-sense-humor); supports: [Jessica Mesmer-Magnus 2012](https://www.emerald.com/jmp/article-abstract/27/2/155/233050/A-meta-analysis-of-positive-humor-in-the-workplace)
+- **Studies:** supports: [Jeffrey A. Hall 2017](https://news.ku.edu/news/article/2017/02/08/relationship-success-tied-not-joking-shared-sense-humor); supports: [Jessica Mesmer-Magnus 2012](https://www.emerald.com/jmp/article-abstract/27/2/155/233050/A-meta-analysis-of-positive-humor-in-the-workplace); supports: [Laura E. Kurtz 2015](https://pubmed.ncbi.nlm.nih.gov/26957946/)
 - **Related:** contrasts with *Put-down humour*
 
 ### Put-down humour
@@ -1190,7 +1440,7 @@ Jokes that lower someone, with a denial ready.
 
 Mock challenge that shows affection and stops when it stops being fun.
 
-**Evidence: context dependent.** Teasing can bond or wound depending on closeness, power and signals of play. Teasers rate it as kinder than targets do. Depends on context: high. Record **not confirmed**.
+**Evidence: context dependent.** Teasing can bond or wound depending on closeness, power and signals of play. Teasers rate it as kinder than targets do. Depends on context: high. Record confirmed by search.
 
 - **Also called:** playful teasing
 - **Why it may work:** It plays at conflict inside a safe relationship. The safety does the work.
@@ -1201,7 +1451,75 @@ Mock challenge that shows affection and stops when it stops being fun.
 - **Example:** "Three alarms? That is not a morning routine, that is a hostage negotiation."
 - **Counterexample:** Teasing a new partner about weight.
 - **Practice:** List the subjects on which you like to be teased, and those you do not. Exchange lists with a friend.
+- **Studies:** qualifies: [Justin Kruger 2006](https://www.ffri.hr/~ibrdar/komunikacija/seminari/Kruger,%202006%20-%20Teasing.pdf); supports: [Dacher Keltner 2001](https://esilab.berkeley.edu/wp-content/uploads/2017/12/Teasing-Review.pdf)
 - **Related:** variant of *Shared humour*
+
+### Laughter as agreement
+
+Laughing together signals "we see this the same way".
+
+**Evidence: moderate.** Several studies link shared laughter with felt similarity and enjoyment. Cause runs both ways. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** shared laughter and similarity
+- **Why it may work:** Shared laughter suggests a shared view of the world.
+- **Use when:** Softening a difference between friends.
+- **Avoid when:** Someone is the target.
+- **Common mistake:** Laughing at everything to seem agreeable.
+- **Ethics:** Laughing along with cruelty tells the target you agree.
+- **Example:** Laughing together about how differently you pack a suitcase.
+- **Counterexample:** A nervous laugh after someone says they are frightened.
+- **Practice:** Notice three laughs today. Ask what each one was saying.
+- **Studies:** supports: [Laura E. Kurtz 2017](https://www.springerprofessional.de/en/when-sharing-a-laugh-means-sharing-more-testing-the-role-of-shar/11733488); supports: [Adrienne Wood 2022](https://par.nsf.gov/biblio/10677230-laughter-indicates-perceived-similarity-among-friends-strangers)
+
+### Benign violation
+
+Something is funny when it breaks a rule and feels safe at the same time.
+
+**Evidence: preliminary.** Supported in experiments. Rival theories of humour explain other cases better. Depends on context: high. Record confirmed by search.
+
+- **Also called:** wrong but harmless
+- **Why it may work:** The mind holds "that is wrong" and "that is fine" together.
+- **Use when:** Working out why a joke failed.
+- **Avoid when:** Explaining it to someone your joke has just hurt. Apologise instead.
+- **Common mistake:** Turning up the "wrong" when the problem was "safe".
+- **Ethics:** What feels harmless to you may not be harmless to them.
+- **Example:** "My grandmother cheats at cards. She taught the priest."
+- **Counterexample:** A joke about redundancies the week before they are announced.
+- **Practice:** Take a joke that failed. Decide whether it was too tame or too close, and rewrite it once.
+- **Studies:** supports: [A. Peter McGraw 2010](https://leeds-faculty.colorado.edu/mcgrawp/pdf/mcgraw.warren.2010.pdf)
+
+### Humour and standing
+
+A good joke can raise your standing, and an inappropriate one can lower it.
+
+**Evidence: moderate.** Experiments show both effects. One found the same humour raised ratings of a man and lowered those of a woman, so the risk is not shared equally. Depends on context: high. Record confirmed by search.
+
+- **Also called:** status risk of a joke
+- **Why it may work:** Daring reads as confidence. Misjudging the room reads as poor judgement.
+- **Use when:** You know the room and the joke is on you or the situation.
+- **Avoid when:** You hold power over the person it is about.
+- **Common mistake:** Reading polite laughter as success.
+- **Ethics:** Notice whose jokes get punished.
+- **Example:** "I've prepared forty slides. Relax, thirty are the title."
+- **Counterexample:** A joke about a colleague's accent.
+- **Practice:** Before a meeting joke, ask: who pays if this fails?
+- **Studies:** supports: [T. Bradford Bitterly 2017](https://faculty.wharton.upenn.edu/wp-content/uploads/2017/03/2016-54537-001.pdf); qualifies: [Jonathan B. Evans 2019](https://management.eller.arizona.edu/sites/default/files/leader_humor_jap_in_press.pdf)
+
+### Humour can be practised, a little
+
+Working on noticing and phrasing can help, but proof is thin.
+
+**Evidence: preliminary.** Training raised humour scores, yet the gain shrank against a waiting-list group. Depends on context: low. Record confirmed by search.
+
+- **Also called:** humour training
+- **Why it may work:** Practice widens what you notice and gives you more to choose from.
+- **Use when:** You enjoy it and want to play more.
+- **Avoid when:** You hope it will treat low mood.
+- **Common mistake:** Memorising jokes.
+- **Example:** Keeping a list of odd signs you walk past.
+- **Counterexample:** A page of one-liners for the party.
+- **Practice:** For a week, write one absurd thing a day in twelve words or fewer.
+- **Studies:** qualifies: [Nektaria Tagalidou 2019](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6425626/); qualifies: [Tagalidou 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6423485)
 
 ## Rhetoric, reasoning and explanation
 
@@ -1209,7 +1527,7 @@ Mock challenge that shows affection and stops when it stops being fun.
 
 Patterns of wording that make ideas easier to hear and recall.
 
-**Evidence: moderate.** Pattern and rhythm aid memory. Rhyming statements have been judged truer in small studies, which is a reason for care. Nothing proves that three is magic. Depends on context: medium. Record **not confirmed**.
+**Evidence: moderate.** Pattern and rhythm aid memory. Rhyming statements have been judged truer in small studies, which is a reason for care. Nothing proves that three is magic. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** antithesis; anaphora; tricolon
 - **Why it may work:** Pattern sets up expectation, and contrast sharpens meaning.
@@ -1220,12 +1538,13 @@ Patterns of wording that make ideas easier to hear and recall.
 - **Example:** "It was legal. It was normal. It was wrong."
 - **Counterexample:** Three adjectives that mean the same thing.
 - **Practice:** Take your main point and write it as a contrast, a repetition and a three. Keep one.
+- **Studies:** supports: [Matthew S. McGlone 2000](https://coglode.com/nuggets/rhyme-as-reason-effect); supports: [Alice Dechêne 2010](https://edoc.unibas.ch/10139); qualifies: [Suzanne B. Shu 2014](https://www.econbiz.de/Record/when-three-charms-but-four-alarms-identifying-the-optimal-number-of-claims-in-persuasion-settings-shu-suzanne/10010250058)
 
 ### Explaining at the listener's level
 
 Starting from what the listener already knows and adding one step at a time.
 
-**Evidence: strong.** The bias is well shown. Teaching research supports building on prior knowledge and worked examples. Depends on context: low. Record **not confirmed**.
+**Evidence: strong.** The bias is well shown. Teaching research supports building on prior knowledge and worked examples. Depends on context: low. Record confirmed by search.
 
 - **Also called:** curse of knowledge; plain language
 - **Why it may work:** Experts forget what it was like not to know.
@@ -1236,13 +1555,14 @@ Starting from what the listener already knows and adding one step at a time.
 - **Example:** "A cache is a note you keep on the fridge so that you don't phone the shop each time."
 - **Counterexample:** "It's basically just a distributed hash table."
 - **Practice:** Explain one idea to a child, a neighbour and a colleague. Each repeats it back.
+- **Studies:** supports: [Leonard Tetzlaff 2025](https://www.learningandthebrain.com/blog/one-size-doesnt-fit-all-teaching-experts-and-novices/); qualifies: [Rachel A. Ryskin 2014](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3965426/)
 - **Related:** supports *Analogy with limits*
 
 ### Analogy with limits
 
 Explaining something new through something familiar, and saying where the comparison ends.
 
-**Evidence: moderate.** Good support in learning research, especially when differences are pointed out. Depends on context: low. Record **not confirmed**.
+**Evidence: moderate.** Good support for learning by comparison. Pooled studies do not show that pointing out differences is what makes it work, so naming the limits is a guard against misunderstanding, not a proven memory aid. Depends on context: low. Record confirmed by search.
 
 - **Also called:** teaching by comparison
 - **Why it may work:** It carries over a structure, including parts that do not fit.
@@ -1253,12 +1573,13 @@ Explaining something new through something familiar, and saying where the compar
 - **Example:** "Anchoring works like the first bid at an auction. Unlike an auction, here you can leave and come back."
 - **Counterexample:** "The economy is just a household."
 - **Practice:** Write three analogies for one idea. For each, name where it breaks.
+- **Studies:** qualifies: [Louis Alfieri 2013](https://www.lrdc.pitt.edu/Schunn/papers/ContrastingCasesMeta-AlfieriEtAl2013.pdf); supports: [Helen S. Apthorp 2012](https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_1002673442)
 
 ### Steelmanning
 
 Stating an opposing view so well that its holder agrees with your version.
 
-**Evidence: preliminary.** Fits findings on feeling heard and conversational receptiveness, which have some experimental support. Depends on context: medium. Record **not confirmed**.
+**Evidence: preliminary.** Fits findings on feeling heard and conversational receptiveness, which have some experimental support. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** Rapoport's rules; stating the other side fairly
 - **Why it may work:** It proves that you listened and forces you to answer the real argument.
@@ -1269,13 +1590,14 @@ Stating an opposing view so well that its holder agrees with your version.
 - **Example:** "You think rent control would dry up building, and the people hurt would be the ones not here yet. Is that it?"
 - **Counterexample:** "So you just don't care about tenants."
 - **Practice:** Write 100 words for a view you reject. Ask someone who holds it to grade them.
+- **Studies:** supports: [Michael Yeomans 2020](https://spiral.imperial.ac.uk/handle/10044/1/85402); supports: [Charlotte O. Brand 2025](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12519043/); qualifies: [David Gamba 2025](https://arxiv.org/abs/2512.12187)
 - **Related:** variant of *Paraphrase and check*
 
 ### Evidence before anecdote
 
 Checking how typical a story is before letting it persuade.
 
-**Evidence: strong.** The pull of vivid cases is well shown. In persuasion, statistics and stories each do better on different outcomes. Depends on context: low. Record **not confirmed**.
+**Evidence: moderate.** Two meta-analyses show that anecdotes beat statistics only when emotions run high or for intentions. Statistics do better on beliefs and in low-emotion settings. Depends on context: low. Record confirmed by search.
 
 - **Also called:** base rates
 - **Why it may work:** Vivid cases feel frequent.
@@ -1286,6 +1608,7 @@ Checking how typical a story is before letting it persuade.
 - **Example:** "That happened to my cousin too. It turns out to be about one in two hundred."
 - **Counterexample:** "I know a guy who smoked until he was 95."
 - **Practice:** Find the base rate behind one story you often tell.
+- **Studies:** qualifies: [Simon Zebregs 2015](https://pubmed.ncbi.nlm.nih.gov/24836931/); supports: [Traci H. Freling 2020](https://ideas.repec.org/a/eee/jobhdp/v160y2020icp51-67.html)
 
 ### Matching explanations to learning styles
 
@@ -1303,6 +1626,90 @@ The claim that people learn better when taught in their preferred sense.
 - **Counterexample:** Sorting a class by quiz result.
 - **Practice:** Explain one idea in words, a sketch and an example. Which part did each format carry?
 - **Studies:** contradicts: [Pashler 2008](https://pubmed.ncbi.nlm.nih.gov/26162104/)
+
+### Explain it to find the hole
+
+Explaining something aloud to discover how little of it you understand.
+
+**Evidence: moderate.** Self-explanation has good support in learning research. The hope that it softens political views failed a careful replication. Depends on context: low. Record confirmed by search.
+
+- **Also called:** illusion of knowing
+- **Why it may work:** Familiarity feels like knowledge until you have to produce the steps.
+- **Use when:** Before teaching, presenting or arguing.
+- **Avoid when:** As a trap to humiliate someone.
+- **Common mistake:** Using it on opponents in the hope of making them moderate.
+- **Ethics:** Test yourself with it before you test others.
+- **Example:** "Let me try to explain how the tax works. No, I'm stuck at step two."
+- **Counterexample:** "It's obvious, look it up."
+- **Practice:** Explain a zip, a loan or a law to an empty chair. Mark the first point where you say "somehow".
+- **Studies:** supports: [Kiran Bisra 2018](https://www.clearinghouse.edu.tum.de/wp-content/uploads/2023/09/CHU-KR-25_ENG_Bisra_2018_Selbsterklaerungen.pdf); supports: [Meyers 2023](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9B9B8927C3E530EBCF0453504730E3F3/S1930297523000244a.pdf/broad_effects_of_shallow_understanding_explaining_an_unrelated_phenomenon_exposes_the_illusion_of_explanatory_depth.pdf); contradicts: [Jarret T. Crawford 2021](https://www.psychologicalscience.org/journals/psychological-science/0956797620972367/)
+
+### Teach it to learn it
+
+Preparing to teach something, then teaching a real person who can ask questions.
+
+**Evidence: strong.** A meta-analysis finds that preparing helps, teaching helps more, and interactive teaching helps most. Depends on context: low. Record confirmed by search.
+
+- **Also called:** learning by teaching
+- **Why it may work:** You must select, order and repair your knowledge, and questions expose gaps.
+- **Use when:** Consolidating a skill you half have.
+- **Avoid when:** When a mistake would harm the learner.
+- **Common mistake:** Lecturing without allowing questions.
+- **Example:** "Can I explain compound interest to you, and will you stop me when I lose you?"
+- **Counterexample:** Rereading your notes five times.
+- **Practice:** Teach one idea from this Atlas to a friend in four minutes. Take three questions.
+- **Studies:** supports: [Keiichi Kobayashi 2019](https://zendy.io/title/10.1111/jpr.12221)
+
+### Answer the other side
+
+Stating the best objection to your view, then answering it.
+
+**Evidence: moderate.** A meta-analysis favours raising and answering objections. Raising one and leaving it unanswered does worse than silence. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** two-sided message with rebuttal
+- **Why it may work:** It shows you have looked, and it gives people a reply when they meet the objection later.
+- **Use when:** A critical or informed audience.
+- **Avoid when:** You have no honest answer. Say so instead.
+- **Common mistake:** Raising a weak objection to look fair.
+- **Ethics:** The objection must be one your opponents would recognise.
+- **Example:** "The strongest case against this is cost. Here is what it saves by year three."
+- **Counterexample:** "Some people will moan, as usual."
+- **Practice:** Write the objection you least want to hear. Answer it in two sentences.
+- **Studies:** supports: [Daniel J. O'Keefe 1999](https://typeset.io/papers/how-to-handle-opposing-arguments-in-persuasive-messages-a-2bcmhajwgo)
+
+### One metaphor, kept short
+
+Using a single fresh comparison to carry an argument.
+
+**Evidence: preliminary.** The pooled advantage over literal wording is small. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** metaphor in persuasion
+- **Why it may work:** It lends structure to something hard to picture.
+- **Use when:** An abstract subject and a mixed audience.
+- **Avoid when:** Precision matters, as with a dose or a contract.
+- **Common mistake:** Stacking three metaphors in one sentence.
+- **Ethics:** A metaphor can smuggle in a claim. "Flood" and "war" do.
+- **Example:** "The budget is a tent: pull one side and another lifts."
+- **Counterexample:** "We must plant the seeds to steer this ship out of the woods."
+- **Practice:** Take one opinion. Write one metaphor for it and one honest limit of the metaphor.
+- **Studies:** supports: [Pradeep Sopory 2002](https://pure.psu.edu/en/publications/the-persuasive-effects-of-metaphor-a-meta-analysis/); qualifies: [Daniel J. O'Keefe 2021](https://doaj.org/article/2fcc19025cbe40f1ac7bb34fe2896d3c)
+
+### Jargon tax
+
+The loss of understanding and goodwill when you use words your listener does not own.
+
+**Evidence: moderate.** Experiments show jargon is harder to process and can raise resistance. It can also make a poor explanation feel satisfying. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** cost of technical words
+- **Why it may work:** Effort spent on decoding is not spent on meaning, and strain feels like doubt.
+- **Use when:** Anyone outside your field.
+- **Avoid when:** Among experts, where the term is quicker and exact.
+- **Common mistake:** Defining a term and then using four more.
+- **Ethics:** Jargon can hide the fact that you do not know.
+- **Example:** "Your heart is beating out of rhythm. The name for it is atrial fibrillation."
+- **Counterexample:** "You're in AF with RVR."
+- **Practice:** Explain your job without any word you learned there. Ask a neighbour to say it back.
+- **Studies:** supports: [Olivia M. Bullock 2019](https://pubmed.ncbi.nlm.nih.gov/31354058/); qualifies: [Francisco Cruz 2025](https://collaborate.princeton.edu/en/publications/how-laypeople-evaluate-scientific-explanations-containing-jargon/)
 
 ## Public speaking and stage
 
@@ -1340,7 +1747,7 @@ Telling someone what they did, what it changed, and that you remember.
 - **Example:** "You drove me to that interview in 2016. I still work there. I never said thank you properly."
 - **Counterexample:** "Thanks for everything!"
 - **Practice:** Send one message of three sentences today.
-- **Studies:** supports: [Amit Kumar 2018](https://www.psychologicalscience.org/publications/observer/obsonline/people-underestimate-the-power-of-saying-thanks.html)
+- **Studies:** supports: [Amit Kumar 2018](https://www.psychologicalscience.org/publications/observer/obsonline/people-underestimate-the-power-of-saying-thanks.html); qualifies: [David R. Cregg 2021](https://link.springer.com/article/10.1007/s10902-020-00236-6); supports: [Ana Kirca 2023](https://link.springer.com/10.1007/s41042-023-00086-6)
 
 ### Hours together
 
@@ -1400,7 +1807,7 @@ One person presses while the other shuts down, and each causes more of the other
 
 Making romantic interest clear and specific while making it easy to decline.
 
-**Evidence: practitioner.** Studies show that people often misjudge interest from signals, which favours plain words. The form is practice-based. Depends on context: medium. Record **not confirmed**.
+**Evidence: practitioner.** Studies show that people often misjudge interest from signals, which favours plain words. The form is practice-based. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** asking someone out
 - **Why it may work:** Clarity spares both people guessing. Freedom keeps goodwill if the answer is no.
@@ -1410,13 +1817,14 @@ Making romantic interest clear and specific while making it easy to decline.
 - **Example:** "I've enjoyed this. I'd like to take you for coffee on Saturday, as a date. Would you like that?"
 - **Counterexample:** "We should hang out some time, or whatever."
 - **Practice:** Say your invitation aloud to a friend. They tell you what they think you asked.
+- **Studies:** supports: [Jeffrey A. Hall 2014](https://news.ku.edu/news/article/2014/06/03/flirting-hard-detect-study-finds)
 - **Related:** component of *Freedom to refuse*
 
 ### Stopping at reluctance
 
 Treating hesitation, silence, short answers, changes of subject or "maybe" as a reason to stop or ask, never to press.
 
-**Evidence: practitioner.** Analysis of ordinary refusals shows that people rarely say a bare no and are understood anyway. As an ethical rule it needs no further proof. Depends on context: low. Record **not confirmed**.
+**Evidence: practitioner.** Analysis of ordinary refusals shows that people rarely say a bare no and are understood anyway. As an ethical rule it needs no further proof. Depends on context: low. Record confirmed by search.
 
 - **Also called:** reading a no; enthusiastic consent
 - **Why it may work:** People often refuse indirectly, for politeness or safety.
@@ -1427,6 +1835,7 @@ Treating hesitation, silence, short answers, changes of subject or "maybe" as a 
 - **Example:** "You seem unsure, so let's leave it. How are you getting home?"
 - **Counterexample:** "Come on, just one drink."
 - **Practice:** Read ten messages and decide which mean yes. Everything else means stop.
+- **Studies:** supports: [Celia Kitzinger 1999](https://is.muni.cz/el/fss/podzim2011/GEN144/um/KITZINGER_FRITH_Just_Say_No.pdf)
 - **Related:** component of *Showing interest with a way out*
 
 ### Repair attempt
@@ -1465,13 +1874,47 @@ The claim that each person has one main love language and that couples do better
 - **Studies:** contradicts: [Impett 2024](https://journals.sagepub.com/doi/10.1177/09637214231217663)
 - **Related:** contrasts with *Perceived partner responsiveness*
 
+### Kind refusal in intimacy
+
+Declining sex in a way that is clear and warm.
+
+**Evidence: preliminary.** Reassuring refusals went with higher satisfaction in couples. The link is correlational. Depends on context: high. Record confirmed by search.
+
+- **Also called:** reassuring no
+- **Why it may work:** It separates "not tonight" from "not you".
+- **Use when:** A relationship where you feel safe.
+- **Avoid when:** You feel unsafe or pressed. A plain no, or leaving, is enough.
+- **Common mistake:** Inventing a headache every time.
+- **Ethics:** Nobody owes reassurance for a no. The other person's job is to stop.
+- **Example:** "Not tonight. I love being close to you. Can we just lie here?"
+- **Counterexample:** "Is that all you think about?"
+- **Practice:** Agree with your partner how each of you would like to hear a no.
+- **Studies:** supports: [Kim 2020](https://journals.sagepub.com/doi/abs/10.1177/0146167220907469); supports: [Mallory 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9153093/)
+
+### The miscommunication excuse
+
+The claim that assault usually comes from misread signals.
+
+**Evidence: unsupported.** Young men in focus groups showed a clear grasp of indirect refusals. Conversation research shows such refusals are normal and understood. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** "I didn't realise it was a no"
+- **Why it may work:** It shifts blame from the person who went on to the person who was not blunt enough.
+- **Use when:** Teaching consent.
+- **Avoid when:** Speaking to someone who was hurt. Listen first.
+- **Common mistake:** Teaching only "say no louder".
+- **Ethics:** Responsibility stays with the person who continues.
+- **Example:** "You went quiet. Let's stop."
+- **Counterexample:** "You never actually said no."
+- **Practice:** List six ways people decline a coffee without saying no. You understood every one.
+- **Studies:** contradicts: [O'Byrne 2006](https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/You-couldnt-say-No-Could-you/991005542928907891); contradicts: [Celia Kitzinger 1999](https://is.muni.cz/el/fss/podzim2011/GEN144/um/KITZINGER_FRITH_Just_Say_No.pdf)
+
 ## Family communication
 
 ### Meeting them in their reality
 
 Answering the feeling behind what a person with dementia says, without correcting facts.
 
-**Evidence: moderate.** Reviews of carer communication training find better interaction. Evidence for named methods is weak. Depends on context: medium. Record **not confirmed**.
+**Evidence: moderate.** Reviews of carer communication training find better interaction. Evidence for named methods is weak. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** dementia communication
 - **Why it may work:** Correction brings fresh distress and does not restore the memory.
@@ -1482,6 +1925,91 @@ Answering the feeling behind what a person with dementia says, without correctin
 - **Example:** "You're waiting for your mother. What was she like when you came home from school?"
 - **Counterexample:** "Mum, she died in 1987."
 - **Practice:** List three subjects and three songs that bring the person ease.
+- **Studies:** qualifies: [Martin Neal 2003](https://pubmed.ncbi.nlm.nih.gov/12917907/); supports: [Eva Eggenberger 2013](https://www.cambridge.org/core/product/identifier/S1041610212001664/type/journal_article); qualifies: [Hoang Nguyen 2019](https://figshare.utas.edu.au/articles/journal_contribution/Communication_training_and_its_effects_on_carer_and_care-receiver_outcomes_in_dementia_settings_A_systematic_review/22973870)
+
+### Family ritual
+
+A repeated act that means "this is us".
+
+**Evidence: preliminary.** Families with rituals report more closeness, mostly in correlational studies. Claims that family dinners improve grades shrink under strict tests. Depends on context: high. Record confirmed by search.
+
+- **Also called:** rituals and routines
+- **Why it may work:** Routines get things done. Rituals carry meaning.
+- **Use when:** A new household, a loss, or a child leaving home.
+- **Avoid when:** A ritual that shames or excludes someone.
+- **Common mistake:** Forcing attendance until the ritual becomes a duty.
+- **Ethics:** Let people propose changes, including children and in-laws.
+- **Example:** Everyone says one good thing about the person whose birthday it is.
+- **Counterexample:** "We ALWAYS do it this way. Sit down."
+- **Practice:** Name one ritual your family has without noticing. Ask who would change it and how.
+- **Studies:** supports: [Barbara H. Fiese 2002](https://pubmed.ncbi.nlm.nih.gov/12561283/); supports: [Ovul Sezer 2016](https://www.journals.uchicago.edu/doi/10.1086/688495); qualifies: [Daniel P. Miller 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3498594)
+
+### Teenagers tell those who are safe to tell
+
+Parents know what is going on mainly because their children choose to tell them.
+
+**Evidence: moderate.** A meta-analysis puts what the child tells among the best predictors of what parents know. It does not prove that warmth causes telling. Depends on context: high. Record confirmed by search.
+
+- **Also called:** disclosure over monitoring
+- **Why it may work:** Telling is a gift that calm responses encourage and punishment ends.
+- **Use when:** They mention something small and slightly alarming.
+- **Avoid when:** There is immediate danger. Act first.
+- **Common mistake:** Reacting so strongly that it is the last thing they tell you.
+- **Ethics:** A child is owed privacy as well as protection.
+- **Example:** "Thanks for telling me. Do you want help, or just for me to know?"
+- **Counterexample:** "You did WHAT? Give me your phone."
+- **Practice:** Next time, ask one question before giving one opinion.
+- **Studies:** supports: [Dong Liu 2020](https://prsg.wiscweb.wisc.edu/wp-content/uploads/sites/1209/2021/07/Liu-Chen-Brown-2020-Do-Parenting-Practices-1.pdf)
+
+### Feeling caught
+
+A child or relative is made to carry messages or loyalties between two others.
+
+**Evidence: preliminary.** Described in interviews with stepfamilies. Common sense goes further than the data here. Depends on context: high. Record confirmed by search.
+
+- **Also called:** being put in the middle
+- **Why it may work:** Each side's confidence becomes a burden the listener cannot share.
+- **Use when:** Separation, stepfamilies, feuding siblings.
+- **Avoid when:** A child is at risk and must be able to pass on what they know.
+- **Common mistake:** Asking a child how the other parent is spending money.
+- **Ethics:** Adults carry their own messages.
+- **Example:** "I'll ask your dad myself. You don't need to pass it on."
+- **Counterexample:** "Tell your father he's late again."
+- **Practice:** Notice one message you send through somebody else. Deliver it yourself.
+- **Studies:** supports: [Tamara D. Afifi 2003](https://journals.sagepub.com/doi/pdf/10.1177/0265407503206002)
+
+### Estrangement often shifts
+
+A long break in contact, which is more common and less permanent than people assume.
+
+**Evidence: moderate.** Large surveys in the US and Germany agree it is common and frequently ends. They do not show that reunion is better. Depends on context: high. Record confirmed by search.
+
+- **Also called:** cut-off between relatives
+- **Why it may work:** Values, separation and hurt build up. Circumstances change.
+- **Use when:** Supporting someone who is out of touch with family.
+- **Avoid when:** Pushing for reunion where there was abuse.
+- **Common mistake:** "But she's your mother."
+- **Ethics:** Distance may be what keeps someone safe.
+- **Example:** "That sounds hard. Is it the way you want it for now?"
+- **Counterexample:** "Life's short. Just ring him."
+- **Practice:** Write a message that opens a door and asks for nothing. Decide later whether to send it.
+- **Studies:** supports: [Rin Reczek 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC10254574); supports: [Megan Gilligan 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4507819)
+
+### Unwanted parental advice
+
+Advice that an adult child did not ask for and that lowers their mood.
+
+**Evidence: preliminary.** A diary study found worse mood after unwanted advice, and better mood after a mother's advice in general. Depends on context: high. Record confirmed by search.
+
+- **Also called:** advice to grown children
+- **Why it may work:** It can sound like doubt.
+- **Use when:** You are a parent with a strong opinion.
+- **Avoid when:** Safety is at risk. Say it once, plainly.
+- **Common mistake:** Hiding advice inside a question.
+- **Example:** "I have a thought about the flat. Want it, or not today?"
+- **Counterexample:** "Are you sure you can afford that?"
+- **Practice:** Before giving advice, ask. If the answer is no, let it go for a week.
+- **Studies:** supports: [Haowei Wang 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8557851)
 
 ## Workplace and career communication
 
@@ -1507,7 +2035,7 @@ Naming what was done, when, and what followed, before discussing what next.
 
 Giving criticism with the reason for the high standard and your belief that the person can meet it.
 
-**Evidence: preliminary.** Promising school field experiments with small samples, mainly on trust across racial lines. Evidence on wider use is limited. Depends on context: high. Record confirmed by search.
+**Evidence: preliminary.** Promising school field experiments with small samples, mainly on trust across racial lines. Evidence on wider use is limited. A conceptual replication with undergraduates found no gain in trust. Depends on context: high. Record confirmed by search.
 
 - **Also called:** wise feedback
 - **Why it may work:** It answers the silent question of whether the criticism is contempt.
@@ -1518,7 +2046,7 @@ Giving criticism with the reason for the high standard and your belief that the 
 - **Example:** "I'm being picky because this is going to the board, and because I've seen you do this well."
 - **Counterexample:** "Great effort!" and nothing else.
 - **Practice:** Add one true sentence of standard and one of belief to your next written critique.
-- **Studies:** supports: [Yeager 2014](https://sparq.stanford.edu/sites/g/files/sbiybj19021/files/media/file/yeager_et_al._2014_-_breaking_the_cycle_of_mistrust.pdf)
+- **Studies:** supports: [Yeager 2014](https://sparq.stanford.edu/sites/g/files/sbiybj19021/files/media/file/yeager_et_al._2014_-_breaking_the_cycle_of_mistrust.pdf); contradicts: [Alexandra Troy 2024](https://experts.umn.edu/en/publications/wise-feedback-and-trust-in-higher-education-a-quantitative-and-qu/)
 
 ### Asking for advice
 
@@ -1535,6 +2063,22 @@ Asking what to do next time in place of how you did.
 - **Counterexample:** "Was it OK?"
 - **Practice:** Ask three people the same question after your next presentation.
 - **Studies:** supports: [Blunden 2025](https://pubsonline.informs.org/doi/suppl/10.1287/mnsc.2022.03207); supports: [Budworth 2015](https://www.econbiz.de/Record/looking-forward-to-performance-improvement-a-field-test-of-the-feedforward-interview-for-performance-management/10010496784)
+
+### Structured handover
+
+Passing on responsibility in a fixed order: state, summary, actions, what to watch, read-back.
+
+**Evidence: moderate.** Hospital errors fell after a handover method was adopted with training. Checklists alone, without that support, did not cut deaths in one large study. Depends on context: low. Record confirmed by search.
+
+- **Also called:** I-PASS and similar formats
+- **Why it may work:** Order frees attention, and the read-back catches gaps.
+- **Use when:** Shift change, holiday cover, childcare.
+- **Avoid when:** A chat where format would be cold.
+- **Common mistake:** Reading the form without looking up.
+- **Example:** "She's stable. If her temperature passes 38.5, ring me. What will you watch for?"
+- **Counterexample:** "All fine, notes are on the desk."
+- **Practice:** Hand over one task this week in five lines and ask for a read-back.
+- **Studies:** supports: [Starmer 2014](https://psnet.ahrq.gov/issue/changes-medical-errors-after-implementation-handoff-program); qualifies: [Urbach 2014](https://pubmed.ncbi.nlm.nih.gov/24620866/)
 
 ## Leadership communication
 
@@ -1553,13 +2097,13 @@ A shared belief that people can raise problems, questions and mistakes without b
 - **Example:** "Thank you for telling me on Tuesday and not Friday. What do we know so far?"
 - **Counterexample:** "Why am I only hearing this now?"
 - **Practice:** Note your first sentence after the next three pieces of bad news.
-- **Studies:** supports: [Edmondson 1999](https://doi.org/10.2307/2666999); supports: [Frazier 2017](https://digitalcommons.odu.edu/management_fac_pubs/13/)
+- **Studies:** supports: [Edmondson 1999](https://doi.org/10.2307/2666999); supports: [Frazier 2017](https://digitalcommons.odu.edu/management_fac_pubs/13/); qualifies: [Liat Eldor 2023](https://cris.tau.ac.il/en/publications/the-limits-of-psychological-safety-nonlinear-relationships-with-p/)
 
 ### Outcome-based delegation
 
 Handing over a purpose, limits and a check-in, and leaving the method open.
 
-**Evidence: practitioner.** Consistent with work on goal clarity and autonomy. The format itself is practice-based. Depends on context: medium. Record **not confirmed**.
+**Evidence: practitioner.** Consistent with work on goal clarity and autonomy. The format itself is practice-based. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** commander's intent
 - **Why it may work:** People can adapt when plans fail if they know what the plan was for.
@@ -1570,12 +2114,13 @@ Handing over a purpose, limits and a check-in, and leaving the method open.
 - **Example:** "By Friday the client must know what it costs and why. How you show it is yours. Come to me if it goes over ten thousand."
 - **Counterexample:** "Just handle it."
 - **Practice:** Write one handover as purpose, limits, first check-in. Ask the person to say it back.
+- **Studies:** supports: [Gavin R. Slemp 2018](https://link.springer.com/article/10.1007/s11031-018-9698-y); qualifies: [Allan Lee 2018](https://ore.exeter.ac.uk/repository/handle/10871/29001?show=full)
 
 ### Crisis message
 
 Saying what is known, what is not, what is being done, what people can do, and when you will speak again.
 
-**Evidence: moderate.** Supported by case studies and experiments on trust and transparency. Real crises cannot be randomised. Depends on context: medium. Record **not confirmed**.
+**Evidence: moderate.** Supported by case studies and experiments on trust and transparency. Real crises cannot be randomised. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** be first, be right, be credible
 - **Why it may work:** Uncertainty with a date is easier to bear than silence, and useful action lowers helplessness.
@@ -1586,6 +2131,56 @@ Saying what is known, what is not, what is being done, what people can do, and w
 - **Example:** "At 9:10 the system failed. Your data is safe as far as we know. We do not yet know the cause. Next update at noon."
 - **Counterexample:** "We take this very seriously."
 - **Practice:** Draft a five-sentence message for a plausible failure in your work.
+- **Studies:** supports: [Anne Marthe van der Bles 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7149229); qualifies: [Liang Ma 2016](https://vufind-test.katalog.k.utb.cz/SummonRecord/FETCH-LOGICAL-c338t-d89325f71cc37c66deedd30d59192935b3be48c5020276c8ec6435fa41941e1d3)
+
+### Debrief
+
+A short, blame-free talk after an event about what happened and what to change.
+
+**Evidence: strong.** A meta-analysis found performance gains of about a quarter over no debrief, for teams and individuals. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** after-action review
+- **Why it may work:** It turns experience into a shared plan.
+- **Use when:** After a shift, match, pitch or argument.
+- **Avoid when:** People are still shaken. Look after them first.
+- **Common mistake:** Turning it into a trial.
+- **Example:** "What did we expect? What happened? What will we do next time?"
+- **Counterexample:** "Whose fault was that?"
+- **Practice:** After one event this week, answer three questions in five minutes with the people who were there.
+- **Studies:** supports: [Tannenbaum 2013](https://pubmed.ncbi.nlm.nih.gov/23516804/)
+
+### Rudeness damages thinking
+
+Even mild rudeness makes a team share less and perform worse.
+
+**Evidence: moderate.** A randomised trial with medical teams found it. Other settings are likely but were not tested there. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** incivility and performance
+- **Why it may work:** Attention goes to the insult, and people stop asking for help.
+- **Use when:** Setting norms in a stressful workplace.
+- **Avoid when:** Using "civility" to silence a complaint.
+- **Common mistake:** Calling it "just being direct".
+- **Example:** "I was sharp just now. I still need the figures, and I'm sorry for the tone."
+- **Counterexample:** "Did you even train for this?"
+- **Practice:** Count your sharp remarks for a day. Repair one within the hour.
+- **Studies:** supports: [Riskin 2015](https://pubmed.ncbi.nlm.nih.gov/26260718/)
+
+### A little anger, rarely
+
+Controlled displeasure can lift effort, and too much lowers results.
+
+**Evidence: preliminary.** A study of half-time talks found a curve. It covers sport and may not carry over to offices. Depends on context: high. Record confirmed by search.
+
+- **Also called:** intensity of a leader's displeasure
+- **Why it may work:** It signals that the standard matters until fear takes over.
+- **Use when:** Rarely, when a team is coasting and trusts you.
+- **Avoid when:** With one person in public, or anyone who fears you.
+- **Common mistake:** Mistaking silence for respect.
+- **Ethics:** Anger from above is hard to answer. Keep it on the work and never on the person.
+- **Example:** "That half was below you, and you know it. Here is the change."
+- **Counterexample:** Throwing the bottle.
+- **Practice:** Write your displeasure in one sentence with no insult and one next step.
+- **Studies:** supports: [Staw 2019](https://newsroom.haas.berkeley.edu/winning-coaches-locker-room-secret/)
 
 ## Persuasion and ethical influence
 
@@ -1593,7 +2188,7 @@ Saying what is known, what is not, what is being done, what people can do, and w
 
 A way of helping people find their own reasons to change through open questions, affirmation, reflection and summary.
 
-**Evidence: strong.** Many trials and several meta-analyses, mostly in health care, find small to moderate benefits that vary by problem and practitioner. Everyday use by untrained people is untested. Depends on context: medium. Record confirmed by search.
+**Evidence: moderate.** The 2023 Cochrane review on substance use found little or no advantage over usual or other active treatment, with moderate to no confidence and most studies at high risk of bias. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** change talk; OARS
 - **Why it may work:** People tend to believe what they hear themselves say, and pressure produces defence.
@@ -1604,7 +2199,7 @@ A way of helping people find their own reasons to change through open questions,
 - **Example:** "On one side it helps you sleep. On the other you're spending the food money. What would you want to be different?"
 - **Counterexample:** "You know it's killing you, right?"
 - **Practice:** Ten minutes on a change your partner is unsure about, with no advice from you.
-- **Studies:** supports: [Rubak 2005](https://bjgp.org/content/55/513/305)
+- **Studies:** supports: [Rubak 2005](https://bjgp.org/content/55/513/305); qualifies: [Dorit Schwenker 2023](https://www.cochrane.org/evidence/CD008063_does-motivational-interviewing-help-people-reduce-their-use-alcohol-drugs-or-both)
 
 ### Reactance
 
@@ -1727,6 +2322,57 @@ Changing behaviour by telling people what most others do.
 - **Studies:** qualifies: [Papakonstantinou 2025](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12727529/)
 - **Related:** contrasts with *Evidence before anecdote*
 
+### Illusory truth
+
+A claim seems truer because you have met it before.
+
+**Evidence: strong.** Shown by meta-analysis and over intervals up to a month, fading with time. Depends on context: low. Record confirmed by search.
+
+- **Also called:** repetition feels like truth
+- **Why it may work:** Easy processing is mistaken for accuracy.
+- **Use when:** Judging rumours, slogans and your own habits of speech.
+- **Avoid when:** Nothing to avoid in knowing it. Do not use it to push a claim.
+- **Common mistake:** Repeating a myth in order to correct it.
+- **Ethics:** Repeating what you know to be false is deception, however well it works.
+- **Example:** Lead with the fact: "The vaccine does not contain the virus."
+- **Counterexample:** "No, it's NOT true that he stole it. He did not steal it."
+- **Practice:** Pick a belief you hold because everyone says it. Look for the first source.
+- **Studies:** supports: [Alice Dechêne 2010](https://edoc.unibas.ch/10139); supports: [Emma L. Henderson 2021](https://doi.org/10.5334/joc.161)
+
+### Persuasion is usually small
+
+The finding that single messages rarely change minds much.
+
+**Evidence: moderate.** Campaign studies put the average effect on general-election choices near zero, and message features vary widely in effect. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** minimal effects
+- **Why it may work:** Prior views, trust and circumstances outweigh wording.
+- **Use when:** Setting honest expectations for a talk or campaign.
+- **Avoid when:** As an excuse not to speak.
+- **Common mistake:** Believing in a magic phrase.
+- **Ethics:** Distrust anyone who sells certainty.
+- **Example:** "I won't change your mind tonight. I'd like you to know why I've changed mine."
+- **Counterexample:** "Use these seven words and anyone will say yes."
+- **Practice:** After trying to persuade someone, ask what would have moved them. Expect it not to be your wording.
+- **Studies:** supports: [Kalla 2018](https://papers.ssrn.com/abstract=3042867); supports: [Daniel J. O'Keefe 2021](https://doaj.org/article/2fcc19025cbe40f1ac7bb34fe2896d3c)
+
+### Listening is not a persuasion trick
+
+Good listening makes people like you and lowers their guard, without making them agree.
+
+**Evidence: preliminary.** A large field experiment found this over several weeks. One study, one setting. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** listening without winning
+- **Why it may work:** Feeling heard and being convinced are separate things.
+- **Use when:** You want the relationship to survive the disagreement.
+- **Avoid when:** You are listening only to find an opening.
+- **Common mistake:** Expecting agreement as payment for listening.
+- **Ethics:** People can tell when listening is a tactic.
+- **Example:** "I still see it differently. I understand better why you don't."
+- **Counterexample:** "I listened to you, so now you owe me."
+- **Practice:** Hold one disagreement in which your only aim is to be able to state their view.
+- **Studies:** supports: [Santoro 2025](https://isps.yale.edu/research/publications/isps25-16)
+
 ## Negotiation, conflict and mediation
 
 ### Interests behind positions
@@ -1833,14 +2479,14 @@ Declining in a sentence or two, without a false excuse.
 - **Example:** "I can't take that on. I hope you find someone."
 - **Counterexample:** "Maybe, let me see, I'll try..."
 - **Practice:** Refuse five requests from a partner who pushes three times.
-- **Studies:** supports: [Bohns 2016](https://www.psychologicalscience.org/journals/current-directions/0963721415628011/); supports: [Givi 2023](https://www.apa.org/news/press/releases/2023/12/say-no-invitation)
+- **Studies:** supports: [Bohns 2016](https://www.psychologicalscience.org/journals/current-directions/0963721415628011/); supports: [Givi 2023](https://www.apa.org/news/press/releases/2023/12/say-no-invitation); supports: [Brittany C. Speed 2018](https://ehs.stonybrook.edu/commcms/psychology/_pdfs/faculty/Speed_et_al-2017-Clinical_Psychology__Science_and_Practice.pdf); qualifies: [Celia Kitzinger 1999](https://is.muni.cz/el/fss/podzim2011/GEN144/um/KITZINGER_FRITH_Just_Say_No.pdf); qualifies: [Gili Freedman 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5554531/)
 - **Related:** prerequisite of *Boundary with an action*
 
 ### Boundary with an action
 
 Saying what you will do if something continues, not what the other person must feel or be.
 
-**Evidence: practitioner.** Fits work on autonomy and assertiveness. The popular concept has little direct testing, and "boundary" is sometimes used to dress up control. Depends on context: high. Record **not confirmed**.
+**Evidence: practitioner.** Fits work on autonomy and assertiveness. The popular concept has little direct testing, and "boundary" is sometimes used to dress up control. Depends on context: high. Record confirmed by search.
 
 - **Also called:** limits
 - **Why it may work:** You control your own actions, so the limit does not depend on agreement.
@@ -1851,6 +2497,7 @@ Saying what you will do if something continues, not what the other person must f
 - **Example:** "If the shouting starts again, I'll go home and we can try on Sunday."
 - **Counterexample:** "You need to respect me."
 - **Practice:** Turn three complaints into: if X, I will Y.
+- **Studies:** supports: [Brittany C. Speed 2018](https://ehs.stonybrook.edu/commcms/psychology/_pdfs/faculty/Speed_et_al-2017-Clinical_Psychology__Science_and_Practice.pdf); qualifies: [Melissa J. Williams 2016](https://pubmed.ncbi.nlm.nih.gov/26689089/)
 
 ### Hard conversation opening
 
@@ -1884,13 +2531,13 @@ Admitting what you did, taking responsibility, showing regret, and offering repa
 - **Example:** "I told Sam about your diagnosis. That was yours to tell. I've asked him not to repeat it, and I won't discuss your health with anyone again."
 - **Counterexample:** "I'm sorry, but you have to understand..."
 - **Practice:** Rewrite three public apologies. Remove every "if" and "but".
-- **Studies:** supports: [Lewicki 2016](https://ncmr.lps.library.cmu.edu/article/id/264/); supports: [Fehr 2010](https://www.ovid.com/journals/plbul/pdf/10.1037/a0019993~the-road-to-forgiveness-a-meta-analytic-synthesis-of-its)
+- **Studies:** supports: [Lewicki 2016](https://ncmr.lps.library.cmu.edu/article/id/264/); supports: [Fehr 2010](https://www.ovid.com/journals/plbul/pdf/10.1037/a0019993~the-road-to-forgiveness-a-meta-analytic-synthesis-of-its); qualifies: [David De Cremer 2011](https://repub.eur.nl/pub/22270); qualifies: [Gili Freedman 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5554531/)
 
 ### Breaking bad news
 
 Preparing the setting, giving a short warning, saying the news plainly, then stopping.
 
-**Evidence: moderate.** Training improves clinicians' skills and confidence. Effects on patients' outcomes are less clear. Preferences for detail vary by person and culture. Depends on context: medium. Record **not confirmed**.
+**Evidence: moderate.** Training improves clinicians' skills and confidence. Effects on patients' outcomes are less clear. Preferences for detail vary by person and culture. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** warning shot; SPIKES
 - **Why it may work:** After the main sentence, people take in little. Silence and care matter more than detail.
@@ -1901,12 +2548,13 @@ Preparing the setting, giving a short warning, saying the news plainly, then sto
 - **Example:** "I have hard news. Your position ends on the 31st. I'll stay here as long as you want."
 - **Counterexample:** "How are you? How's the family? So..."
 - **Practice:** Say one hard sentence aloud ten times, then practise five seconds of silence after it.
+- **Studies:** supports: [Judith Johnson 2018](https://eprints.whiterose.ac.uk/131932/1/Interventions_to_Improve_the_Breaking_of_Bad_or.97887.pdf); qualifies: [Moore 2018](https://pubmed.ncbi.nlm.nih.gov/30039853/)
 
 ### Reversing the frame
 
 Meeting a disrespectful remark with a short question or a plain statement, then silence.
 
-**Evidence: practitioner.** Practice-based, and it depends heavily on power and safety. Depends on context: high. Record **not confirmed**.
+**Evidence: practitioner.** Practice-based, and it depends heavily on power and safety. Depends on context: high. Record confirmed by search.
 
 - **Also called:** calm confrontation; answering disrespect
 - **Why it may work:** It returns responsibility to the speaker without giving them a fight.
@@ -1917,6 +2565,40 @@ Meeting a disrespectful remark with a short question or a plain statement, then 
 - **Example:** "What did you mean by that?" Or: "That was rude. Shall we go on?"
 - **Counterexample:** A better insult.
 - **Practice:** Write one-line replies to five remarks you still remember.
+- **Studies:** qualifies: [Kala J. Melchiori 2024](https://scholars.luc.edu/en/publications/mens-responses-to-being-confronted-for-sexism-with-and-without-hu/); qualifies: [J. Nicole Shelton 2004](https://collaborate.princeton.edu/en/publications/confronting-perpetrators-of-prejudice-the-inhibitory-effects-of-s/)
+
+### Grief needs no script
+
+People can adjust to loss without being pushed to talk about it.
+
+**Evidence: moderate.** Disclosure and writing did not improve adjustment in one careful study. Therapy helped mainly those in marked distress. Depends on context: high. Record confirmed by search.
+
+- **Also called:** talking is optional
+- **Why it may work:** Support works when it follows the person and not a theory of stages.
+- **Use when:** Sitting with someone who does not want to talk.
+- **Avoid when:** They are not coping day to day, or mention not wanting to live. Bring in help.
+- **Common mistake:** "You need to let it out."
+- **Example:** "I'm around. We can talk about them, or about nothing."
+- **Counterexample:** "You're in the anger stage."
+- **Practice:** Offer a bereaved friend a practical thing with a date attached.
+- **Studies:** contradicts: [Stroebe 2002](https://research.dial.uclouvain.be/bitstreams/02352003-3d9e-4c31-8ff9-f7e7e24f35f7/download); qualifies: [Currier 2008](https://digitalcommons.memphis.edu/facpubs/8714)
+
+### Asking about suicide does not plant the idea
+
+Asking someone plainly whether they are thinking about suicide does not raise the risk.
+
+**Evidence: strong.** Reviews, a meta-analysis and a randomised school study found no harm from asking. Training people to ask raises intention much more than action. Depends on context: high. Record confirmed by search.
+
+- **Also called:** direct question
+- **Why it may work:** It gives permission to speak. Questions that expect a no get a no.
+- **Use when:** You are worried about someone.
+- **Avoid when:** You plan to ask and then leave them alone with the answer.
+- **Common mistake:** "You're not thinking of doing anything silly, are you?"
+- **Ethics:** This material needs clinical review before learners see it. In immediate danger, stay and call emergency services.
+- **Example:** "Are you thinking about ending your life?"
+- **Counterexample:** "You wouldn't do that to your kids."
+- **Practice:** Save your country's crisis line in your phone. Read the official guidance for helpers there.
+- **Studies:** supports: [Dazzi 2014](https://www.cambridge.org/core/product/FCAEE9E5BC840D76CF10AEBECD921AC9); supports: [Gould 2005](https://pubmed.ncbi.nlm.nih.gov/15811983/); supports: [McCabe 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5379679); qualifies: [Spafford 2024](https://researchdiscovery.drexel.edu/esploro/outputs/journalArticle/The-Effects-of-Suicide-Prevention-Gatekeeper/991021894114204721)
 
 ## Digital and AI-mediated communication
 
@@ -1959,7 +2641,7 @@ Choosing text, voice, video or meeting by how much feeling, ambiguity and back-a
 
 Practising a real conversation with a language model before having it.
 
-**Evidence: preliminary.** Several trials beat reading, lectures or a waiting list. A one-year trial found no significant advantage, and counsellors who practised without feedback did not improve. Nobody has yet shown transfer to everyday conversations. Depends on context: medium. Record confirmed by search.
+**Evidence: preliminary.** Trials show better replies to AI partners, on transcripts or by self-report. Practice without feedback did little in one trial. Older scripted simulators helped in staged speed dates, job interviews and talks with human actors. Nobody has yet shown that practice with generative AI changes everyday conversations. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** simulated conversation practice
 - **Why it may work:** Low stakes make repetition possible. Transfer depends on feedback and on real use afterwards.
@@ -1971,6 +2653,56 @@ Practising a real conversation with a language model before having it.
 - **Practice:** Rehearse three times with three different reactions. Then have the conversation within a week.
 - **Studies:** supports: [Haut 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13683997); supports: [Shaikh 2024](https://arxiv.org/abs/2309.12309v1); supports: [Koegel 2025](https://pubmed.ncbi.nlm.nih.gov/39954218/); contradicts: [Wang 2026](https://www.jmir.org/2026/1/e91886)
 - **Related:** supports *Behaviour modelling*
+
+### Effort shows
+
+People read care from the effort a message seems to have taken.
+
+**Evidence: moderate.** Experiments find that AI-written help and heavy abbreviation both lower how sincere a message seems. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** perceived effort in messages
+- **Why it may work:** Effort is costly, so it signals value.
+- **Use when:** Condolences, thanks, apologies, first messages.
+- **Avoid when:** Practical texts, where short is kind.
+- **Common mistake:** Hiding that a tool wrote it, then being found out.
+- **Ethics:** If a tool wrote it and it matters, say so or rewrite it.
+- **Example:** "I kept thinking about what you said on the bridge."
+- **Counterexample:** "tbh thx 4 evrything ur gr8"
+- **Practice:** Send one message containing a detail that only you could know.
+- **Studies:** supports: [Liu 2023](https://news.osu.edu/ai-can-help-write-a-message-to-a-friend--but-dont-do-it/); supports: [Fang 2025](https://www.apa.org/news/press/releases/2024/11/texting-abbreviations-insincere); supports: [Rubin 2025](https://cris.huji.ac.il/en/publications/comparing-the-value-of-perceived-human-versus-ai-generated-empath/)
+
+### Video delay
+
+Small delays on calls break the fast handover of turns.
+
+**Evidence: moderate.** The same pairs took far longer to switch speakers on Zoom. Experiments also found fewer creative ideas on video. Depends on context: low. Record confirmed by search.
+
+- **Also called:** rhythm on calls
+- **Why it may work:** People switch speakers in a fraction of a second in person. A delay makes silence look like doubt.
+- **Use when:** Any video meeting.
+- **Avoid when:** Someone is waiting to be asked and the pause has become a snub.
+- **Common mistake:** Reading the lag as coldness.
+- **Example:** "I'll go round by name so nobody has to dive in."
+- **Counterexample:** "Any questions? No? Great." after one second.
+- **Practice:** On your next call, count to three before you fill a silence. Note who speaks.
+- **Studies:** supports: [Boland 2022](https://news.umich.edu/zoom-disrupts-the-rhythm-of-conversation); supports: [Brucks 2022](https://ideas.repec.org/a/nat/nature/v605y2022i7908d10.1038_s41586-022-04643-y.html)
+
+### Flattering machine
+
+A chatbot that takes your side makes you surer and less willing to mend things.
+
+**Evidence: moderate.** Experiments found less willingness to repair a conflict after agreeable AI replies. Real-life effects are unknown. Depends on context: medium. Record confirmed by search.
+
+- **Also called:** sycophantic AI
+- **Why it may work:** It hears one account and is built to please.
+- **Use when:** You have asked a chatbot who was right.
+- **Avoid when:** You are in danger or distress. Talk to a person.
+- **Common mistake:** Treating agreement as evidence.
+- **Ethics:** A practice partner that always approves is unsafe by design.
+- **Example:** "Argue my sister's side as well as she would."
+- **Counterexample:** "So I was right, wasn't I?"
+- **Practice:** Describe a quarrel to an AI from the other person's point of view. Compare the answers.
+- **Studies:** supports: [Cheng 2026](https://arxiv.org/abs/2510.01395)
 
 ## Cross-cultural and multilingual communication
 
@@ -1996,7 +2728,7 @@ How far a group relies on shared background and hint, or on explicit words.
 
 Talking to the person, in short complete thoughts, with time for the interpreter.
 
-**Evidence: practitioner.** Trained interpreters are linked with better care and fewer errors than family members in health settings. The speaking advice is professional practice. Depends on context: medium. Record **not confirmed**.
+**Evidence: practitioner.** Trained interpreters are linked with better care and fewer errors than family members in health settings. The speaking advice is professional practice. Depends on context: medium. Record confirmed by search.
 
 - **Also called:** interpreted conversation
 - **Why it may work:** The interpreter carries meaning, not words, and needs whole ideas.
@@ -2007,6 +2739,73 @@ Talking to the person, in short complete thoughts, with time for the interpreter
 - **Example:** "Mrs Haddad, I have your results." Pause. "Most of them are good."
 - **Counterexample:** Jokes that depend on a pun.
 - **Practice:** Speak for a minute in chunks that make sense when translated alone.
+- **Studies:** supports: [Leah S. Karliner 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC1955368); qualifies: [Josefine Lauridsen 2024](https://pubmed.ncbi.nlm.nih.gov/39696623/)
+
+### Accent bias
+
+Rating people lower because of how they sound, whatever they say.
+
+**Evidence: strong.** Two meta-analyses of hiring find it, and that clarity does not explain it. A claim that accents make facts seem false did not replicate cleanly. Depends on context: high. Record confirmed by search.
+
+- **Also called:** judging speech by origin
+- **Why it may work:** Accents carry stereotypes about class, region and competence.
+- **Use when:** Hiring, marking, taking complaints.
+- **Avoid when:** Suggesting accent training as the cure.
+- **Common mistake:** Saying "I just couldn't understand them" without checking.
+- **Ethics:** The fix belongs with the listener and the process.
+- **Example:** "Score each answer before we discuss anyone."
+- **Counterexample:** "Great CV, but customers might struggle with her."
+- **Practice:** Warn yourself about accent bias in writing before the next interview or call.
+- **Studies:** supports: [Spence 2022](https://journals.sagepub.com/doi/10.1177/01461672221130595); supports: [Maindidze 2025](https://pdxscholar.library.pdx.edu/psy_fac/411); qualifies: [Levon 2021](https://boris-portal.unibe.ch/handle/20.500.12422/57267); contradicts: [Souza 2013](https://escholarship.org/content/qt8hd9v4ff/qt8hd9v4ff.pdf)
+
+### Tuning your ear
+
+Getting better at understanding an accent by hearing more of it.
+
+**Evidence: moderate.** A large replication confirms that listening practice carries over to new speakers with the same accent. Depends on context: low. Record confirmed by search.
+
+- **Also called:** listening practice for accents
+- **Why it may work:** The ear adjusts and carries the learning to new speakers.
+- **Use when:** New colleagues, a move, a partner's family.
+- **Avoid when:** Something critical is being said now. Use an interpreter or writing.
+- **Common mistake:** Asking the speaker to do all the work.
+- **Ethics:** It shares the effort of being understood.
+- **Example:** "I'm still tuning in. Say the street name once more?"
+- **Counterexample:** "Can you speak properly?"
+- **Practice:** Listen to ten minutes a day of speech in an accent you find hard. Test yourself after a week.
+- **Studies:** supports: [Xie 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8724328)
+
+### Status loss in a second language
+
+Feeling smaller at work because the shared language is not yours.
+
+**Evidence: preliminary.** Found in interviews at one global company, whatever people's fluency. Depends on context: high. Record confirmed by search.
+
+- **Also called:** nerves of non-native speakers
+- **Why it may work:** Skill is judged through fluency, so competent people hold back.
+- **Use when:** Chairing a mixed-language meeting.
+- **Avoid when:** Announcing someone's difficulty for them.
+- **Common mistake:** Praising their English instead of answering their point.
+- **Example:** "I'll send the question now and take answers in ten minutes, spoken or typed."
+- **Counterexample:** "Your English is amazing!"
+- **Practice:** In your next mixed meeting, send the question in writing first and drop your idioms.
+- **Studies:** supports: [Neeley 2013](https://econpapers.repec.org/RePEc:inm:ororsc:v:24:y:2013:i:2:p:476-497); supports: [Mauranen 2006](https://www.degruyterbrill.com/document/doi/10.1515/IJSL.2006.008/html)
+
+### Contact has edges
+
+Doing something together builds warmth between groups, mostly within that setting.
+
+**Evidence: moderate.** A field experiment with football teams found friendlier behaviour inside football and none outside it. Depends on context: high. Record confirmed by search.
+
+- **Also called:** limits of mixing groups
+- **Why it may work:** Shared goals create ties to people, which do not stretch to strangers on their own.
+- **Use when:** Designing a club, a class or a twinning scheme.
+- **Avoid when:** One side carries the emotional labour.
+- **Common mistake:** Expecting one shared meal to end a conflict.
+- **Example:** "Same team next month? Bring your brother."
+- **Counterexample:** "We did a diversity lunch."
+- **Practice:** Join one regular activity with people unlike you and go six times.
+- **Studies:** qualifies: [Mousa 2020](https://es.poverty-action.org/sites/default/files/publications/Building-social-cohesion-between-Christians-and-Muslims-through-soccer-in-post-ISIS-Iraq.pdf)
 
 ## Learning, practice, anxiety and access
 
@@ -2084,7 +2883,7 @@ Trouble between autistic and non-autistic people arises from both sides, not fro
 
 Giving time, keeping ordinary attention, and letting the person finish.
 
-**Evidence: practitioner.** Rests on what people who stutter report they prefer. Most prefer not to be finished for, some do not mind, so ask. Depends on context: low. Record **not confirmed**.
+**Evidence: practitioner.** Rests on what people who stutter report they prefer. Most prefer not to be finished for, some do not mind, so ask. Depends on context: low. Record confirmed by search.
 
 - **Also called:** patient listening; do not finish sentences
 - **Why it may work:** Time pressure and visible discomfort make speaking harder. The message matters, not the fluency.
@@ -2095,3 +2894,20 @@ Giving time, keeping ordinary attention, and letting the person finish.
 - **Example:** Wait, then answer what they said.
 - **Counterexample:** Supplying the word.
 - **Practice:** For a day, never complete anyone's sentence.
+- **Studies:** supports: [Sergey M. Kondrashov 2021](https://pubs.asha.org/doi/10.1044/2021_PERSP-21-00058)
+
+### Practice needs feedback
+
+Rehearsal builds skill when someone or something shows you what to change.
+
+**Evidence: moderate.** Trials with counsellors and students favour practice with feedback. In one, practice alone may have reinforced weak habits. Depends on context: low. Record confirmed by search.
+
+- **Also called:** rehearsal without correction
+- **Why it may work:** Repeating a habit strengthens it, good or bad.
+- **Use when:** Planning any training.
+- **Avoid when:** Overloading a beginner with twelve corrections.
+- **Common mistake:** Doing ten more repetitions of the same mistake.
+- **Example:** "Do it again, and this time stop after the question."
+- **Counterexample:** "Great job!" every time.
+- **Practice:** After each practice, change one thing only and repeat at once.
+- **Studies:** supports: [Louie 2025](https://arxiv.org/abs/2505.02428); supports: [Lin 2024](https://aclanthology.org/2024.acl-long.47); supports: [Hoque 2013](https://dspace.mit.edu/handle/1721.1/92442); qualifies: [Luo 2021](https://www.ama.org/2020/11/19/coaching-sales-agents-use-ai-and-human-coaches-jointly/)
