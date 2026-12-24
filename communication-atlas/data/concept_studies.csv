@@ -158,3 +158,104 @@ CS156,CON116,STU097,contradicts,
 CS157,CON117,STU129,contradicts,
 CS158,CON118,STU133,contradicts,
 CS159,CON119,STU105,qualifies,
+CS160,CON001,STU160,supports,Shows partners building shared reference and relying on it.
+CS161,CON001,STU161,qualifies,Listeners do not always start from common ground. They may begin from their own view and adjust.
+CS162,CON001,STU162,qualifies,Closeness raises confidence in shared understanding more than it raises understanding itself.
+CS163,CON003,STU163,qualifies,Implied meanings are real but far from uniform. How often listeners draw them depends heavily on the wording.
+CS164,CON012,STU164,contradicts,The neighbouring textbook claim that we excuse ourselves and blame others' character is close to zero on average.
+CS165,CON012,STU165,supports,Correspondence bias was among the effects that replicated across many laboratories.
+CS166,CON012,STU166,qualifies,Challenges the word 'error': weighing character may be reasonable when the force of the situation is unclear.
+CS167,CON022,STU167,supports,"Couples reached for inside jokes and shared memories when their sense of shared reality was threatened. This is indirect support, not a test of callbacks."
+CS168,CON022,STU168,supports,Links laughing together to relationship quality. It does not test whether a returning joke causes it.
+CS169,CON044,STU168,supports,Observed shared laughter tracked relationship quality in couples.
+CS170,CON040,STU169,supports,Children who fitted into the group's current activity were accepted more than those who pulled attention to themselves.
+CS171,CON041,STU169,supports,"Direct observation of joining bids, though with children only."
+CS172,CON041,STU170,qualifies,"Passive hovering went with being ignored, so listening first has to be followed by a contribution. Standing in the group also shapes the outcome."
+CS173,CON041,STU171,qualifies,Supports the whole programme that includes this step. Gains in knowledge were much larger than gains in actual get-togethers.
+CS174,CON042,STU172,supports,The way a group collaborates predicted performance more than who was in it. This is broader than turn balance.
+CS175,CON042,STU173,contradicts,A replication did not find that more even turn-taking raised group performance.
+CS176,CON042,STU174,qualifies,Weakens the group intelligence claim that turn balance is often hung on.
+CS177,CON043,STU175,supports,"Supports improvisation practice as a whole. The 'yes, and' rule was not tested alone, and ordinary social activity lifted mood as much."
+CS178,CON043,STU176,qualifies,"The outcomes look good, but most studies measured satisfaction and not skill."
+CS179,CON046,STU177,qualifies,"Good intentions do not carry over to the target, so the signal of play must be visible."
+CS180,CON046,STU178,supports,Sets out the playful side of teasing and how it depends on relationship and culture.
+CS181,CON047,STU179,supports,Turning points in a story went with success across several kinds of story.
+CS182,CON048,STU180,supports,"Curiosity while waiting for an answer went with better memory. The material was trivia, not stories."
+CS183,CON048,STU181,contradicts,"The Zeigarnik effect, often given as the reason open loops work, is not a dependable memory effect."
+CS184,CON048,STU182,qualifies,Holding back information helps only up to a point. Too vague works worse.
+CS185,CON049,STU183,qualifies,Vivid detail that does not serve the point costs understanding.
+CS186,CON049,STU184,supports,"Specific wording went with better reactions, though in service talk and not in stories."
+CS187,CON015,STU184,supports,Concrete wording appears to work as a sign of having listened.
+CS188,CON052,STU185,supports,Shows the style of joint remembering can be taught and lasts.
+CS189,CON052,STU186,supports,A small randomised trial links joint reminiscing to better storytelling.
+CS190,CON052,STU187,qualifies,Gains showed up in shared telling and did not carry over to recall with a stranger.
+CS191,CON052,STU188,qualifies,Adult evidence is correlational and uneven between partners.
+CS192,CON053,STU189,qualifies,An expressive voice held attention but did not improve what people learned.
+CS193,CON062,STU190,qualifies,"The link with rejection is real but small, and it concerns repeated reassurance-seeking, not a general wish to be liked."
+CS194,CON064,STU191,supports,Supports teaching people to state limits plainly. The popular idea of a boundary was not tested.
+CS195,CON063,STU191,supports,Supports assertive speaking as a trainable skill.
+CS196,CON064,STU192,qualifies,Plain limits can carry a social cost that falls more on women.
+CS197,CON059,STU192,supports,"Women lost liking but not rated competence, which fits a trade-off between the two judgements."
+CS198,CON070,STU193,supports,Leaving method open is one part of autonomy support. The delegation format itself was not tested.
+CS199,CON070,STU194,qualifies,"Handing over control helps on average, but effects vary by setting and it is not always welcome."
+CS200,CON071,STU195,supports,"Saying what is not known costs little trust, especially when given as a numeric range."
+CS201,CON085,STU196,supports,Pooled trials show the skill can be taught to clinicians.
+CS202,CON087,STU197,supports,Sound pattern alone can raise how true a line seems.
+CS203,CON087,STU198,supports,"Repetition does make wording stick and feel true. That is a power to handle with care, since it works for false claims too."
+CS204,CON088,STU199,supports,"Strong support for matching the level of explanation to what the listener knows, in both directions."
+CS205,CON088,STU200,qualifies,The curse of knowledge exists in this task but is far smaller than first reported.
+CS206,CON089,STU201,qualifies,"Comparison helps learning, but the pooled data do not back our note that pointing out differences is what makes it work."
+CS207,CON090,STU202,supports,Showing you have engaged with the other view improves how opponents treat you. A full steelman was not tested.
+CS208,CON090,STU203,supports,Gives a way to measure steelmanning. It does not show that doing it improves conversations.
+CS209,CON090,STU204,qualifies,Stating the other side's case cooled feelings only for a short time.
+CS210,CON091,STU205,qualifies,Stories do not simply overpower numbers. Each has its own effect.
+CS211,CON091,STU206,supports,Shows when a vivid story is most likely to outweigh better evidence.
+CS212,CON102,STU207,supports,"Shows that hesitation and softening are normal, readable refusals."
+CS213,CON063,STU207,qualifies,"A bare no is not how most refusals are made, so training people to say it can feel unnatural."
+CS214,CON101,STU208,supports,"Signals are often missed, which favours saying interest plainly."
+CS215,CON057,STU208,supports,Observers read flirting from behaviour poorly.
+CS216,CON105,STU209,qualifies,The best-known named version of this approach has not been shown to beat ordinary social contact.
+CS217,CON105,STU210,supports,"Training carers to communicate improves contact. It covers many skills, not only answering the feeling."
+CS218,CON105,STU211,qualifies,"Carers learn, but benefits for the person with dementia are less certain."
+CS219,CON107,STU212,supports,Supports using a trained interpreter. It does not test the speaking habits we teach.
+CS220,CON021,STU213,supports,Fear of running out of material is overdone. Listing topics midway made forecasts more accurate. Bridging itself was not tested.
+CS221,CON027,STU213,supports,Another case of people expecting too little from talk with new acquaintances.
+CS222,CON021,STU214,qualifies,A dull topic is a weaker reason to change subject than people think. Interaction matters more.
+CS223,CON028,STU214,supports,Ordinary topics give more pleasure than people forecast.
+CS224,CON033,STU215,supports,"A direct, if old, test in which disclosure out of step with the exchange cost liking."
+CS225,CON072,STU216,qualifies,"In its home field, the method does not clearly beat other active help, and most trials had a high risk of bias."
+CS226,CON069,STU217,qualifies,"For routine work, more safety is not always better unless accountability goes with it."
+CS227,CON061,STU218,qualifies,"Gratitude is a good social act, not a treatment for low mood."
+CS228,CON061,STU219,supports,"Pools trials of gratitude that is told or shared with a person, which is what this concept teaches."
+CS229,CON059,STU220,contradicts,Challenges the common teaching that warmth always comes first. The two dimensions themselves are not disputed.
+CS230,CON085,STU111,qualifies,The Cochrane review of clinician communication training adds that benefits for patients themselves are much less clear than gains in clinicians' skills.
+CS231,CON033,STU006,qualifies,"On average, people who disclose more are liked more, so the harm of oversharing depends on fit and not on depth alone."
+CS232,CON020,STU003,supports,"Following up on what someone said is linked with liking. This is the nearest evidence for threading, which has no direct test."
+CS233,CON054,STU156,qualifies,"Listeners read long gaps before a reply as reluctance, so pauses are not neutral in conversation."
+CS234,CON013,STU221,contradicts,"Tested on its own, paraphrasing raised liking but not the feeling of being understood, which is its main promise."
+CS235,CON013,STU222,supports,A package of paraphrasing and follow-up raised the feeling of being understood.
+CS236,CON037,STU222,qualifies,"Advice in a first conversation was liked as well as active listening, though people felt less understood."
+CS237,CON036,STU223,contradicts,"Naming a feeling can get in the way of the next step, against the usual advice."
+CS238,CON039,STU223,qualifies,Rethinking worked less well when people had just named the emotion.
+CS239,CON067,STU224,contradicts,A conceptual replication with undergraduates did not find the trust gain seen in school pupils.
+CS240,CON071,STU225,qualifies,What people think you did matters more than how you word the response.
+CS241,CON098,STU226,supports,People who stutter mostly expected to be allowed to finish.
+CS242,CON086,STU227,qualifies,In live confrontation the reply may sound friendly while the message is resisted. A short question was not tested.
+CS243,CON086,STU228,qualifies,People overestimate how readily they will speak up when it could cost them.
+CS244,CON107,STU229,qualifies,"Fewer errors with professionals is likely, but the studies are too uneven for a firm claim."
+CS245,CON084,STU230,qualifies,Studies using imagined scenarios may overstate what a real apology does.
+CS246,CON063,STU231,qualifies,Adding sorry to a refusal can make it worse for the person refused.
+CS247,CON084,STU231,qualifies,An apology does not help when the hurtful act is still going ahead.
+CS248,CON062,STU232,supports,Shows approval-seeking as a reaction to rejection in people who fear it. It does not show that pleasing makes others like you less.
+CS249,CON034,STU233,qualifies,"Knowing help is there relates to well-being more than the help given, so the act of support is only part of the story."
+CS250,CON030,STU233,supports,"The sense of being supported has the stronger link, which fits the idea of perceived responsiveness."
+CS251,CON042,STU234,supports,The original source for the claim that even turn-taking goes with better group performance.
+CS252,CON016,STU235,qualifies,Asking helps only if you stay with the other person's answer.
+CS253,CON020,STU235,supports,Indirect support: staying with what the person said works better than returning to yourself.
+CS254,CON054,STU236,supports,"A pause can make the next words easier to recognise later. These were hesitations inside a sentence, so our claim that such pauses only hurt is too simple."
+CS255,CON054,STU237,supports,Placement matters: pauses inside a clause make a speaker sound less fluent.
+CS256,CON050,STU238,supports,Pooled data support absorption as a route for immediate persuasion.
+CS257,CON053,STU239,supports,"Varied, louder delivery made speakers sound confident and more persuasive."
+CS258,CON003,STU240,supports,"Shows listeners adding a meaning the words do not state, and taking extra time to do it."
+CS259,CON087,STU241,qualifies,"Gives some support for three, but only where people suspect they are being persuaded. It is not a general law."
+CS260,CON089,STU242,supports,"Teaching through comparison helps on average, though lessons are not spoken analogies."
